@@ -8,6 +8,8 @@ Usage:  python3 build_base_tickets.py [--no-fsm] [--input base_tickets_input.jso
     in "geocode_failures" (never guessed)
   * best-effort READ-ONLY FSM lookup (zoho-fsm-mcp/fsm.py wo-get) for the open appointment on each WO;
     unavailable FSM => appointment = null (page shows "unscheduled")
+  * sets bos = https://bos.basepowercompany.com/org/external/app/ssl/tickets/<key> from the ticket key
+    (the page also builds this URL from the key if bos is missing, so refreshes keep the link)
 No credentials are stored in this repo.
 """
 import json, os, sys, time, subprocess, urllib.request, urllib.parse
@@ -61,6 +63,8 @@ for t in src['tickets']:
     if g: o.update(lat=g[0], lng=g[1], geocode=g[2], matched_address=g[3])
     else: o.update(lat=None, lng=None, geocode=None); fails.append(t['key'])
     o['appointment'], o['fsm'] = appt(t['wo'])
+    o['bos'] = ('https://bos.basepowercompany.com/org/external/app/ssl/tickets/' +
+                urllib.parse.quote(str(t.get('key') or ''), safe='')) if t.get('key') else None
     out.append(o)
 json.dump({'generated': time.strftime('%Y-%m-%dT%H:%M:%S%z'), 'as_of': src.get('as_of'), 'tickets': out, 'geocode_failures': fails},
           open(os.path.join(HERE, 'base_tickets.json'), 'w'), indent=1)

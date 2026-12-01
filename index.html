@@ -77,6 +77,7 @@ const jobTxt=o=>o.jobType?wtTxt(o)+' · '+o.jobType:wtTxt(o);
 /* BASE Service tickets: separate layer loaded from base_tickets.json (independent of projects.json / build_data.py) */
 let B=[];const BASE_COL='#00897b';
 const baseOn=()=>(wtMode==='all'||wtMode==='base')&&!evOnly;
+const bosOf=o=>o.bos||(o.key?'https://bos.basepowercompany.com/org/external/app/ssl/tickets/'+encodeURIComponent(o.key):null);
 const todayDen=()=>new Date().toLocaleDateString('en-CA',{timeZone:'America/Denver'});
 function dueInfo(o){if(!o.due)return {days:null,txt:'no due date',od:false};const a=o.due.split('-').map(Number),b=todayDen().split('-').map(Number);const d=Math.round((Date.UTC(a[0],a[1]-1,a[2])-Date.UTC(b[0],b[1]-1,b[2]))/864e5);
 const dt=new Date(Date.UTC(a[0],a[1]-1,a[2])).toLocaleDateString('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric'});
@@ -84,13 +85,13 @@ return d<0?{days:d,od:true,txt:dt+' — OVERDUE by '+(-d)+(d===-1?' day':' days'
 const PRI_COL={High:'#c62828',Medium:'#ef6c00',Low:'#546e7a'};
 function bshp(sz,fill,od){sz=sz||26;return `<svg width="${sz}" height="${sz}" viewBox="0 0 24 24" style="display:block;overflow:visible"><g fill="${fill}" stroke="${od?'#d50000':'#fff'}" stroke-width="${od?4.5:3.5}" stroke-linejoin="round"><polygon points="12,1.5 21.5,6.75 21.5,17.25 12,22.5 2.5,17.25 2.5,6.75"/></g><g fill="${fill}" stroke="#111" stroke-width="1.5" stroke-linejoin="round"><polygon points="12,1.5 21.5,6.75 21.5,17.25 12,22.5 2.5,17.25 2.5,6.75"/></g><text x="12" y="16" text-anchor="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#fff">B</text></svg>`}
 const baseTag=`<span style="display:inline-flex;align-items:center;gap:3px;background:rgba(255,255,255,.9);color:#111;border-radius:8px;padding:0 6px 0 2px;font-size:10px;font-weight:600;white-space:nowrap">${bshp(12,'#777',false)}BASE Service</span>`;
-function bpop(o){const di=dueInfo(o);const dir=o.address?'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(o.address):null;
-return `<div class="pop"><b>${esc(o.customer)}</b><br>${esc(o.key)} · <span style="background:${PRI_COL[o.priority]||'#546e7a'};color:#fff;padding:1px 5px;border-radius:3px">${esc(o.priority||'')} priority</span> ${baseTag}<br>
+function bpop(o){const di=dueInfo(o);const dir=o.address?'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(o.address):null;const bos=bosOf(o);
+return `<div class="pop"><b>${esc(o.customer)}</b><br>${bos?`<a href="${esc(bos)}" target="_blank" rel="noopener">${esc(o.key)}</a>`:esc(o.key)} · <span style="background:${PRI_COL[o.priority]||'#546e7a'};color:#fff;padding:1px 5px;border-radius:3px">${esc(o.priority||'')} priority</span> ${baseTag}<br>
 <b>${esc(o.title)}</b><br>${esc(o.address||'address unavailable')}<br>
 Due: <b${di.od?' style="color:#c62828"':''}>${esc(di.txt)}</b><br>
 SVC Job #: <b>${esc(o.svc_job||'—')}</b> · WO: <b>${esc(o.wo||'—')}</b><br>
 Appointment: ${o.appointment?esc(o.appointment):'<span class="na" style="display:inline">unscheduled</span>'}<br>
-${lk(o.fsm,'FSM WO'+(o.wo?' '+esc(o.wo):''))}${lk(dir,'Directions')}</div>`}
+${lk(bos,'BOS ticket')}${lk(o.fsm,'FSM WO'+(o.wo?' '+esc(o.wo):''))}${lk(dir,'Directions')}</div>`}
 function zcol(c){c=(c||'').trim();if(/^#[0-9a-fA-F]{8}$/.test(c))c=c.slice(0,7)+'';if(/^#0{6,8}$/.test(c)||!/^#[0-9a-fA-F]{6}$/.test(c))return '#222222';return c}
 function tcol(c){const h=zcol(c).slice(1);const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (0.299*r+0.587*g+0.114*b)>150?'#111':'#fff'}
 const SHP={ns:'circle',st:'square',in:'diamond',co:'triangle'};
@@ -123,7 +124,9 @@ P.forEach(o=>{if(o.lat&&(vis(o)||pinned.has(o.id)))addMarker(o)});
 const bvis=o=>baseOn()&&(!q||[o.key,o.customer,o.address,o.title,o.wo,o.svc_job].join(' ').toLowerCase().includes(q));
 function addBase(o){const di=dueInfo(o);const sz=28;const m=L.marker([o.lat,o.lng],{icon:L.divIcon({html:bshp(26,BASE_COL,di.od),className:'',iconSize:[sz,sz],iconAnchor:[sz/2,sz/2],popupAnchor:[0,-13]}),zIndexOffset:500}).bindPopup(bpop(o),{maxWidth:300}).addTo(layer);markers['base:'+o.key]=m;b.push([o.lat,o.lng])}
 function addBaseRow(o){const di=dueInfo(o);const d=document.createElement('div');d.className='item';
-d.innerHTML=`<span style="display:inline-block;vertical-align:middle;margin-right:6px">${bshp(18,BASE_COL,di.od)}</span><b>${esc(o.key)}</b> ${esc(o.customer)}<br><small>${esc(o.priority||'')} · ${esc(o.title)} · ${esc(o.address||'no address')} · <span${di.od?' style="color:#c62828;font-weight:700"':''}>${esc(di.txt)}</span> · ${esc(o.wo||'')}${o.appointment?'':' · unscheduled'}</small>`;
+const bos=bosOf(o);const keyHtml=bos?`<a href="${esc(bos)}" target="_blank" rel="noopener" title="Open BOS ticket" style="font-weight:700">${esc(o.key)}</a>`:`<b>${esc(o.key)}</b>`;
+d.innerHTML=`<span style="display:inline-block;vertical-align:middle;margin-right:6px">${bshp(18,BASE_COL,di.od)}</span>${keyHtml} ${esc(o.customer)}<br><small>${esc(o.priority||'')} · ${esc(o.title)} · ${esc(o.address||'no address')} · <span${di.od?' style="color:#c62828;font-weight:700"':''}>${esc(di.txt)}</span> · ${esc(o.wo||'')}${o.appointment?'':' · unscheduled'}</small>`;
+d.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
 if(o.lat)d.onclick=()=>{const m=markers['base:'+o.key];if(!m)return;map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}};
 list.appendChild(d)}
 const baseItems=B.filter(bvis);baseItems.forEach(o=>{if(o.lat)addBase(o)});
