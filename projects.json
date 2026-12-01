@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T10:50:16-0700",
+ "generated": "2026-12-01T14:54:39-0700",
  "projects": [
   {
    "prj": "PRJ-237",
@@ -305,8 +305,8 @@
    "prj": "PRJ-215",
    "id": "1521004000001299110",
    "name": "Walker, Shane - 424 Benton Street - 10/30/2026",
-   "stage": "14. AHJ Inspection",
-   "color": "#808080",
+   "stage": "13. Corrections Scheduled",
+   "color": "#FF8819",
    "group": "HVAC Install",
    "address": "424 Benton St, Horizon City, TX 79928",
    "lat": 31.695602799999996,
@@ -445,8 +445,8 @@
    "prj": "PRJ-208",
    "id": "1521004000001219044",
    "name": "Sculthorpe , Douglas - 7314 Sidewinder Bend Drive - 10/22/2026",
-   "stage": "05. Ops Ready",
-   "color": "#98CA3C",
+   "stage": "08. Dispatched",
+   "color": "#d0a3f6",
    "group": "EE Install",
    "address": "7314 Sidewinder Bnd Dr, El Paso, TX 79911",
    "lat": 31.895120498518374,
