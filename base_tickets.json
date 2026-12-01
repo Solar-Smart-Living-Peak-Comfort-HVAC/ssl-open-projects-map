@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:21:24-0700",
+ "generated": "2026-12-01T16:52:48-0700",
  "as_of": "2026-12-01",
  "tickets": [
   {
@@ -16,11 +16,12 @@
    "geocode": "census",
    "matched_address": "1225 CALLE LAGO DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004281001"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004281001",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-msp"
   },
   {
    "key": "deps-mmy",
-   "customer": "Armijo",
+   "customer": "Rene Armijo",
    "address": "8628 Lakehurst Rd, El Paso, TX",
    "title": "Fluctuating Off-Grid Load Voltage (INV Warn 602)",
    "priority": "High",
@@ -32,11 +33,12 @@
    "geocode": "census",
    "matched_address": "8628 LAKEHURST RD, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004242972"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004242972",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mmy"
   },
   {
    "key": "deps-mhx",
-   "customer": "Reichert",
+   "customer": "Susan Reichert",
    "address": "6225 Via Serena Dr, El Paso, TX",
    "title": "Gateway or Telemetry Offline",
    "priority": "High",
@@ -48,11 +50,12 @@
    "geocode": "census",
    "matched_address": "6225 VIA SERENA DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228542"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228542",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mhx"
   },
   {
    "key": "deps-mhw",
-   "customer": "Benitez",
+   "customer": "Karla Benitez",
    "address": "6890 Oveja Ave, El Paso, TX",
    "title": "Gateway or Telemetry Offline",
    "priority": "High",
@@ -64,11 +67,12 @@
    "geocode": "census",
    "matched_address": "6890 OVEJA AVE, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004225868"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004225868",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mhw"
   },
   {
    "key": "deps-md1",
-   "customer": "De Moor",
+   "customer": "Roger De Moor",
    "address": "6228 Brisa Del Mar Dr, El Paso, TX",
    "title": "PM to INV Communication Failure (PM Error 411.0)",
    "priority": "High",
@@ -80,11 +84,12 @@
    "geocode": "census",
    "matched_address": "6228 BRISA DEL MAR DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226688"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226688",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-md1"
   },
   {
    "key": "deps-ma6",
-   "customer": "Ostovar",
+   "customer": "Reza Ostovar",
    "address": "655 El Parque Dr, El Paso, TX",
    "title": "Battery Removal - Deinstall",
    "priority": "Medium",
@@ -96,11 +101,12 @@
    "geocode": "census",
    "matched_address": "655 EL PARQUE DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004225857"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004225857",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-ma6"
   },
   {
    "key": "deps-m84",
-   "customer": "Welsh",
+   "customer": "Danita Welsh",
    "address": "6060 Bandolero Dr, El Paso, TX",
    "title": "Negative Power to home - No solar",
    "priority": "High",
@@ -112,11 +118,12 @@
    "geocode": "census",
    "matched_address": "6060 BANDOLERO DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226675"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226675",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m84"
   },
   {
    "key": "deps-m7k",
-   "customer": "Gayon",
+   "customer": "Hector Gayon",
    "address": "709 Villa Vanessa Dr, El Paso, TX",
    "title": "Inverter Permanent Standby - Firmware unreadable",
    "priority": "High",
@@ -128,11 +135,12 @@
    "geocode": "census",
    "matched_address": "709 VILLA VANESSA DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228532"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228532",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m7k"
   },
   {
    "key": "deps-m1g",
-   "customer": "Warren",
+   "customer": "Steve Warren",
    "address": "804 Villa Flores Dr, El Paso, TX",
    "title": "BM Cell Failure (BM Error 1030/1105/1062/BM 507)",
    "priority": "High",
@@ -144,11 +152,12 @@
    "geocode": "census",
    "matched_address": "804 VILLA FLORES DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228521"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228521",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m1g"
   },
   {
    "key": "deps-kv9",
-   "customer": "Dominguez",
+   "customer": "Alexis Dominguez",
    "address": "570 Kieffer Ln, El Paso, TX",
    "title": "Gateway or Telemetry Offline",
    "priority": "High",
@@ -160,11 +169,12 @@
    "geocode": "census",
    "matched_address": "570 KIEFFER LN, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228510"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228510",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-kv9"
   },
   {
    "key": "deps-kv6",
-   "customer": "Moe",
+   "customer": "Michelle Moe",
    "address": "6928 Villa Hermosa Dr, El Paso, TX",
    "title": "Home Electrical Issue - Multiple outlets and lights not working after panel upgrade",
    "priority": "Medium",
@@ -176,7 +186,8 @@
    "geocode": "census",
    "matched_address": "6928 VILLA HERMOSA DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226664"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226664",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-kv6"
   },
   {
    "key": "deps-gpk",
@@ -192,7 +203,8 @@
    "geocode": "census",
    "matched_address": "6360 LA POSTA DR, EL PASO, TX, 79912",
    "appointment": "AP-3209 \u00b7 Hector Aguilar (lead), Quinlan Butler \u00b7 Tue 12/01 01:30 PM MST \u2013 02:30 PM MST (Scheduled)",
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000003749254"
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000003749254",
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-gpk"
   }
  ],
  "geocode_failures": []
