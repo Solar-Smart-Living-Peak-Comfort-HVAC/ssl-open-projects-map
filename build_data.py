@@ -2,6 +2,10 @@ import json,re,html,sys,time,urllib.request,urllib.parse,os
 t=open(sys.argv[1]).read();s=t.find('[');L=json.loads(t[s:t.rfind(']')+1])
 cc=json.load(open('/workspace/cc_cache.json'))
 gc_path='/workspace/ssl-map/geocache.json'; gc=json.load(open(gc_path)) if os.path.exists(gc_path) else {}
+ov_path='/workspace/ssl-map/coord_overrides.json'; ov_raw=json.load(open(ov_path)) if os.path.exists(ov_path) else {}
+ov=dict(ov_raw)
+for _k,_v in list(ov_raw.items()):
+  if isinstance(_v,dict) and _v.get('companycam_id'): ov[str(_v['companycam_id'])]=_v
 def txt(h): h=re.sub(r'<br ?/?>|</(div|p|tr|td|th|li)>','\n',h or ''); return re.sub(r'[ \t\xa0]+',' ',html.unescape(re.sub('<[^>]+>',' ',h)))
 def geo(q):
   if q in gc: return gc[q]
@@ -32,6 +36,10 @@ for p in L:
     try: g=geo(addr)
     except Exception as e: g=None
     if g: lat,lng=g; src='nominatim'
+  ovr=ov.get(p.get('key')) or (ov.get(ccid) if ccid else None) or {}
+  if isinstance(ovr,dict) and ovr.get('lat') is not None and ovr.get('lng') is not None:
+    lat,lng=ovr['lat'],ovr['lng']; src='manual'
+    if ovr.get('address') and not addr: addr=ovr['address']
   st=p.get('status') or {}
   fl=p.get('fsm_link') or ''; fl=fl if 'fsm.zoho.com' in fl else None
   wo=p.get('fsm_wo_number'); wo=wo if wo and wo.strip('-') else None
