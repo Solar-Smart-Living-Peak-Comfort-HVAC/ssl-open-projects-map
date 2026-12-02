@@ -10,9 +10,11 @@ Usage:  python3 build_base_tickets.py [--no-fsm] [--input base_tickets_input.jso
     unavailable FSM => appointment = null (page shows "unscheduled")
   * sets bos = https://bos.basepowercompany.com/org/external/app/ssl/tickets/<key> from the ticket key
     (the page also builds this URL from the key if bos is missing, so refreshes keep the link)
+  * carries companycam through from the input when it is an https://app.companycam.com/projects/<id> URL
+    (so a morning refresh keeps the popup link; do not invent or overwrite it here)
 No credentials are stored in this repo.
 """
-import json, os, sys, time, subprocess, urllib.request, urllib.parse
+import json, os, sys, time, subprocess, urllib.request, urllib.parse, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 FSM = os.environ.get('FSM_CLI', '/workspace/zoho-fsm-mcp/fsm.py')
 EP = (31.60, 32.00, -106.75, -106.15)  # lat min, lat max, lng min, lng max (El Paso)
@@ -65,6 +67,8 @@ for t in src['tickets']:
     o['appointment'], o['fsm'] = appt(t['wo'])
     o['bos'] = ('https://bos.basepowercompany.com/org/external/app/ssl/tickets/' +
                 urllib.parse.quote(str(t.get('key') or ''), safe='')) if t.get('key') else None
+    cc = (t.get('companycam') or '').strip() if isinstance(t.get('companycam'), str) else ''
+    o['companycam'] = cc if re.fullmatch(r'https://app\.companycam\.com/projects/\d+', cc) else None
     out.append(o)
 json.dump({'generated': time.strftime('%Y-%m-%dT%H:%M:%S%z'), 'as_of': src.get('as_of'), 'tickets': out, 'geocode_failures': fails},
           open(os.path.join(HERE, 'base_tickets.json'), 'w'), indent=1)

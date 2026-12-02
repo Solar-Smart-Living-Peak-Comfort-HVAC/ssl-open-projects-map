@@ -91,7 +91,7 @@ return `<div class="pop"><b>${esc(o.customer)}</b><br>${esc(o.key)} · <span sty
 Due: <b${di.od?' style="color:#c62828"':''}>${esc(di.txt)}</b><br>
 SVC Job #: <b>${esc(o.svc_job||'—')}</b> · WO: <b>${esc(o.wo||'—')}</b><br>
 Appointment: ${o.appointment?esc(o.appointment):'<span class="na" style="display:inline">unscheduled</span>'}<br>
-${lk(bos,'BOS ticket')}${lk(o.fsm,'FSM WO'+(o.wo?' '+esc(o.wo):''))}${lk(dir,'Directions')}</div>`}
+${lk(bos,'BOS ticket')}${o.companycam?lk(o.companycam,'CompanyCam'):''}${lk(o.fsm,'FSM WO'+(o.wo?' '+esc(o.wo):''))}${lk(dir,'Directions')}</div>`}
 function zcol(c){c=(c||'').trim();if(/^#[0-9a-fA-F]{8}$/.test(c))c=c.slice(0,7)+'';if(/^#0{6,8}$/.test(c)||!/^#[0-9a-fA-F]{6}$/.test(c))return '#222222';return c}
 function tcol(c){const h=zcol(c).slice(1);const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (0.299*r+0.587*g+0.114*b)>150?'#111':'#fff'}
 const SHP={ns:'circle',st:'square',in:'diamond',co:'triangle'};
