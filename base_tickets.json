@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T16:52:48-0700",
- "as_of": "2026-12-01",
+ "generated": "2026-12-02T07:22:58-0700",
+ "as_of": "2026-12-02",
  "tickets": [
   {
    "key": "deps-msp",
@@ -109,7 +109,7 @@
    "customer": "Danita Welsh",
    "address": "6060 Bandolero Dr, El Paso, TX",
    "title": "Negative Power to home - No solar",
-   "priority": "High",
+   "priority": "Medium",
    "due": "2026-12-10",
    "svc_job": "26001223SVC",
    "wo": "26WO-2776",
@@ -142,7 +142,7 @@
    "key": "deps-m1g",
    "customer": "Steve Warren",
    "address": "804 Villa Flores Dr, El Paso, TX",
-   "title": "BM Cell Failure (BM Error 1030/1105/1062/BM 507)",
+   "title": "BM Cell Failure (BM Error 1030 AND/OR BM Error 1105 AND/OR BM Protect/Error 1062 AND/OR BM 507)",
    "priority": "High",
    "due": "2026-12-01",
    "svc_job": "26001221SVC",
@@ -193,7 +193,7 @@
    "key": "deps-gpk",
    "customer": "Patricia Azarcon Samonte",
    "address": "6360 La Posta Dr, El Paso, TX",
-   "title": "Hub Internal Failure (INV Error 610, Hub Error 704) / Need Meter pull",
+   "title": "Hub Internal Failure - (INV Error 610, Hub Error 704) | Need Meter pull",
    "priority": "High",
    "due": "2026-10-06",
    "svc_job": "2600985SVC",
