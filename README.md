@@ -7,7 +7,7 @@ Run `python3 build_data.py` (needs Zoho/CompanyCam access on the box; no secrets
 
 ## BASE Service layer (Base Power BOS tickets)
 Separate from the Zoho Projects data so a `build_data.py` refresh never touches it.
-- `base_tickets_input.json` — the open BOS tickets. Replace it from the BOS *Created* list + 2026 Job Numbers BASE Service tab. `customer` must be first and last name; prefer the FSM work-order contact if the sheet is abbreviated or disagrees (e.g. sheet "DevMoor" vs FSM "Roger De Moor"). Optional `companycam` is an `https://app.companycam.com/projects/<id>` URL; keep it when refreshing the list, and only add or change it on a confident CompanyCam match of customer name **and** street address (skip if unsure).
+- `base_tickets_input.json` — the open BOS tickets. Replace it from the BOS *Created* and *Scheduled* lists + 2026 Job Numbers BASE Service tab. `customer` must be first and last name; prefer the FSM work-order contact if the sheet is abbreviated or disagrees (e.g. sheet "DevMoor" vs FSM "Roger De Moor"). Optional `companycam` is an `https://app.companycam.com/projects/<id>` URL; keep it when refreshing the list, and only add or change it on a confident CompanyCam match of customer name **and** street address (skip if unsure).
 - `python3 build_base_tickets.py` — geocodes (US Census, Nominatim fallback; cached in `base_geocache.json`; pins must land in the El Paso box or are left unmapped and listed in `geocode_failures`), does a read-only FSM lookup for each WO's open appointment (`--no-fsm` to skip), writes `bos` as `https://bos.basepowercompany.com/org/external/app/ssl/tickets/<key>`, carries `companycam` through from the input when it is a valid CompanyCam project URL, and writes `base_tickets.json`. The page also builds that BOS URL from the key if `bos` is missing.
 - `index.html` loads `base_tickets.json` next to `projects.json`; it adds the **BASE (n)** chip to *Work type* (teal hexagon pins, red ring = overdue). BASE counts in **All** but not in EE/HVAC/Both/EV. Each popup has a **BOS ticket** link (new tab) plus **FSM WO** and **Directions**; a **CompanyCam** button appears only when `companycam` is set. The key in the side list is the same BOS link.
 
@@ -18,8 +18,11 @@ Working directory: `/workspace/ssl-map` (clone of `Solar-Smart-Living-Peak-Comfo
 cd /workspace/ssl-map
 git pull --rebase
 # Edit base_tickets_input.json from:
-#   1. BOS Created list: https://bos.basepowercompany.com/org/external/app/ssl/tickets?states=CREATED
-#      (key, address, title, priority, due date)
+#   1. BOS Created and Scheduled lists:
+#      https://bos.basepowercompany.com/org/external/app/ssl/tickets?states=CREATED
+#      https://bos.basepowercompany.com/org/external/app/ssl/tickets?states=SCHEDULED
+#      (key, state, address, title, priority, due date, scheduled date)
+#      Scheduled tickets stay on the map; do not drop them just because they left Created.
 #   2. 2026 Job Numbers, BASE Service tab (SVC Job #, WO, customer)
 #   3. Full customer first+last name from FSM, read-only:
 #        python3 /workspace/zoho-fsm-mcp/fsm.py wo-get <WO> --no-transitions
@@ -60,13 +63,15 @@ git push origin main
 }
 ```
 Field notes:
-- `as_of`: date the Created list was read (America/Denver).
+- `as_of`: date the Created and Scheduled lists were read (America/Denver).
 - `key`: BOS ticket key (used to build the BOS URL). Required.
 - `customer`: first and last name (string). Required.
 - `address`: street, city, state (append `, El Paso, TX` when the source has only a street). Required for a pin.
 - `title`: BOS ticket title.
 - `priority`: `High`, `Medium`, or `Low`.
 - `due`: `YYYY-MM-DD`.
+- `state`: `Created` or `Scheduled`.
+- `scheduled_for`: `YYYY-MM-DD` when the ticket is Scheduled; omit otherwise. The popup has no state field, so append ` (Scheduled Mon D)` to `title` for scheduled tickets so it shows on the pin.
 - `svc_job`: Job Numbers SVC Job # (e.g. `26001225SVC`).
 - `wo`: FSM work order number (e.g. `26WO-2778`).
 - `companycam` (optional): `https://app.companycam.com/projects/<id>` for a confident name-and-street CompanyCam match. Omit when there is no confident match. The build script copies a valid URL through to `base_tickets.json` and otherwise sets it to null, so a morning refresh keeps existing links.
