@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:58:11-0700",
+ "generated": "2026-12-03T10:50:38-0700",
  "projects": [
   {
    "prj": "PRJ-241",
@@ -16,7 +16,7 @@
    "zoho": "https://projects.zoho.com/portal/sslproject1#project/1521004000001713003/dashboard",
    "companycam": "https://app.companycam.com/projects/120049878",
    "fsm": null,
-   "fsm_wo": null,
+   "fsm_wo": "----26WO-2803",
    "podium": null,
    "jobType": "R&R",
    "outside": false
@@ -505,8 +505,8 @@
    "prj": "PRJ-209",
    "id": "1521004000001240117",
    "name": "Danforth, Matthew - 13614 Gatton St. - 10/27/2026",
-   "stage": "00. Hold",
-   "color": "#AB0C0C",
+   "stage": "05. Staged",
+   "color": "#98CA3C",
    "group": "EE Install",
    "address": "13614 Gatton St, El Paso, TX 79928",
    "lat": 31.7078504,
@@ -785,8 +785,8 @@
    "prj": "PRJ-183",
    "id": "1521004000001017099",
    "name": "Clement, Christopher (Solar) - 5914 Mira Hermosa Drive - 09/30/2026",
-   "stage": "08. Dispatched",
-   "color": "#d0a3f6",
+   "stage": "09. WO In Progress",
+   "color": "#BEE7BD",
    "group": "EE Install",
    "address": "5914 Mira Hermosa Dr, El Paso, TX 79912",
    "lat": 31.858253,
@@ -945,8 +945,8 @@
    "prj": "PRJ-169",
    "id": "1521004000000842003",
    "name": "McCorkhill, Jeff - 847 Dulce Tierra Drive - 09/11/2026",
-   "stage": "06. Ready To Schedule",
-   "color": "#084A99",
+   "stage": "07. Scheduled",
+   "color": "#6280e3",
    "group": "EE Install",
    "address": "847 Dulce Tierra Dr, El Paso, TX 79912",
    "lat": 31.85972225339125,
