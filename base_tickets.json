@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T15:50:19-0700",
- "as_of": "2026-12-02",
+ "generated": "2026-12-03T07:23:01-0700",
+ "as_of": "2026-12-03",
  "tickets": [
   {
    "key": "deps-msp",
@@ -165,24 +165,6 @@
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m1g"
   },
   {
-   "key": "deps-kv9",
-   "customer": "Alexis Dominguez",
-   "address": "570 Kieffer Ln, El Paso, TX",
-   "title": "Gateway or Telemetry Offline",
-   "priority": "High",
-   "due": "2026-11-30",
-   "svc_job": "26001220SVC",
-   "wo": "26WO-2773",
-   "companycam": "https://app.companycam.com/projects/117809680",
-   "lat": 31.848616216919,
-   "lng": -106.55900253377,
-   "geocode": "census",
-   "matched_address": "570 KIEFFER LN, EL PASO, TX, 79912",
-   "appointment": "AP-3218 \u00b7 Luke Perea, Oscar Morales (lead) \u00b7 Thu 12/03 10:30 AM MST \u2013 12:30 PM MST (Dispatched)",
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228510",
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-kv9"
-  },
-  {
    "key": "deps-kv6",
    "customer": "Michelle Moe",
    "address": "6928 Villa Hermosa Dr, El Paso, TX",
@@ -199,24 +181,6 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226664",
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-kv6"
-  },
-  {
-   "key": "deps-gpk",
-   "customer": "Patricia Azarcon Samonte",
-   "address": "6360 La Posta Dr, El Paso, TX",
-   "title": "Hub Internal Failure - (INV Error 610, Hub Error 704) | Need Meter pull",
-   "priority": "High",
-   "due": "2026-10-06",
-   "svc_job": "2600985SVC",
-   "wo": "26WO-2285",
-   "companycam": "https://app.companycam.com/projects/115098601",
-   "lat": 31.858067143011,
-   "lng": -106.53399011311,
-   "geocode": "census",
-   "matched_address": "6360 LA POSTA DR, EL PASO, TX, 79912",
-   "appointment": "AP-3209 \u00b7 Luke Perea, Oscar Morales (lead) \u00b7 Thu 12/03 01:00 PM MST \u2013 03:00 PM MST (Dispatched)",
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000003749254",
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-gpk"
   }
  ],
  "geocode_failures": []
