@@ -70,5 +70,11 @@
   -106.53399011311,
   "census",
   "6360 LA POSTA DR, EL PASO, TX, 79912"
+ ],
+ "733 El Parque Dr, El Paso, TX": [
+  31.85447479509,
+  -106.548334199093,
+  "census",
+  "733 EL PARQUE DR, EL PASO, TX, 79912"
  ]
 }
