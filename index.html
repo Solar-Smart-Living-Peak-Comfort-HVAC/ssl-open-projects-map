@@ -77,6 +77,8 @@ const jobTxt=o=>o.jobType?wtTxt(o)+' · '+o.jobType:wtTxt(o);
 /* BASE Service tickets: separate layer loaded from base_tickets.json (independent of projects.json / build_data.py) */
 let B=[];const BASE_COL='#00897b';
 const baseOn=()=>(wtMode==='all'||wtMode==='base')&&!evOnly;
+const baseId=o=>'base:'+String(o.key||'');
+function pinOnly(){if(mode==='groups')return CATS.every(c=>off.has(c.k));const st=[...new Set(P.filter(o=>wtOk(o)&&evOk(o)).map(o=>o.stage))];return st.length>0&&st.every(s=>offS.has(s))}
 const bosOf=o=>o.bos||(o.key?'https://bos.basepowercompany.com/org/external/app/ssl/tickets/'+encodeURIComponent(o.key):null);
 const todayDen=()=>new Date().toLocaleDateString('en-CA',{timeZone:'America/Denver'});
 function dueInfo(o){if(!o.due)return {days:null,txt:'no due date',od:false};const a=o.due.split('-').map(Number),b=todayDen().split('-').map(Number);const d=Math.round((Date.UTC(a[0],a[1]-1,a[2])-Date.UTC(b[0],b[1]-1,b[2]))/864e5);
@@ -121,20 +123,22 @@ pb.onclick=e=>{e.stopPropagation();if(pinned.has(o.id))pinned.delete(o.id);else 
 d.onclick=()=>{const m=markers[o.id];if(!m)return;map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}}}
 list.appendChild(d)}
 P.forEach(o=>{if(o.lat&&(vis(o)||pinned.has(o.id)))addMarker(o)});
-const bvis=o=>baseOn()&&(!q||[o.key,o.customer,o.address,o.title,o.wo,o.svc_job].join(' ').toLowerCase().includes(q));
-function addBase(o){const di=dueInfo(o);const sz=28;const m=L.marker([o.lat,o.lng],{icon:L.divIcon({html:bshp(26,BASE_COL,di.od),className:'',iconSize:[sz,sz],iconAnchor:[sz/2,sz/2],popupAnchor:[0,-13]}),zIndexOffset:500}).bindPopup(bpop(o),{maxWidth:300}).addTo(layer);markers['base:'+o.key]=m;b.push([o.lat,o.lng])}
-function addBaseRow(o){const di=dueInfo(o);const d=document.createElement('div');d.className='item';
+const bvis=o=>baseOn()&&(!q||[o.key,o.customer,o.address,o.title,o.wo,o.svc_job].join(' ').toLowerCase().includes(q))&&!pinOnly();
+function addBase(o){const di=dueInfo(o);const pin=pinned.has(baseId(o));const sz=pin?34:28;const html=pin?`<div class="pin-halo">${bshp(26,BASE_COL,di.od)}</div>`:bshp(26,BASE_COL,di.od);const m=L.marker([o.lat,o.lng],{icon:L.divIcon({html,className:'',iconSize:[sz,sz],iconAnchor:[sz/2,sz/2],popupAnchor:[0,-13]}),zIndexOffset:pin?1000:500}).bindPopup(bpop(o),{maxWidth:300}).addTo(layer);markers[baseId(o)]=m;b.push([o.lat,o.lng])}
+function addBaseRow(o,note){const di=dueInfo(o);const d=document.createElement('div');d.className='item'+(pinned.has(baseId(o))?' pinned':'');
 const bos=bosOf(o);const keyHtml=bos?`<a href="${esc(bos)}" target="_blank" rel="noopener" title="Open BOS ticket" style="font-weight:700">${esc(o.key)}</a>`:`<b>${esc(o.key)}</b>`;
-d.innerHTML=`<span style="display:inline-block;vertical-align:middle;margin-right:6px">${bshp(18,BASE_COL,di.od)}</span>${keyHtml} ${esc(o.customer)}<br><small>${esc(o.priority||'')} · ${esc(o.title)} · ${esc(o.address||'no address')} · <span${di.od?' style="color:#c62828;font-weight:700"':''}>${esc(di.txt)}</span> · ${esc(o.wo||'')}${o.appointment?'':' · unscheduled'}</small>`;
+d.innerHTML=`<span style="display:inline-block;vertical-align:middle;margin-right:6px">${bshp(18,BASE_COL,di.od)}</span>${keyHtml} ${esc(o.customer)}<br><small>${esc(o.priority||'')} · ${esc(o.title)} · ${esc(o.address||'no address')} · <span${di.od?' style="color:#c62828;font-weight:700"':''}>${esc(di.txt)}</span> · ${esc(o.wo||'')}${o.appointment?'':' · unscheduled'}${note||''}</small>`;
 d.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
-if(o.lat)d.onclick=()=>{const m=markers['base:'+o.key];if(!m)return;map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}};
+if(o.lat){const pb=document.createElement('button');pb.type='button';pb.className='pinbtn'+(pinned.has(baseId(o))?' on':'');pb.title=pinned.has(baseId(o))?'Unpin from map':'Keep on map';pb.setAttribute('aria-label',pb.title);pb.setAttribute('aria-pressed',pinned.has(baseId(o))?'true':'false');pb.innerHTML=PIN_SVG;
+pb.onclick=e=>{e.stopPropagation();if(pinned.has(baseId(o)))pinned.delete(baseId(o));else pinned.add(baseId(o));savePinned();render()};d.prepend(pb);
+d.onclick=()=>{const m=markers[baseId(o)];if(!m)return;map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}}}
 list.appendChild(d)}
-const baseItems=B.filter(bvis);baseItems.forEach(o=>{if(o.lat)addBase(o)});
+B.forEach(o=>{if(o.lat&&(bvis(o)||pinned.has(baseId(o))))addBase(o)});const baseItems=B.filter(bvis);
 const pbar=document.getElementById('pins');
-if(pinned.size){pbar.hidden=false;pbar.innerHTML='';const s=document.createElement('span');s.textContent=pinned.size+(pinned.size===1?' project':' projects')+' pinned on the map';const c=document.createElement('button');c.type='button';c.textContent='Clear';c.title='Clear all pinned projects';c.onclick=()=>{pinned.clear();savePinned();render()};pbar.appendChild(s);pbar.appendChild(c)}
+if(pinned.size){pbar.hidden=false;pbar.innerHTML='';const nP=[...pinned].filter(id=>!String(id).startsWith('base:')).length,nB=pinned.size-nP;const s=document.createElement('span');s.textContent=(nP&&nB?nP+(nP===1?' project':' projects')+' and '+nB+' BASE ticket'+(nB===1?'':'s'):nB?nB+' BASE ticket'+(nB===1?'':'s'):pinned.size+(pinned.size===1?' project':' projects'))+' pinned on the map';const c=document.createElement('button');c.type='button';c.textContent='Clear';c.title='Clear all pins';c.onclick=()=>{pinned.clear();savePinned();render()};pbar.appendChild(s);pbar.appendChild(c)}
 else{pbar.hidden=true;pbar.innerHTML=''}
-const pinnedList=P.filter(o=>pinned.has(o.id));
-if(pinnedList.length){const h=document.createElement('div');h.style.cssText='padding:6px 10px;font-weight:600;font-size:13px;color:#111;background:#ffe082;display:flex;align-items:center;gap:8px';h.textContent='Pinned ('+pinnedList.length+')';list.appendChild(h);pinnedList.forEach(o=>addRow(o,vis(o)?'':' · hidden by filter'))}
+const pinnedList=P.filter(o=>pinned.has(o.id));const pinnedBase=B.filter(o=>pinned.has(baseId(o)));
+if(pinnedList.length||pinnedBase.length){const h=document.createElement('div');h.style.cssText='padding:6px 10px;font-weight:600;font-size:13px;color:#111;background:#ffe082;display:flex;align-items:center;gap:8px';h.textContent='Pinned ('+(pinnedList.length+pinnedBase.length)+')';list.appendChild(h);pinnedList.forEach(o=>addRow(o,vis(o)?'':' · hidden by filter'));pinnedBase.forEach(o=>addBaseRow(o,bvis(o)?'':' · hidden by filter'))}
 if(baseItems.length){const h=document.createElement('div');h.style.cssText='padding:6px 10px;font-weight:600;font-size:13px;color:#fff;background:'+BASE_COL+';display:flex;align-items:center;gap:8px';h.innerHTML=bshp(16,'#00695c',false)+'<span>BASE Service ('+baseItems.length+')</span>';list.appendChild(h);baseItems.slice().sort((a,c)=>(a.due||'9').localeCompare(c.due||'9')).forEach(addBaseRow)}
 CATS.forEach(cg=>{const items=P.filter(o=>o.cat===cg.k&&vis(o));if(!items.length)return;
  const h=document.createElement('div');h.style.cssText='padding:6px 10px;font-weight:600;font-size:13px;color:#fff;background:#37474f;display:flex;align-items:center;gap:8px';h.innerHTML=shp(cg.k,'#cfd8dc',16,1)+'<span>'+esc(cg.n)+' ('+items.length+')</span>';list.appendChild(h);
