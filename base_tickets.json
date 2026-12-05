@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:19:03-0700",
+ "generated": "2026-12-04T17:09:24-0700",
  "as_of": "2026-12-04",
  "tickets": [
   {
@@ -18,6 +18,15 @@
    "matched_address": "733 EL PARQUE DR, EL PASO, TX, 79912",
    "appointment": null,
    "fsm": null,
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-n5c",
    "companycam": null
   },
@@ -38,6 +47,15 @@
    "matched_address": "1225 CALLE LAGO DR, EL PASO, TX, 79912",
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004281001",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-msp"
   },
   {
@@ -56,6 +74,15 @@
    "matched_address": "8628 LAKEHURST RD, EL PASO, TX, 79912",
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004242972",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mmy",
    "companycam": null
   },
@@ -74,8 +101,17 @@
    "lng": -106.522833462596,
    "geocode": "census",
    "matched_address": "6225 VIA SERENA DR, EL PASO, TX, 79912",
-   "appointment": null,
+   "appointment": "AP-3252 \u00b7 *Matthew Dovali \u00b7 Tue 12/08 12:00 PM MST \u2013 02:00 PM MST (Scheduled)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228542",
+   "schedule": {
+    "scheduled": true,
+    "date": "2026-12-08",
+    "date_label": "Tue 12/8",
+    "tech": "Matthew Dovali (lead)",
+    "window": "12:00 PM \u2013 2:00 PM MST",
+    "label": "Scheduled Tue 12/8 \u00b7 Matthew Dovali (lead) \u00b7 12:00 PM \u2013 2:00 PM MST",
+    "source": "fsm"
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mhx"
   },
   {
@@ -95,6 +131,15 @@
    "matched_address": "6890 OVEJA AVE, EL PASO, TX, 79912",
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004225868",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mhw"
   },
   {
@@ -112,8 +157,17 @@
    "lng": -106.529801435695,
    "geocode": "census",
    "matched_address": "6228 BRISA DEL MAR DR, EL PASO, TX, 79912",
-   "appointment": null,
+   "appointment": "AP-3251 \u00b7 *Matthew Dovali \u00b7 Tue 12/08 10:00 AM MST \u2013 12:00 PM MST (Scheduled)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226688",
+   "schedule": {
+    "scheduled": true,
+    "date": "2026-12-08",
+    "date_label": "Tue 12/8",
+    "tech": "Matthew Dovali (lead)",
+    "window": "10:00 AM \u2013 12:00 PM MST",
+    "label": "Scheduled Tue 12/8 \u00b7 Matthew Dovali (lead) \u00b7 10:00 AM \u2013 12:00 PM MST",
+    "source": "fsm"
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-md1"
   },
   {
@@ -132,6 +186,15 @@
    "matched_address": "655 EL PARQUE DR, EL PASO, TX, 79912",
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004225857",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-ma6",
    "companycam": null
   },
@@ -152,6 +215,15 @@
    "matched_address": "6060 BANDOLERO DR, EL PASO, TX, 79912",
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226675",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m84"
   },
   {
@@ -168,8 +240,17 @@
    "lng": -106.552289994457,
    "geocode": "census",
    "matched_address": "709 VILLA VANESSA DR, EL PASO, TX, 79912",
-   "appointment": null,
+   "appointment": "AP-3243 \u00b7 *Mike Rivera \u00b7 Mon 12/07 08:00 AM MST \u2013 10:00 AM MST (Scheduled)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228532",
+   "schedule": {
+    "scheduled": true,
+    "date": "2026-12-07",
+    "date_label": "Mon 12/7",
+    "tech": "Mike Rivera (lead)",
+    "window": "8:00 AM \u2013 10:00 AM MST",
+    "label": "Scheduled Mon 12/7 \u00b7 Mike Rivera (lead) \u00b7 8:00 AM \u2013 10:00 AM MST",
+    "source": "fsm"
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m7k",
    "companycam": null
   },
@@ -188,8 +269,17 @@
    "lng": -106.549458810199,
    "geocode": "census",
    "matched_address": "804 VILLA FLORES DR, EL PASO, TX, 79912",
-   "appointment": null,
+   "appointment": "AP-3250 \u00b7 *Matthew Dovali \u00b7 Tue 12/08 08:00 AM MST \u2013 10:00 AM MST (Scheduled)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228521",
+   "schedule": {
+    "scheduled": true,
+    "date": "2026-12-08",
+    "date_label": "Tue 12/8",
+    "tech": "Matthew Dovali (lead)",
+    "window": "8:00 AM \u2013 10:00 AM MST",
+    "label": "Scheduled Tue 12/8 \u00b7 Matthew Dovali (lead) \u00b7 8:00 AM \u2013 10:00 AM MST",
+    "source": "fsm"
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m1g"
   },
   {
@@ -207,8 +297,17 @@
    "lng": -106.548092664131,
    "geocode": "census",
    "matched_address": "6928 VILLA HERMOSA DR, EL PASO, TX, 79912",
-   "appointment": "AP-3233 \u00b7 Oscar Morales \u00b7 Mon 12/07 12:00 PM MST \u2013 02:00 PM MST (Dispatched)",
+   "appointment": "AP-3233 \u00b7 'Luke Perea, *Mike Rivera (lead) \u00b7 Mon 12/07 12:00 PM MST \u2013 02:00 PM MST (Dispatched)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226664",
+   "schedule": {
+    "scheduled": true,
+    "date": "2026-12-07",
+    "date_label": "Mon 12/7",
+    "tech": "Mike Rivera (lead), Luke Perea",
+    "window": "12:00 PM \u2013 2:00 PM MST",
+    "label": "Scheduled Mon 12/7 \u00b7 Mike Rivera (lead), Luke Perea \u00b7 12:00 PM \u2013 2:00 PM MST",
+    "source": "fsm"
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-kv6"
   },
   {
@@ -227,8 +326,17 @@
    "lng": -106.55900253377,
    "geocode": "census",
    "matched_address": "570 KIEFFER LN, EL PASO, TX, 79912",
-   "appointment": "AP-3218 \u00b7 Luke Perea, Oscar Morales (lead) \u00b7 Thu 12/03 10:30 AM MST \u2013 12:30 PM MST (Dispatched)",
+   "appointment": "AP-3218 \u00b7 'Luke Perea, *Mike Rivera (lead) \u00b7 Mon 12/07 10:00 AM MST \u2013 12:00 PM MST (Dispatched)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228510",
+   "schedule": {
+    "scheduled": true,
+    "date": "2026-12-07",
+    "date_label": "Mon 12/7",
+    "tech": "Mike Rivera (lead), Luke Perea",
+    "window": "10:00 AM \u2013 12:00 PM MST",
+    "label": "Scheduled Mon 12/7 \u00b7 Mike Rivera (lead), Luke Perea \u00b7 10:00 AM \u2013 12:00 PM MST",
+    "source": "fsm"
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-kv9"
   },
   {
@@ -247,8 +355,17 @@
    "lng": -106.53399011311,
    "geocode": "census",
    "matched_address": "6360 LA POSTA DR, EL PASO, TX, 79912",
-   "appointment": "AP-3209 \u00b7 Luke Perea, Oscar Morales (lead) \u00b7 Thu 12/03 01:00 PM MST \u2013 03:00 PM MST (Dispatched)",
+   "appointment": "AP-3209 \u00b7 'Luke Perea, *Mike Rivera (lead) \u00b7 Mon 12/07 02:00 PM MST \u2013 04:00 PM MST (Dispatched)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000003749254",
+   "schedule": {
+    "scheduled": true,
+    "date": "2026-12-07",
+    "date_label": "Mon 12/7",
+    "tech": "Mike Rivera (lead), Luke Perea",
+    "window": "2:00 PM \u2013 4:00 PM MST",
+    "label": "Scheduled Mon 12/7 \u00b7 Mike Rivera (lead), Luke Perea \u00b7 2:00 PM \u2013 4:00 PM MST",
+    "source": "fsm"
+   },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-gpk"
   }
  ],
