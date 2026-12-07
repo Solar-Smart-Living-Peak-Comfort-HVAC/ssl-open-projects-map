@@ -9,9 +9,9 @@
       "priority": "High",
       "due": "2026-12-18",
       "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001251SVC",
-      "wo": "26WO-2810",
-      "schedule_sync": "Unscheduled"
+      "wo": "26WO-2810"
     },
     {
       "key": "deps-msp",
@@ -33,9 +33,9 @@
       "priority": "High",
       "due": "2026-12-09",
       "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001232SVC",
-      "wo": "26WO-2782",
-      "schedule_sync": "Unscheduled"
+      "wo": "26WO-2782"
     },
     {
       "key": "deps-mhw",
@@ -45,9 +45,9 @@
       "priority": "High",
       "due": "2026-12-08",
       "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001226SVC",
       "wo": "26WO-2779",
-      "schedule_sync": "Unscheduled",
       "companycam": "https://app.companycam.com/projects/111388012"
     },
     {
@@ -58,9 +58,9 @@
       "priority": "Medium",
       "due": "2026-12-11",
       "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001224SVC",
-      "wo": "26WO-2777",
-      "schedule_sync": "Unscheduled"
+      "wo": "26WO-2777"
     },
     {
       "key": "deps-m84",
@@ -70,9 +70,9 @@
       "priority": "Medium",
       "due": "2026-12-10",
       "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001223SVC",
       "wo": "26WO-2776",
-      "schedule_sync": "Unscheduled",
       "companycam": "https://app.companycam.com/projects/112810300"
     },
     {
@@ -83,9 +83,9 @@
       "priority": "High",
       "due": "2026-12-03",
       "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001222SVC",
-      "wo": "26WO-2775",
-      "schedule_sync": "Unscheduled"
+      "wo": "26WO-2775"
     },
     {
       "key": "deps-mhx",
@@ -95,10 +95,10 @@
       "priority": "High",
       "due": "2026-12-08",
       "state": "Scheduled",
+      "scheduled_for": "2026-12-08",
+      "schedule_sync": "Scheduled 12/8 Matthew Dovali 12\u20132 PM",
       "svc_job": "26001227SVC",
       "wo": "26WO-2780",
-      "scheduled_for": "2026-12-08",
-      "schedule_sync": "Scheduled 12/8 Matthew Dovali 12–2 PM",
       "companycam": "https://app.companycam.com/projects/114981878"
     },
     {
@@ -109,10 +109,10 @@
       "priority": "High",
       "due": "2026-12-07",
       "state": "Scheduled",
+      "scheduled_for": "2026-12-08",
+      "schedule_sync": "Scheduled 12/8 Matthew Dovali 10 AM\u201312 PM",
       "svc_job": "26001225SVC",
       "wo": "26WO-2778",
-      "scheduled_for": "2026-12-08",
-      "schedule_sync": "Scheduled 12/8 Matthew Dovali 10 AM–12 PM",
       "companycam": "https://app.companycam.com/projects/112948612"
     },
     {
@@ -123,37 +123,11 @@
       "priority": "High",
       "due": "2026-12-01",
       "state": "Scheduled",
+      "scheduled_for": "2026-12-08",
+      "schedule_sync": "Scheduled 12/8 Matthew Dovali 8\u201310 AM",
       "svc_job": "26001221SVC",
       "wo": "26WO-2774",
-      "scheduled_for": "2026-12-08",
-      "schedule_sync": "Scheduled 12/8 Matthew Dovali 8–10 AM",
       "companycam": "https://app.companycam.com/projects/116111565"
-    },
-    {
-      "key": "deps-kv9",
-      "customer": "Alexis Dominguez",
-      "address": "570 Kieffer Ln, El Paso, TX",
-      "title": "Gateway or Telemetry Offline",
-      "priority": "High",
-      "due": "2026-11-30",
-      "state": "Scheduled",
-      "svc_job": "26001220SVC",
-      "wo": "26WO-2773",
-      "scheduled_for": "2026-12-07",
-      "companycam": "https://app.companycam.com/projects/117809680"
-    },
-    {
-      "key": "deps-kv6",
-      "customer": "Michelle Moe",
-      "address": "6928 Villa Hermosa Dr, El Paso, TX",
-      "title": "Home Electrical Issue - Multiple outlets and lights not working after panel upgrade",
-      "priority": "Medium",
-      "due": "2026-12-07",
-      "state": "Scheduled",
-      "svc_job": "26001219SVC",
-      "wo": "26WO-2772",
-      "scheduled_for": "2026-12-07",
-      "companycam": "https://app.companycam.com/projects/114013558"
     },
     {
       "key": "deps-gpk",
@@ -163,10 +137,10 @@
       "priority": "High",
       "due": "2026-10-06",
       "state": "Scheduled",
+      "scheduled_for": "2026-12-07",
+      "schedule_sync": "Scheduled 12/7 Mike Rivera 2\u20134 PM",
       "svc_job": "2600985SVC",
       "wo": "26WO-2285",
-      "scheduled_for": "2026-12-07",
-      "schedule_sync": "Scheduled 12/7 Mike Rivera 2–4 PM",
       "companycam": "https://app.companycam.com/projects/115098601"
     }
   ]
