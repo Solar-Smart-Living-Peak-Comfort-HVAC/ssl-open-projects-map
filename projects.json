@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:55:44-0700",
+ "generated": "2026-12-07T07:01:04-0700",
  "projects": [
   {
    "prj": "PRJ-242",
@@ -585,8 +585,8 @@
    "prj": "PRJ-205",
    "id": "1521004000001152057",
    "name": "Martinez, Nancy - 12825 Giovanni Grajeda Avenue - 10/16/2026",
-   "stage": "04. Ops Review",
-   "color": "#AB7D0C",
+   "stage": "06. Ready To Schedule",
+   "color": "#084A99",
    "group": "EE Install",
    "address": "12825 Giovanni Grajeda Ave, Horizon City, TX 79928",
    "lat": 31.693827701878043,
@@ -1725,8 +1725,8 @@
    "prj": "PRJ-74",
    "id": "1521004000000411066",
    "name": "Shepard, Del - 2601073BATT/HVAC/HDM - 7/17/2026",
-   "stage": "15. Utility Inspection",
-   "color": "#6B7C8D",
+   "stage": "16. OPS Completed",
+   "color": "#117385",
    "group": "EE + HVAC Install",
    "address": "2013 Pier Ln, El Paso, TX 79936",
    "lat": 31.7717499608721,
