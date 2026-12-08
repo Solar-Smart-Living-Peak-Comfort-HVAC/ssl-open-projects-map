@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:57:44-0700",
+ "generated": "2026-12-08T06:59:48-0700",
  "projects": [
   {
    "prj": "PRJ-242",
@@ -185,8 +185,8 @@
    "prj": "PRJ-233",
    "id": "1521004000001555003",
    "name": "Coll, Elizabeth - 7625 El Centro Boulevard - 11/20/2026",
-   "stage": "01. New",
-   "color": "#F5EE76",
+   "stage": "02. Engineering Prep",
+   "color": "#75ADF0",
    "group": "EE Install",
    "address": "7625 1 El Centro Blvd, Las Cruces, NM 88012",
    "lat": 32.4320319,
