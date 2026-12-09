@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T06:57:54-0700",
+ "generated": "2026-12-09T10:53:47-0700",
  "projects": [
   {
    "prj": "PRJ-242",
@@ -265,8 +265,8 @@
    "prj": "PRJ-223",
    "id": "1521004000001398053",
    "name": "Morlan, William - 4903 Briareus Drive - 11/06/2026",
-   "stage": "09. WO In Progress",
-   "color": "#BEE7BD",
+   "stage": "11. Installed",
+   "color": "#F9A2C5",
    "group": "EE Install",
    "address": "4903 Briareus Dr, Las Cruces, NM 88005",
    "lat": 32.277264,
@@ -1185,8 +1185,8 @@
    "prj": "PRJ-132",
    "id": "1521004000000532179",
    "name": "Pate, Daniel - 2601084BATT - 8/15/2026",
-   "stage": "14. AHJ Inspection",
-   "color": "#808080",
+   "stage": "15. Utility Inspection",
+   "color": "#6B7C8D",
    "group": "EE Install",
    "address": "83 Diablo Dr, Alamogordo, NM 88310",
    "lat": 32.8288655,
