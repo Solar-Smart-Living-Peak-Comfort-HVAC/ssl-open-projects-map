@@ -76,5 +76,11 @@
   -106.548334199093,
   "census",
   "733 EL PARQUE DR, EL PASO, TX, 79912"
+ ],
+ "1005 Metate Pl, El Paso, TX": [
+  31.86205148922,
+  -106.51621296466,
+  "census",
+  "1005 METATE PL, EL PASO, TX, 79912"
  ]
 }

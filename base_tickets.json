@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T06:52:47-0700",
+ "generated": "2026-12-10T07:19:11-0700",
  "as_of": "2026-12-10",
  "tickets": [
   {
@@ -12,6 +12,7 @@
    "state": "Created",
    "svc_job": "26001251SVC",
    "wo": "26WO-2810",
+   "schedule_sync": "Unscheduled",
    "lat": 31.85447479509,
    "lng": -106.548334199093,
    "geocode": "census",
@@ -154,7 +155,7 @@
    "priority": "Medium",
    "due": "2026-12-10",
    "state": "Created",
-   "schedule_sync": "Scheduled 12/15 Matthew Dovali 1\u20133 PM",
+   "schedule_sync": "Unscheduled",
    "svc_job": "26001223SVC",
    "wo": "26WO-2776",
    "companycam": "https://app.companycam.com/projects/112810300",
@@ -165,13 +166,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226675",
    "schedule": {
-    "scheduled": true,
+    "scheduled": false,
     "date": null,
     "date_label": null,
     "tech": null,
     "window": null,
-    "label": "Scheduled 12/15 Matthew Dovali 1\u20133 PM",
-    "source": "sheet"
+    "label": "Unscheduled",
+    "source": null
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m84"
   },
@@ -212,7 +213,7 @@
    "priority": "High",
    "due": "2026-12-08",
    "state": "Created",
-   "schedule_sync": "Unscheduled",
+   "schedule_sync": "Scheduled 12/15 Matthew Dovali 3\u20134 PM",
    "svc_job": "26001227SVC",
    "wo": "26WO-2780",
    "companycam": "https://app.companycam.com/projects/114981878",
@@ -242,7 +243,7 @@
    "due": "2026-12-07",
    "state": "Scheduled",
    "scheduled_for": "2026-12-08",
-   "schedule_sync": "Scheduled 12/15 Matthew Dovali 3\u20134 PM",
+   "schedule_sync": "Scheduled 12/15 Matthew Dovali 1\u20133 PM",
    "svc_job": "26001225SVC",
    "wo": "26WO-2778",
    "companycam": "https://app.companycam.com/projects/112948612",
@@ -272,7 +273,7 @@
    "due": "2026-12-01",
    "state": "Scheduled",
    "scheduled_for": "2026-12-08",
-   "schedule_sync": "Unscheduled",
+   "schedule_sync": "Scheduled 12/15 Matthew Dovali 10 AM\u201312 PM",
    "svc_job": "26001221SVC",
    "wo": "26WO-2774",
    "companycam": "https://app.companycam.com/projects/116111565",
@@ -321,6 +322,32 @@
     "source": null
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-gpk"
+  },
+  {
+   "key": "deps-7ro",
+   "customer": "",
+   "address": "1005 Metate Pl, El Paso, TX",
+   "title": "1005 METATE PL, EL PASO | Multiple issues, see full description. [MOLEX BM]",
+   "priority": "Lowest",
+   "due": "2027-01-01",
+   "state": "Created",
+   "lat": 31.86205148922,
+   "lng": -106.51621296466,
+   "geocode": "census",
+   "matched_address": "1005 METATE PL, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": null,
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-7ro",
+   "companycam": null
   }
  ],
  "geocode_failures": []
