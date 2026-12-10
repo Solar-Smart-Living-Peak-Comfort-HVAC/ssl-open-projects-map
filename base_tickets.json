@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T10:48:46-0700",
+ "generated": "2026-12-10T14:50:10-0700",
  "as_of": "2026-12-10",
  "tickets": [
   {
@@ -221,15 +221,15 @@
    "lng": -106.522833462596,
    "geocode": "census",
    "matched_address": "6225 VIA SERENA DR, EL PASO, TX, 79912",
-   "appointment": "AP-3252 \u00b7 *Matthew Dovali \u00b7 Tue 12/15 03:00 PM MST \u2013 04:00 PM MST (Dispatched)",
+   "appointment": "AP-3252 \u00b7 *Matthew Dovali \u00b7 Fri 12/11 10:00 AM MST \u2013 12:00 PM MST (Dispatched)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228542",
    "schedule": {
     "scheduled": true,
-    "date": "2026-12-15",
-    "date_label": "Tue 12/15",
+    "date": "2026-12-11",
+    "date_label": "Fri 12/11",
     "tech": "Matthew Dovali (lead)",
-    "window": "3:00 PM \u2013 4:00 PM MST",
-    "label": "Scheduled Tue 12/15 \u00b7 Matthew Dovali (lead) \u00b7 3:00 PM \u2013 4:00 PM MST",
+    "window": "10:00 AM \u2013 12:00 PM MST",
+    "label": "Scheduled Fri 12/11 \u00b7 Matthew Dovali (lead) \u00b7 10:00 AM \u2013 12:00 PM MST",
     "source": "fsm"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mhx"
