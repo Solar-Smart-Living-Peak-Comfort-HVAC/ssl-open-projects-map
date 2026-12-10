@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "tickets": [
     {
       "key": "deps-n5c",
@@ -9,7 +9,6 @@
       "priority": "High",
       "due": "2026-12-18",
       "state": "Created",
-      "schedule_sync": "Unscheduled",
       "svc_job": "26001251SVC",
       "wo": "26WO-2810"
     },
@@ -23,7 +22,8 @@
       "state": "Created",
       "svc_job": "26001243SVC",
       "wo": "26WO-2792",
-      "companycam": "https://app.companycam.com/projects/117705510"
+      "companycam": "https://app.companycam.com/projects/117705510",
+      "schedule_sync": "Unscheduled"
     },
     {
       "key": "deps-mmy",
@@ -70,7 +70,7 @@
       "priority": "Medium",
       "due": "2026-12-10",
       "state": "Created",
-      "schedule_sync": "Unscheduled",
+      "schedule_sync": "Scheduled 12/15 Matthew Dovali 1\u20133 PM",
       "svc_job": "26001223SVC",
       "wo": "26WO-2776",
       "companycam": "https://app.companycam.com/projects/112810300"
@@ -94,9 +94,8 @@
       "title": "Gateway or Telemetry Offline",
       "priority": "High",
       "due": "2026-12-08",
-      "state": "Scheduled",
-      "scheduled_for": "2026-12-08",
-      "schedule_sync": "Scheduled 12/8 Matthew Dovali 12\u20132 PM",
+      "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001227SVC",
       "wo": "26WO-2780",
       "companycam": "https://app.companycam.com/projects/114981878"
@@ -110,7 +109,7 @@
       "due": "2026-12-07",
       "state": "Scheduled",
       "scheduled_for": "2026-12-08",
-      "schedule_sync": "Scheduled 12/8 Matthew Dovali 10 AM\u201312 PM",
+      "schedule_sync": "Scheduled 12/15 Matthew Dovali 3\u20134 PM",
       "svc_job": "26001225SVC",
       "wo": "26WO-2778",
       "companycam": "https://app.companycam.com/projects/112948612"
@@ -124,7 +123,7 @@
       "due": "2026-12-01",
       "state": "Scheduled",
       "scheduled_for": "2026-12-08",
-      "schedule_sync": "Scheduled 12/8 Matthew Dovali 8\u201310 AM",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001221SVC",
       "wo": "26WO-2774",
       "companycam": "https://app.companycam.com/projects/116111565"
@@ -136,9 +135,8 @@
       "title": "Hub Internal Failure - (INV Error 610, Hub Error 704) | Need Meter pull",
       "priority": "High",
       "due": "2026-10-06",
-      "state": "Scheduled",
-      "scheduled_for": "2026-12-07",
-      "schedule_sync": "Scheduled 12/7 Mike Rivera 2\u20134 PM",
+      "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "2600985SVC",
       "wo": "26WO-2285",
       "companycam": "https://app.companycam.com/projects/115098601"
