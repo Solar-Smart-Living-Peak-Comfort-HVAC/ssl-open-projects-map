@@ -1,17 +1,36 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "tickets": [
     {
-      "key": "deps-n5c",
-      "customer": "Maria Luisa Marquez",
-      "address": "733 El Parque Dr, El Paso, TX",
+      "key": "deps-nn9",
+      "customer": "Carlos Villa",
+      "address": "6933 Granero Dr, El Paso, TX",
+      "title": "BM Offline",
+      "priority": "Low",
+      "due": "2027-01-08",
+      "state": "Created",
+      "companycam": "https://app.companycam.com/projects/117809752"
+    },
+    {
+      "key": "deps-nn8",
+      "customer": "Patty Avila",
+      "address": "500 Candado Pl, El Paso, TX",
       "title": "Gateway or Telemetry Offline",
       "priority": "High",
-      "due": "2026-12-18",
+      "due": "2026-12-25",
+      "state": "Created"
+    },
+    {
+      "key": "deps-nn0",
+      "customer": "Sharlene Tandy",
+      "address": "6605 Tarascas Dr, El Paso, TX",
+      "title": "Gateway or Telemetry Offline",
+      "priority": "High",
+      "due": "2026-12-25",
       "state": "Created",
-      "svc_job": "26001251SVC",
-      "wo": "26WO-2810",
-      "schedule_sync": "Unscheduled"
+      "schedule_sync": "Unscheduled",
+      "svc_job": "26001280SVC",
+      "wo": "26WO-2834"
     },
     {
       "key": "deps-msp",
@@ -21,10 +40,10 @@
       "priority": "Medium",
       "due": "2026-12-21",
       "state": "Created",
+      "schedule_sync": "Unscheduled",
       "svc_job": "26001243SVC",
       "wo": "26WO-2792",
-      "companycam": "https://app.companycam.com/projects/117705510",
-      "schedule_sync": "Unscheduled"
+      "companycam": "https://app.companycam.com/projects/117705510"
     },
     {
       "key": "deps-mmy",
@@ -37,19 +56,6 @@
       "schedule_sync": "Unscheduled",
       "svc_job": "26001232SVC",
       "wo": "26WO-2782"
-    },
-    {
-      "key": "deps-mhw",
-      "customer": "Karla Benitez",
-      "address": "6890 Oveja Ave, El Paso, TX",
-      "title": "Gateway or Telemetry Offline",
-      "priority": "High",
-      "due": "2026-12-08",
-      "state": "Created",
-      "schedule_sync": "Unscheduled",
-      "svc_job": "26001226SVC",
-      "wo": "26WO-2779",
-      "companycam": "https://app.companycam.com/projects/111388012"
     },
     {
       "key": "deps-ma6",
@@ -89,17 +95,67 @@
       "wo": "26WO-2775"
     },
     {
+      "key": "deps-gpk",
+      "customer": "Patricia Azarcon Samonte",
+      "address": "6360 La Posta Dr, El Paso, TX",
+      "title": "Hub Internal Failure - (INV Error 610, Hub Error 704) | Need Meter pull",
+      "priority": "High",
+      "due": "2026-10-06",
+      "state": "Created",
+      "schedule_sync": "Unscheduled",
+      "svc_job": "2600985SVC",
+      "wo": "26WO-2285",
+      "companycam": "https://app.companycam.com/projects/115098601"
+    },
+    {
+      "key": "deps-7ro",
+      "customer": "",
+      "address": "1005 Metate Pl, El Paso, TX",
+      "title": "1005 METATE PL, EL PASO | Multiple issues, see full description. [MOLEX BM]",
+      "priority": "Lowest",
+      "due": "2027-01-01",
+      "state": "Created"
+    },
+    {
+      "key": "deps-n5c",
+      "customer": "Maria Luisa Marquez",
+      "address": "733 El Parque Dr, El Paso, TX",
+      "title": "Gateway or Telemetry Offline",
+      "priority": "High",
+      "due": "2026-12-18",
+      "state": "Scheduled",
+      "scheduled_for": "2026-12-14",
+      "schedule_sync": "Unscheduled",
+      "svc_job": "26001251SVC",
+      "wo": "26WO-2810"
+    },
+    {
       "key": "deps-mhx",
       "customer": "Susan Reichert",
       "address": "6225 Via Serena Dr, El Paso, TX",
       "title": "Gateway or Telemetry Offline",
       "priority": "High",
       "due": "2026-12-08",
-      "state": "Created",
+      "state": "Scheduled",
+      "scheduled_for": "2026-12-11",
       "schedule_sync": "Scheduled 12/15 Matthew Dovali 3–4 PM",
       "svc_job": "26001227SVC",
       "wo": "26WO-2780",
       "companycam": "https://app.companycam.com/projects/114981878"
+    },
+    {
+      "key": "deps-mhw",
+      "customer": "Karla Benitez",
+      "address": "6890 Oveja Ave, El Paso, TX",
+      "title": "Gateway or Telemetry Offline",
+      "priority": "High",
+      "due": "2026-12-08",
+      "state": "Scheduled",
+      "scheduled_for": "2026-12-14",
+      "schedule_sync": "Unscheduled",
+      "svc_job": "26001226SVC",
+      "wo": "26WO-2779",
+      "companycam": "https://app.companycam.com/projects/111388012"
     },
     {
       "key": "deps-md1",
@@ -128,28 +184,6 @@
       "svc_job": "26001221SVC",
       "wo": "26WO-2774",
       "companycam": "https://app.companycam.com/projects/116111565"
-    },
-    {
-      "key": "deps-gpk",
-      "customer": "Patricia Azarcon Samonte",
-      "address": "6360 La Posta Dr, El Paso, TX",
-      "title": "Hub Internal Failure - (INV Error 610, Hub Error 704) | Need Meter pull",
-      "priority": "High",
-      "due": "2026-10-06",
-      "state": "Created",
-      "schedule_sync": "Unscheduled",
-      "svc_job": "2600985SVC",
-      "wo": "26WO-2285",
-      "companycam": "https://app.companycam.com/projects/115098601"
-    },
-    {
-      "key": "deps-7ro",
-      "customer": "",
-      "address": "1005 Metate Pl, El Paso, TX",
-      "title": "1005 METATE PL, EL PASO | Multiple issues, see full description. [MOLEX BM]",
-      "priority": "Lowest",
-      "due": "2027-01-01",
-      "state": "Created"
     }
   ]
 }

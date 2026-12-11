@@ -82,5 +82,23 @@
   -106.51621296466,
   "census",
   "1005 METATE PL, EL PASO, TX, 79912"
+ ],
+ "6933 Granero Dr, El Paso, TX": [
+  31.845155237618,
+  -106.545177956526,
+  "census",
+  "6933 GRANERO DR, EL PASO, TX, 79912"
+ ],
+ "500 Candado Pl, El Paso, TX": [
+  31.84678589557,
+  -106.547052779763,
+  "census",
+  "500 CANDADO PL, EL PASO, TX, 79912"
+ ],
+ "6605 Tarascas Dr, El Paso, TX": [
+  31.849726207294,
+  -106.538191533369,
+  "census",
+  "6605 TARASCAS DR, EL PASO, TX, 79912"
  ]
 }
