@@ -15,18 +15,6 @@
       "companycam": "https://app.companycam.com/projects/115098601"
     },
     {
-      "key": "deps-m7k",
-      "customer": "Hector Gayon",
-      "address": "709 Villa Vanessa Dr, El Paso, TX",
-      "title": "Inverter Permanent Standby - Firmware unreadable",
-      "priority": "High",
-      "due": "2026-12-03",
-      "state": "Created",
-      "schedule_sync": "Unscheduled",
-      "svc_job": "26001222SVC",
-      "wo": "26WO-2775"
-    },
-    {
       "key": "deps-ma6",
       "customer": "Reza Ostovar",
       "address": "655 El Parque Dr, El Paso, TX",
@@ -37,19 +25,6 @@
       "schedule_sync": "Unscheduled",
       "svc_job": "26001224SVC",
       "wo": "26WO-2777"
-    },
-    {
-      "key": "deps-msp",
-      "customer": "Aaron Poole",
-      "address": "1225 Calle Lago, El Paso, TX",
-      "title": "Poor Install Quality - Screws fell off the Gen 1 Hub Bracket",
-      "priority": "Medium",
-      "due": "2026-12-21",
-      "state": "Created",
-      "schedule_sync": "Unscheduled",
-      "svc_job": "26001243SVC",
-      "wo": "26WO-2792",
-      "companycam": "https://app.companycam.com/projects/117705510"
     },
     {
       "key": "deps-nn0",
@@ -94,9 +69,9 @@
       "priority": "High",
       "due": "2026-12-28",
       "state": "Created",
-      "companycam": "https://app.companycam.com/projects/117809771",
       "svc_job": "26001288SVC",
-      "wo": "26WO-2842"
+      "wo": "26WO-2842",
+      "companycam": "https://app.companycam.com/projects/117809771"
     },
     {
       "key": "deps-ntz",
@@ -138,9 +113,18 @@
       "priority": "Low",
       "due": "2027-01-12",
       "state": "Created",
-      "companycam": "https://app.companycam.com/projects/117772029",
       "svc_job": "26001290SVC",
-      "wo": "26WO-2844"
+      "wo": "26WO-2844",
+      "companycam": "https://app.companycam.com/projects/117772029"
+    },
+    {
+      "key": "deps-nw5",
+      "customer": "Susan Enney",
+      "address": "7628 Windcrest Dr, El Paso, TX",
+      "title": "BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
+      "priority": "Low",
+      "due": "2027-01-12",
+      "state": "Created"
     },
     {
       "key": "deps-m1g",
@@ -155,6 +139,19 @@
       "svc_job": "26001221SVC",
       "wo": "26WO-2774",
       "companycam": "https://app.companycam.com/projects/116111565"
+    },
+    {
+      "key": "deps-m7k",
+      "customer": "Hector Gayon",
+      "address": "709 Villa Vanessa Dr, El Paso, TX",
+      "title": "Inverter Permanent Standby - Firmware unreadable",
+      "priority": "High",
+      "due": "2026-12-03",
+      "state": "Scheduled",
+      "scheduled_for": "2026-12-16",
+      "schedule_sync": "Unscheduled",
+      "svc_job": "26001222SVC",
+      "wo": "26WO-2775"
     },
     {
       "key": "deps-md1",
@@ -192,24 +189,25 @@
       "priority": "Medium",
       "due": "2026-12-10",
       "state": "Scheduled",
+      "scheduled_for": "2026-12-16",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001223SVC",
       "wo": "26WO-2776",
-      "companycam": "https://app.companycam.com/projects/112810300",
-      "scheduled_for": "2026-12-16"
+      "companycam": "https://app.companycam.com/projects/112810300"
     },
     {
-      "key": "deps-n5c",
-      "customer": "Maria Luisa Marquez",
-      "address": "733 El Parque Dr, El Paso, TX",
-      "title": "Gateway or Telemetry Offline",
-      "priority": "High",
-      "due": "2026-12-18",
+      "key": "deps-msp",
+      "customer": "Aaron Poole",
+      "address": "1225 Calle Lago, El Paso, TX",
+      "title": "Poor Install Quality - Screws fell off the Gen 1 Hub Bracket",
+      "priority": "Medium",
+      "due": "2026-12-21",
       "state": "Scheduled",
-      "scheduled_for": "2026-12-15",
+      "scheduled_for": "2026-12-16",
       "schedule_sync": "Unscheduled",
-      "svc_job": "26001251SVC",
-      "wo": "26WO-2810"
+      "svc_job": "26001243SVC",
+      "wo": "26WO-2792",
+      "companycam": "https://app.companycam.com/projects/117705510"
     }
   ]
 }

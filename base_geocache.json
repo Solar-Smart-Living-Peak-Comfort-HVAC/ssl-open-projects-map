@@ -118,5 +118,11 @@
   -106.538906427526,
   "census",
   "6605 CAMINO FUENTE DR, EL PASO, TX, 79912"
+ ],
+ "7628 Windcrest Dr, El Paso, TX": [
+  31.861832048441,
+  -106.567200828207,
+  "census",
+  "7628 WINDCREST DR, EL PASO, TX, 79912"
  ]
 }
