@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:54:13-0700",
+ "generated": "2026-12-15T14:49:34-0700",
  "projects": [
   {
    "prj": "PRJ-246",
@@ -65,8 +65,8 @@
    "prj": "PRJ-241",
    "id": "1521004000001713003",
    "name": "Chavez, Ruben - 9912 Honolulu Drive - 12/02/2026",
-   "stage": "01. New",
-   "color": "#F5EE76",
+   "stage": "05. Staged",
+   "color": "#98CA3C",
    "group": "Ops Projects",
    "address": "9912 Honolulu Dr, El Paso, TX 79925",
    "lat": 31.774262900000004,
