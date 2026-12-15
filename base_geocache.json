@@ -100,5 +100,23 @@
   -106.538191533369,
   "census",
   "6605 TARASCAS DR, EL PASO, TX, 79912"
+ ],
+ "900 Sun Ridge Dr, El Paso, TX": [
+  31.862208675071,
+  -106.544201016235,
+  "census",
+  "900 SUN RIDGE DR, EL PASO, TX, 79912"
+ ],
+ "7780 Waterhouse Dr, El Paso, TX": [
+  31.851566552771,
+  -106.572094315818,
+  "census",
+  "7780 WATERHOUSE DR, EL PASO, TX, 79912"
+ ],
+ "6605 Camino Fuente Dr, El Paso, TX": [
+  31.851140166514,
+  -106.538906427526,
+  "census",
+  "6605 CAMINO FUENTE DR, EL PASO, TX, 79912"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T14:52:32-0700",
- "as_of": "2026-12-14",
+ "generated": "2026-12-15T06:58:00-0700",
+ "as_of": "2026-12-15",
  "tickets": [
   {
    "key": "deps-gpk",
@@ -58,35 +58,6 @@
     "source": null
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m7k",
-   "companycam": null
-  },
-  {
-   "key": "deps-mmy",
-   "customer": "Rene Armijo",
-   "address": "8628 Lakehurst Rd, El Paso, TX",
-   "title": "Fluctuating Off-Grid Load Voltage (INV Warn 602)",
-   "priority": "High",
-   "due": "2026-12-09",
-   "state": "Created",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001232SVC",
-   "wo": "26WO-2782",
-   "lat": 31.858820016733,
-   "lng": -106.567814836688,
-   "geocode": "census",
-   "matched_address": "8628 LAKEHURST RD, EL PASO, TX, 79912",
-   "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004242972",
-   "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
-    "tech": null,
-    "window": null,
-    "label": "Unscheduled",
-    "source": null
-   },
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mmy",
    "companycam": null
   },
   {
@@ -262,6 +233,58 @@
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nq2"
   },
   {
+   "key": "deps-nsy",
+   "customer": "Eric Benn",
+   "address": "900 Sun Ridge Dr, El Paso, TX",
+   "title": "BM Communication Failure - (BM Protect 411.1 - Stack 2 Module 5) + BM Temperature Sensor Failure - (BM Warn 1040 - Both Stacks ALL Modules)",
+   "priority": "High",
+   "due": "2026-12-28",
+   "state": "Created",
+   "companycam": "https://app.companycam.com/projects/117809771",
+   "lat": 31.862208675071,
+   "lng": -106.544201016235,
+   "geocode": "census",
+   "matched_address": "900 SUN RIDGE DR, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": null,
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nsy"
+  },
+  {
+   "key": "deps-ntz",
+   "customer": "Luz Candia",
+   "address": "7780 Waterhouse Dr, El Paso, TX",
+   "title": "PM Hardware Failure - Short Circuit (PM Error 506.2 AND/OR 506.3), Inverter Issues (Follow Inverter Standby)",
+   "priority": "High",
+   "due": "2026-12-29",
+   "state": "Created",
+   "lat": 31.851566552771,
+   "lng": -106.572094315818,
+   "geocode": "census",
+   "matched_address": "7780 WATERHOUSE DR, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": null,
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-ntz",
+   "companycam": null
+  },
+  {
    "key": "deps-7ro",
    "customer": "",
    "address": "1005 Metate Pl, El Paso, TX",
@@ -314,6 +337,32 @@
     "source": null
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nn9"
+  },
+  {
+   "key": "deps-nu7",
+   "customer": "Anna Furlong",
+   "address": "6605 Camino Fuente Dr, El Paso, TX",
+   "title": "BM Offline",
+   "priority": "Low",
+   "due": "2027-01-12",
+   "state": "Created",
+   "companycam": "https://app.companycam.com/projects/117772029",
+   "lat": 31.851140166514,
+   "lng": -106.538906427526,
+   "geocode": "census",
+   "matched_address": "6605 CAMINO FUENTE DR, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": null,
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nu7"
   },
   {
    "key": "deps-m1g",
@@ -404,6 +453,36 @@
     "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mhw"
+  },
+  {
+   "key": "deps-mmy",
+   "customer": "Rene Armijo",
+   "address": "8628 Lakehurst Rd, El Paso, TX",
+   "title": "Fluctuating Off-Grid Load Voltage (INV Warn 602)",
+   "priority": "High",
+   "due": "2026-12-09",
+   "state": "Scheduled",
+   "scheduled_for": "2026-12-15",
+   "schedule_sync": "Unscheduled",
+   "svc_job": "26001232SVC",
+   "wo": "26WO-2782",
+   "lat": 31.858820016733,
+   "lng": -106.567814836688,
+   "geocode": "census",
+   "matched_address": "8628 LAKEHURST RD, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004242972",
+   "schedule": {
+    "scheduled": true,
+    "date": "2026-12-15",
+    "date_label": "Tue 12/15",
+    "tech": null,
+    "window": null,
+    "label": "Scheduled Tue 12/15",
+    "source": "bos"
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-mmy",
+   "companycam": null
   },
   {
    "key": "deps-n5c",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "tickets": [
     {
       "key": "deps-gpk",
@@ -25,18 +25,6 @@
       "schedule_sync": "Unscheduled",
       "svc_job": "26001222SVC",
       "wo": "26WO-2775"
-    },
-    {
-      "key": "deps-mmy",
-      "customer": "Rene Armijo",
-      "address": "8628 Lakehurst Rd, El Paso, TX",
-      "title": "Fluctuating Off-Grid Load Voltage (INV Warn 602)",
-      "priority": "High",
-      "due": "2026-12-09",
-      "state": "Created",
-      "schedule_sync": "Unscheduled",
-      "svc_job": "26001232SVC",
-      "wo": "26WO-2782"
     },
     {
       "key": "deps-m84",
@@ -112,6 +100,25 @@
       "companycam": "https://app.companycam.com/projects/114981878"
     },
     {
+      "key": "deps-nsy",
+      "customer": "Eric Benn",
+      "address": "900 Sun Ridge Dr, El Paso, TX",
+      "title": "BM Communication Failure - (BM Protect 411.1 - Stack 2 Module 5) + BM Temperature Sensor Failure - (BM Warn 1040 - Both Stacks ALL Modules)",
+      "priority": "High",
+      "due": "2026-12-28",
+      "state": "Created",
+      "companycam": "https://app.companycam.com/projects/117809771"
+    },
+    {
+      "key": "deps-ntz",
+      "customer": "Luz Candia",
+      "address": "7780 Waterhouse Dr, El Paso, TX",
+      "title": "PM Hardware Failure - Short Circuit (PM Error 506.2 AND/OR 506.3), Inverter Issues (Follow Inverter Standby)",
+      "priority": "High",
+      "due": "2026-12-29",
+      "state": "Created"
+    },
+    {
       "key": "deps-7ro",
       "customer": "",
       "address": "1005 Metate Pl, El Paso, TX",
@@ -131,6 +138,16 @@
       "svc_job": "26001283SVC",
       "wo": "26WO-2837",
       "companycam": "https://app.companycam.com/projects/117809752"
+    },
+    {
+      "key": "deps-nu7",
+      "customer": "Anna Furlong",
+      "address": "6605 Camino Fuente Dr, El Paso, TX",
+      "title": "BM Offline",
+      "priority": "Low",
+      "due": "2027-01-12",
+      "state": "Created",
+      "companycam": "https://app.companycam.com/projects/117772029"
     },
     {
       "key": "deps-m1g",
@@ -173,6 +190,19 @@
       "svc_job": "26001226SVC",
       "wo": "26WO-2779",
       "companycam": "https://app.companycam.com/projects/111388012"
+    },
+    {
+      "key": "deps-mmy",
+      "customer": "Rene Armijo",
+      "address": "8628 Lakehurst Rd, El Paso, TX",
+      "title": "Fluctuating Off-Grid Load Voltage (INV Warn 602)",
+      "priority": "High",
+      "due": "2026-12-09",
+      "state": "Scheduled",
+      "scheduled_for": "2026-12-15",
+      "schedule_sync": "Unscheduled",
+      "svc_job": "26001232SVC",
+      "wo": "26WO-2782"
     },
     {
       "key": "deps-n5c",
