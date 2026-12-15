@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T06:55:21-0700",
+ "generated": "2026-12-15T10:54:13-0700",
  "projects": [
   {
    "prj": "PRJ-246",
@@ -125,8 +125,8 @@
    "prj": "PRJ-238",
    "id": "1521004000001695003",
    "name": "San Jose, Mayedel - 5725 Valley Laurel St - 11/29/2026",
-   "stage": "02. Engineering Prep",
-   "color": "#75ADF0",
+   "stage": "03. Utility",
+   "color": "#F5D073",
    "group": "EE Install",
    "address": "5725 Valley Laurel St, El Paso, TX 79932",
    "lat": 31.86329854034945,
@@ -135,8 +135,8 @@
    "phone": "(732) 822-8437",
    "zoho": "https://projects.zoho.com/portal/sslproject1#project/1521004000001695003/dashboard",
    "companycam": "https://app.companycam.com/projects/119603516",
-   "fsm": null,
-   "fsm_wo": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004422177?tab=Service_Appointments",
+   "fsm_wo": "26WO-2845",
    "podium": null,
    "jobType": "ESS",
    "outside": false
@@ -185,8 +185,8 @@
    "prj": "PRJ-235",
    "id": "1521004000001616003",
    "name": "New Mexico Children First - 238 Tierra Vista Drive - 11/24/2026",
-   "stage": "02. Engineering Prep",
-   "color": "#75ADF0",
+   "stage": "03. Utility",
+   "color": "#F5D073",
    "group": "EE Install",
    "address": "238 Tierra Vista Dr, Anthony, NM 88021",
    "lat": 31.9046472,
