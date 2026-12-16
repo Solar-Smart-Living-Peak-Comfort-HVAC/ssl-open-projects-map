@@ -124,5 +124,11 @@
   -106.567200828207,
   "census",
   "7628 WINDCREST DR, EL PASO, TX, 79912"
+ ],
+ "609 Espina Dulce Pl, El Paso, TX": [
+  31.849761613328,
+  -106.535254426009,
+  "census",
+  "609 ESPINA DULCE PL, EL PASO, TX, 79912"
  ]
 }

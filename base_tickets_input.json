@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "tickets": [
     {
       "key": "deps-gpk",
@@ -85,6 +85,27 @@
       "wo": "26WO-2843"
     },
     {
+      "key": "deps-nxg",
+      "customer": "Eric Smith",
+      "address": "609 Espina Dulce Pl, El Paso, TX",
+      "title": "Gateway or Telemetry Offline",
+      "priority": "High",
+      "due": "2026-12-30",
+      "state": "Created",
+      "svc_job": "26001293SVC",
+      "wo": "26WO-2851"
+    },
+    {
+      "key": "deps-nxq",
+      "customer": "Rene Armijo",
+      "address": "8628 Lakehurst Rd, El Paso, TX",
+      "title": "BM or PM Hardware Malfunction - TZ Failure (BM Protect 416.1, PM 416.1)",
+      "priority": "High",
+      "due": "2026-12-30",
+      "state": "Created",
+      "companycam": "https://app.companycam.com/projects/120392072"
+    },
+    {
       "key": "deps-7ro",
       "customer": "",
       "address": "1005 Metate Pl, El Paso, TX",
@@ -92,6 +113,18 @@
       "priority": "Lowest",
       "due": "2027-01-01",
       "state": "Created"
+    },
+    {
+      "key": "deps-nx0",
+      "customer": "Roger De Moor",
+      "address": "6228 Brisa Del Mar Dr, El Paso, TX",
+      "title": "During our site visit the lead battery was dead and the inital issue was cleared.",
+      "priority": "Medium",
+      "due": "2027-01-05",
+      "state": "Created",
+      "svc_job": "26001294SVC",
+      "wo": "26WO-2852",
+      "companycam": "https://app.companycam.com/projects/112948612"
     },
     {
       "key": "deps-nn9",
@@ -124,7 +157,9 @@
       "title": "BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
       "priority": "Low",
       "due": "2027-01-12",
-      "state": "Created"
+      "state": "Created",
+      "svc_job": "26001295SVC",
+      "wo": "26WO-2853"
     },
     {
       "key": "deps-m1g",
@@ -134,7 +169,7 @@
       "priority": "High",
       "due": "2026-12-01",
       "state": "Scheduled",
-      "scheduled_for": "2026-12-08",
+      "scheduled_for": "2026-12-16",
       "schedule_sync": "Scheduled 12/15 Matthew Dovali 10 AM–12 PM",
       "svc_job": "26001221SVC",
       "wo": "26WO-2774",
@@ -152,34 +187,6 @@
       "schedule_sync": "Unscheduled",
       "svc_job": "26001222SVC",
       "wo": "26WO-2775"
-    },
-    {
-      "key": "deps-md1",
-      "customer": "Roger De Moor",
-      "address": "6228 Brisa Del Mar Dr, El Paso, TX",
-      "title": "PM to INV Communication Failure (PM Error 411.0)",
-      "priority": "High",
-      "due": "2026-12-07",
-      "state": "Scheduled",
-      "scheduled_for": "2026-12-08",
-      "schedule_sync": "Scheduled 12/15 Matthew Dovali 1–3 PM",
-      "svc_job": "26001225SVC",
-      "wo": "26WO-2778",
-      "companycam": "https://app.companycam.com/projects/112948612"
-    },
-    {
-      "key": "deps-mhw",
-      "customer": "Karla Benitez",
-      "address": "6890 Oveja Ave, El Paso, TX",
-      "title": "Gateway or Telemetry Offline",
-      "priority": "High",
-      "due": "2026-12-08",
-      "state": "Scheduled",
-      "scheduled_for": "2026-12-15",
-      "schedule_sync": "Unscheduled",
-      "svc_job": "26001226SVC",
-      "wo": "26WO-2779",
-      "companycam": "https://app.companycam.com/projects/111388012"
     },
     {
       "key": "deps-m84",
@@ -203,7 +210,7 @@
       "priority": "Medium",
       "due": "2026-12-21",
       "state": "Scheduled",
-      "scheduled_for": "2026-12-16",
+      "scheduled_for": "2026-12-21",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001243SVC",
       "wo": "26WO-2792",
