@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:50:50-0700",
+ "generated": "2026-12-16T10:49:00-0700",
  "projects": [
   {
    "prj": "PRJ-246",
@@ -345,8 +345,8 @@
    "prj": "PRJ-221",
    "id": "1521004000001402016",
    "name": "Soto, Tania - 9818 Isaac Dr - 11/15/2026",
-   "stage": "14. AHJ Inspection",
-   "color": "#808080",
+   "stage": "11. Installed",
+   "color": "#F9A2C5",
    "group": "EE Install",
    "address": "9818 Isaac DR, El Paso, TX 79928",
    "lat": 31.6682113,
@@ -1205,8 +1205,8 @@
    "prj": "PRJ-133",
    "id": "1521004000000532224",
    "name": "Rodriguez, Ismael - 2601085PV - 8/14/2026",
-   "stage": "07. Scheduled",
-   "color": "#6280e3",
+   "stage": "05. Staged",
+   "color": "#98CA3C",
    "group": "EE Install",
    "address": "1030 Broadmoor Dr, El Paso, TX 79912",
    "lat": 31.85075373119568,
