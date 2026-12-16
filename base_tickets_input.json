@@ -176,33 +176,6 @@
       "companycam": "https://app.companycam.com/projects/116111565"
     },
     {
-      "key": "deps-m7k",
-      "customer": "Hector Gayon",
-      "address": "709 Villa Vanessa Dr, El Paso, TX",
-      "title": "Inverter Permanent Standby - Firmware unreadable",
-      "priority": "High",
-      "due": "2026-12-03",
-      "state": "Scheduled",
-      "scheduled_for": "2026-12-16",
-      "schedule_sync": "Unscheduled",
-      "svc_job": "26001222SVC",
-      "wo": "26WO-2775"
-    },
-    {
-      "key": "deps-m84",
-      "customer": "Danita Welsh",
-      "address": "6060 Bandolero Dr, El Paso, TX",
-      "title": "Negative Power to home - No solar",
-      "priority": "Medium",
-      "due": "2026-12-10",
-      "state": "Scheduled",
-      "scheduled_for": "2026-12-16",
-      "schedule_sync": "Unscheduled",
-      "svc_job": "26001223SVC",
-      "wo": "26WO-2776",
-      "companycam": "https://app.companycam.com/projects/112810300"
-    },
-    {
       "key": "deps-msp",
       "customer": "Aaron Poole",
       "address": "1225 Calle Lago, El Paso, TX",

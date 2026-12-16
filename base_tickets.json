@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:52:43-0700",
+ "generated": "2026-12-16T10:50:47-0700",
  "as_of": "2026-12-16",
  "tickets": [
   {
@@ -422,66 +422,6 @@
     "source": "fsm"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m1g"
-  },
-  {
-   "key": "deps-m7k",
-   "customer": "Hector Gayon",
-   "address": "709 Villa Vanessa Dr, El Paso, TX",
-   "title": "Inverter Permanent Standby - Firmware unreadable",
-   "priority": "High",
-   "due": "2026-12-03",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-16",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001222SVC",
-   "wo": "26WO-2775",
-   "lat": 31.853343502978,
-   "lng": -106.552289994457,
-   "geocode": "census",
-   "matched_address": "709 VILLA VANESSA DR, EL PASO, TX, 79912",
-   "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228532",
-   "schedule": {
-    "scheduled": true,
-    "date": "2026-12-16",
-    "date_label": "Wed 12/16",
-    "tech": null,
-    "window": null,
-    "label": "Scheduled Wed 12/16",
-    "source": "bos"
-   },
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m7k",
-   "companycam": null
-  },
-  {
-   "key": "deps-m84",
-   "customer": "Danita Welsh",
-   "address": "6060 Bandolero Dr, El Paso, TX",
-   "title": "Negative Power to home - No solar",
-   "priority": "Medium",
-   "due": "2026-12-10",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-16",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001223SVC",
-   "wo": "26WO-2776",
-   "companycam": "https://app.companycam.com/projects/112810300",
-   "lat": 31.852646311411,
-   "lng": -106.524949091413,
-   "geocode": "census",
-   "matched_address": "6060 BANDOLERO DR, EL PASO, TX, 79912",
-   "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004226675",
-   "schedule": {
-    "scheduled": true,
-    "date": "2026-12-16",
-    "date_label": "Wed 12/16",
-    "tech": null,
-    "window": null,
-    "label": "Scheduled Wed 12/16",
-    "source": "bos"
-   },
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m84"
   },
   {
    "key": "deps-msp",
