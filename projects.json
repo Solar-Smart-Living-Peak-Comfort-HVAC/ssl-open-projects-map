@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-16T10:49:00-0700",
+ "generated": "2026-12-16T14:52:26-0700",
  "projects": [
+  {
+   "prj": "PRJ-247",
+   "id": "1521004000001839064",
+   "name": "Terrazas, Susana - 12932 Runway Ave - 12/01/2026",
+   "stage": "01. New",
+   "color": "#F5EE76",
+   "group": "EE Install",
+   "address": "12932 Runway Ave, El Paso, TX 79928",
+   "lat": 31.7191539,
+   "lng": -106.2400457,
+   "source": "companycam",
+   "phone": null,
+   "zoho": "https://projects.zoho.com/portal/sslproject1#project/1521004000001839064/dashboard",
+   "companycam": "https://app.companycam.com/projects/112324748",
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004437207?tab=Service_Appointments",
+   "fsm_wo": "26WO-2856",
+   "podium": null,
+   "jobType": "Electrical Work + R&R",
+   "outside": false
+  },
   {
    "prj": "PRJ-246",
    "id": "1521004000001802088",
@@ -365,8 +385,8 @@
    "prj": "PRJ-218",
    "id": "1521004000001366006",
    "name": "Aguirre, Monica Anais - 12162 Royal Woods Drive - 09/21/2026",
-   "stage": "08. Dispatched",
-   "color": "#d0a3f6",
+   "stage": "14. AHJ Inspection",
+   "color": "#808080",
    "group": "EE + HVAC Install",
    "address": "12162 Royal Woods Dr, El Paso, TX 79936",
    "lat": 31.779488899732808,
@@ -1584,7 +1604,7 @@
   {
    "prj": "PRJ-87",
    "id": "1521004000000415213",
-   "name": "Winton Parade of Homes - 2601072PV/HVAC/BATT/EV/MPU - 6/18/2026",
+   "name": "Winton Parade of Homes 2601072PV/HVAC/BATT/EV/MPU - 6/18/2026",
    "stage": "14. AHJ Inspection",
    "color": "#808080",
    "group": "EE + HVAC Install",
