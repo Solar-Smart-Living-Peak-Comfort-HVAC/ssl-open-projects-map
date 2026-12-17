@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "tickets": [
     {
       "key": "deps-gpk",
@@ -106,6 +106,15 @@
       "companycam": "https://app.companycam.com/projects/120392072"
     },
     {
+      "key": "deps-p0m",
+      "customer": "",
+      "address": "750 Martha Gale Dr, El Paso, TX",
+      "title": "BM Communication Failure - (BM Warn 500.0, Warn 500.1: CAN Parallel Failure, BM Error 411.5, BM Protect 500.3, PM Error 411.5, BM Protect 410.2, BM Protect 411.1), BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
+      "priority": "High",
+      "due": "2026-12-31",
+      "state": "Created"
+    },
+    {
       "key": "deps-7ro",
       "customer": "",
       "address": "1005 Metate Pl, El Paso, TX",
@@ -169,7 +178,7 @@
       "priority": "High",
       "due": "2026-12-01",
       "state": "Scheduled",
-      "scheduled_for": "2026-12-16",
+      "scheduled_for": "2026-12-17",
       "schedule_sync": "Scheduled 12/15 Matthew Dovali 10 AM–12 PM",
       "svc_job": "26001221SVC",
       "wo": "26WO-2774",
