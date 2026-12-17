@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:53:44-0700",
+ "generated": "2026-12-17T06:59:00-0700",
  "as_of": "2026-12-16",
  "tickets": [
   {
@@ -410,15 +410,15 @@
    "lng": -106.549458810199,
    "geocode": "census",
    "matched_address": "804 VILLA FLORES DR, EL PASO, TX, 79912",
-   "appointment": "AP-3250 \u00b7 *Mike Rivera \u00b7 Wed 12/16 01:00 PM MST \u2013 03:00 PM MST (Dispatched)",
+   "appointment": "AP-3250 \u00b7 'Luke Perea (lead), (Edgar Andrade \u00b7 Thu 12/17 08:00 AM MST \u2013 10:00 AM MST (Dispatched)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228521",
    "schedule": {
     "scheduled": true,
-    "date": "2026-12-16",
-    "date_label": "Wed 12/16",
-    "tech": "Mike Rivera (lead)",
-    "window": "1:00 PM \u2013 3:00 PM MST",
-    "label": "Scheduled Wed 12/16 \u00b7 Mike Rivera (lead) \u00b7 1:00 PM \u2013 3:00 PM MST",
+    "date": "2026-12-17",
+    "date_label": "Thu 12/17",
+    "tech": "Luke Perea (lead), (Edgar Andrade",
+    "window": "8:00 AM \u2013 10:00 AM MST",
+    "label": "Scheduled Thu 12/17 \u00b7 Luke Perea (lead), (Edgar Andrade \u00b7 8:00 AM \u2013 10:00 AM MST",
     "source": "fsm"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m1g"
