@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T07:00:19-0700",
+ "generated": "2026-12-18T11:00:04-0700",
  "as_of": "2026-12-18",
  "tickets": [
   {
@@ -67,10 +67,11 @@
    "title": "Gateway or Telemetry Offline",
    "priority": "High",
    "due": "2026-12-25",
-   "state": "Created",
+   "state": "Scheduled",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001280SVC",
    "wo": "26WO-2834",
+   "scheduled_for": "2026-12-22",
    "lat": 31.849726207294,
    "lng": -106.538191533369,
    "geocode": "census",
@@ -78,13 +79,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004406227",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-22",
+    "date_label": "Tue 12/22",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Tue 12/22",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nn0",
    "companycam": null
@@ -96,9 +97,10 @@
    "title": "Gateway or Telemetry Offline",
    "priority": "High",
    "due": "2026-12-25",
-   "state": "Created",
+   "state": "Scheduled",
    "svc_job": "26001282SVC",
    "wo": "26WO-2836",
+   "scheduled_for": "2026-12-22",
    "lat": 31.84678589557,
    "lng": -106.547052779763,
    "geocode": "census",
@@ -106,13 +108,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004410345",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-22",
+    "date_label": "Tue 12/22",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Tue 12/22",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nn8",
    "companycam": null
@@ -124,10 +126,11 @@
    "title": "Gateway or Telemetry Offline, Previous Ticket Failure - Electrician Communication",
    "priority": "High",
    "due": "2026-12-25",
-   "state": "Created",
+   "state": "Scheduled",
    "svc_job": "26001284SVC",
    "wo": "26WO-2838",
    "companycam": "https://app.companycam.com/projects/114981878",
+   "scheduled_for": "2026-12-22",
    "lat": 31.865749239555,
    "lng": -106.522833462596,
    "geocode": "census",
@@ -135,13 +138,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004410369",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-22",
+    "date_label": "Tue 12/22",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Tue 12/22",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nq2"
   },
@@ -152,10 +155,11 @@
    "title": "BM Communication Failure - (BM Protect 411.1 - Stack 2 Module 5) + BM Temperature Sensor Failure - (BM Warn 1040 - Both Stacks ALL Modules)",
    "priority": "High",
    "due": "2026-12-28",
-   "state": "Created",
+   "state": "Scheduled",
    "svc_job": "26001288SVC",
    "wo": "26WO-2842",
    "companycam": "https://app.companycam.com/projects/117809771",
+   "scheduled_for": "2026-12-22",
    "lat": 31.862208675071,
    "lng": -106.544201016235,
    "geocode": "census",
@@ -163,13 +167,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004425002",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-22",
+    "date_label": "Tue 12/22",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Tue 12/22",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nsy"
   },
@@ -180,9 +184,10 @@
    "title": "PM Hardware Failure - Short Circuit (PM Error 506.2 AND/OR 506.3), Inverter Issues (Follow Inverter Standby)",
    "priority": "High",
    "due": "2026-12-29",
-   "state": "Created",
+   "state": "Scheduled",
    "svc_job": "26001289SVC",
    "wo": "26WO-2843",
+   "scheduled_for": "2026-12-22",
    "lat": 31.851566552771,
    "lng": -106.572094315818,
    "geocode": "census",
@@ -190,13 +195,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004425013",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-22",
+    "date_label": "Tue 12/22",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Tue 12/22",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-ntz",
    "companycam": null
@@ -208,9 +213,10 @@
    "title": "Gateway or Telemetry Offline",
    "priority": "High",
    "due": "2026-12-30",
-   "state": "Created",
+   "state": "Scheduled",
    "svc_job": "26001293SVC",
    "wo": "26WO-2851",
+   "scheduled_for": "2026-12-28",
    "lat": 31.849761613328,
    "lng": -106.535254426009,
    "geocode": "census",
@@ -218,13 +224,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004428431",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-28",
+    "date_label": "Mon 12/28",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Mon 12/28",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nxg",
    "companycam": null
@@ -236,10 +242,11 @@
    "title": "BM or PM Hardware Malfunction - TZ Failure (BM Protect 416.1, PM 416.1)",
    "priority": "High",
    "due": "2026-12-30",
-   "state": "Created",
+   "state": "Scheduled",
    "companycam": "https://app.companycam.com/projects/120392072",
    "svc_job": "26001303SVC",
    "wo": "26WO-2861",
+   "scheduled_for": "2026-12-22",
    "lat": 31.858820016733,
    "lng": -106.567814836688,
    "geocode": "census",
@@ -247,13 +254,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004450039",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-22",
+    "date_label": "Tue 12/22",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Tue 12/22",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nxq"
   },
@@ -264,9 +271,10 @@
    "title": "BM Communication Failure - (BM Warn 500.0, Warn 500.1: CAN Parallel Failure, BM Error 411.5, BM Protect 500.3, PM Error 411.5, BM Protect 410.2, BM Protect 411.1), BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
    "priority": "High",
    "due": "2026-12-31",
-   "state": "Created",
+   "state": "Scheduled",
    "svc_job": "26001304SVC",
    "wo": "26WO-2862",
+   "scheduled_for": "2026-12-28",
    "lat": 31.854889235646,
    "lng": -106.561831994954,
    "geocode": "census",
@@ -274,13 +282,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004454001",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-28",
+    "date_label": "Mon 12/28",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Mon 12/28",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-p0m",
    "companycam": null
@@ -431,7 +439,7 @@
    "priority": "Medium",
    "due": "2026-12-21",
    "state": "Scheduled",
-   "scheduled_for": "2026-12-17",
+   "scheduled_for": "2026-12-18",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001243SVC",
    "wo": "26WO-2792",
@@ -441,14 +449,14 @@
    "geocode": "census",
    "matched_address": "1225 CALLE LAGO DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004281001",
+   "fsm": null,
    "schedule": {
     "scheduled": true,
-    "date": "2026-12-17",
-    "date_label": "Thu 12/17",
+    "date": "2026-12-18",
+    "date_label": "Fri 12/18",
     "tech": null,
     "window": null,
-    "label": "Scheduled Thu 12/17",
+    "label": "Scheduled Fri 12/18",
     "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-msp"

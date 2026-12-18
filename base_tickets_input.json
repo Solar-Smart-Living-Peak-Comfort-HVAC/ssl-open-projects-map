@@ -33,10 +33,11 @@
       "title": "Gateway or Telemetry Offline",
       "priority": "High",
       "due": "2026-12-25",
-      "state": "Created",
+      "state": "Scheduled",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001280SVC",
-      "wo": "26WO-2834"
+      "wo": "26WO-2834",
+      "scheduled_for": "2026-12-22"
     },
     {
       "key": "deps-nn8",
@@ -45,9 +46,10 @@
       "title": "Gateway or Telemetry Offline",
       "priority": "High",
       "due": "2026-12-25",
-      "state": "Created",
+      "state": "Scheduled",
       "svc_job": "26001282SVC",
-      "wo": "26WO-2836"
+      "wo": "26WO-2836",
+      "scheduled_for": "2026-12-22"
     },
     {
       "key": "deps-nq2",
@@ -56,10 +58,11 @@
       "title": "Gateway or Telemetry Offline, Previous Ticket Failure - Electrician Communication",
       "priority": "High",
       "due": "2026-12-25",
-      "state": "Created",
+      "state": "Scheduled",
       "svc_job": "26001284SVC",
       "wo": "26WO-2838",
-      "companycam": "https://app.companycam.com/projects/114981878"
+      "companycam": "https://app.companycam.com/projects/114981878",
+      "scheduled_for": "2026-12-22"
     },
     {
       "key": "deps-nsy",
@@ -68,10 +71,11 @@
       "title": "BM Communication Failure - (BM Protect 411.1 - Stack 2 Module 5) + BM Temperature Sensor Failure - (BM Warn 1040 - Both Stacks ALL Modules)",
       "priority": "High",
       "due": "2026-12-28",
-      "state": "Created",
+      "state": "Scheduled",
       "svc_job": "26001288SVC",
       "wo": "26WO-2842",
-      "companycam": "https://app.companycam.com/projects/117809771"
+      "companycam": "https://app.companycam.com/projects/117809771",
+      "scheduled_for": "2026-12-22"
     },
     {
       "key": "deps-ntz",
@@ -80,9 +84,10 @@
       "title": "PM Hardware Failure - Short Circuit (PM Error 506.2 AND/OR 506.3), Inverter Issues (Follow Inverter Standby)",
       "priority": "High",
       "due": "2026-12-29",
-      "state": "Created",
+      "state": "Scheduled",
       "svc_job": "26001289SVC",
-      "wo": "26WO-2843"
+      "wo": "26WO-2843",
+      "scheduled_for": "2026-12-22"
     },
     {
       "key": "deps-nxg",
@@ -91,9 +96,10 @@
       "title": "Gateway or Telemetry Offline",
       "priority": "High",
       "due": "2026-12-30",
-      "state": "Created",
+      "state": "Scheduled",
       "svc_job": "26001293SVC",
-      "wo": "26WO-2851"
+      "wo": "26WO-2851",
+      "scheduled_for": "2026-12-28"
     },
     {
       "key": "deps-nxq",
@@ -102,10 +108,11 @@
       "title": "BM or PM Hardware Malfunction - TZ Failure (BM Protect 416.1, PM 416.1)",
       "priority": "High",
       "due": "2026-12-30",
-      "state": "Created",
+      "state": "Scheduled",
       "companycam": "https://app.companycam.com/projects/120392072",
       "svc_job": "26001303SVC",
-      "wo": "26WO-2861"
+      "wo": "26WO-2861",
+      "scheduled_for": "2026-12-22"
     },
     {
       "key": "deps-p0m",
@@ -114,9 +121,10 @@
       "title": "BM Communication Failure - (BM Warn 500.0, Warn 500.1: CAN Parallel Failure, BM Error 411.5, BM Protect 500.3, PM Error 411.5, BM Protect 410.2, BM Protect 411.1), BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
       "priority": "High",
       "due": "2026-12-31",
-      "state": "Created",
+      "state": "Scheduled",
       "svc_job": "26001304SVC",
-      "wo": "26WO-2862"
+      "wo": "26WO-2862",
+      "scheduled_for": "2026-12-28"
     },
     {
       "key": "deps-7ro",
@@ -182,7 +190,7 @@
       "priority": "Medium",
       "due": "2026-12-21",
       "state": "Scheduled",
-      "scheduled_for": "2026-12-17",
+      "scheduled_for": "2026-12-18",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001243SVC",
       "wo": "26WO-2792",
