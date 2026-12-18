@@ -39,9 +39,12 @@ header{padding:6px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8
 .leaflet-control-layers{margin-top:6px}}
 
 #list{-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
-#lexp{display:none}
+#lexp{display:inline-block;margin-top:8px;background:#1565c0;color:#fff;border:0;padding:6px 12px;border-radius:14px;font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer}
+#side.list-expanded #lexp{background:#fff;color:#123}
+@media(min-width:701px){#side.list-expanded #legend,#side.list-expanded #split{display:none}}
+@media(min-width:701px){#side.list-expanded header{padding:6px 10px}#side.list-expanded header small{display:none}#side.list-expanded #lexp{margin-top:0}#side.list-expanded .item{padding:4px 10px;font-size:12px;line-height:1.3}#side.list-expanded{width:460px}#side.list-expanded .pinbtn{width:22px;height:22px}}
 @media(max-width:700px){
-#lexp{display:inline-block;order:3;background:#1565c0;color:#fff;border:0;padding:6px 12px;border-radius:14px;font-size:13px;font-weight:600;white-space:nowrap}
+#lexp{margin-top:0;order:3;background:#1565c0;color:#fff;border:0;padding:6px 12px;border-radius:14px;font-size:13px;font-weight:600;white-space:nowrap}
 #side.list-expanded #lexp{background:#fff;color:#123}
 #split{height:18px;flex-basis:18px}
 #side.list-expanded{height:92dvh;max-height:92dvh}
@@ -63,7 +66,7 @@ const side=document.getElementById('side');
 function toggleSide(){side.classList.remove('list-expanded');side.style.height='';side.style.maxHeight='';side.classList.toggle('min');syncT();syncLexp();setTimeout(()=>map.invalidateSize(),60)}
 function syncLexp(){const b=document.getElementById('lexp');if(!b)return;const on=side.classList.contains('list-expanded')&&!side.classList.contains('min');b.textContent=on?'Normal ▼':'Expand list ▲';b.setAttribute('aria-expanded',on?'true':'false');b.title=on?'Back to the normal split view':'Make the project list fill the screen'}
 function toggleListExpand(){const on=side.classList.contains('list-expanded')&&!side.classList.contains('min');side.style.height='';side.style.maxHeight='';if(on){side.classList.remove('list-expanded')}else{side.classList.remove('min');side.classList.add('list-expanded')}syncT();syncLexp();setTimeout(()=>map.invalidateSize(),80)}
-addEventListener('resize',()=>{if(innerWidth>700&&(side.classList.contains('list-expanded')||side.style.height)){side.classList.remove('list-expanded');side.style.height='';side.style.maxHeight='';syncLexp();setTimeout(()=>map.invalidateSize(),60)}});
+addEventListener('resize',()=>{if(innerWidth>700&&side.style.height){side.style.height='';side.style.maxHeight='';setTimeout(()=>map.invalidateSize(),60)}});
 function syncT(){const t=document.getElementById('toggle');if(t)t.innerHTML=side.classList.contains('min')?'Filters &amp; list ▲':'Hide ▼'}
 if(innerWidth<=700)side.classList.add('min');
 const pinned=new Set();
