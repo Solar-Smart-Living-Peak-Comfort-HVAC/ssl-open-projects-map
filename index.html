@@ -23,7 +23,7 @@
 .pinbtn.on{background:#ffc107;border-color:#f9a825;color:#111}
 .pin-halo{width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:50%;box-shadow:0 0 0 3px #ffc107,0 0 0 5px #fff,0 0 10px rgba(0,0,0,.45);background:rgba(20,20,20,.15)}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;border:1px solid #333}
-.pop a{display:inline-block;margin:3px 6px 3px 0;padding:6px 8px;background:#1565c0;color:#fff;border-radius:4px;text-decoration:none;font-size:13px}
+.pop a{display:inline-block;margin:3px 6px 3px 0;padding:6px 8px;background:#1565c0;color:#fff;border-radius:4px;text-decoration:none;font-size:13px}.pop .pop-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px}.pop .pop-bottom a{margin-right:0}.pop .pop-bottom .na{display:inline}.pop a.one-line{margin-left:auto;background:#7c3aed;color:#fff}.pop a.one-line:hover,.pop a.one-line:focus{background:#6d28d9;color:#fff}
 .stale{display:none;background:#b71c1c;color:#fff;padding:6px 10px;font-size:13px}.upd{margin-top:6px}.upd button{background:#2e7d32;color:#fff;border:0;border-radius:4px;padding:6px 14px;font-size:14px;cursor:pointer}.upd button:disabled{background:#777;cursor:default}.upd a{color:#9cf;font-size:11px;cursor:pointer;text-decoration:underline}.upd small{display:block;margin-top:4px}.na{color:#999;font-size:12px;display:block}#toggle{display:none}
 .base-ico{background:transparent!important;border:0!important;overflow:visible!important}
 .bpin{position:relative;display:inline-block;vertical-align:middle;line-height:0}
@@ -128,7 +128,7 @@ function pop(o){const dir=o.address?'https://www.google.com/maps/dir/?api=1&dest
 return `<div class="pop"><b>${esc(o.name)}</b><br>${esc(o.prj)} · <span style="background:${zcol(o.color)};color:${tcol(o.color)};padding:1px 5px;border-radius:3px">${esc(o.stage)}</span> ${tag(catInfo(o.cat))} <b>${esc(jobTxt(o))}</b><br>
 ${esc(o.address||'address unavailable')}${o.outside?' <i>(outside El Paso/Las Cruces area)</i>':''}<br>
 📞 ${o.phone?`<a href="tel:${o.phone.replace(/\D/g,'')}">${esc(o.phone)}</a>`:'<span class="na">phone unavailable</span>'}<br>
-${lk(o.zoho,'Zoho Projects')}${o.one_line_url&&/^https:\/\/workdrive\.zoho\.com\//.test(o.one_line_url)?`<a href="${esc(o.one_line_url)}" target="_blank" rel="noopener"${o.one_line_name?` title="${esc(o.one_line_name)}"`:''}>One Line</a>`:''}${lk(o.companycam,'CompanyCam')}${lk(o.fsm,'FSM WO'+(o.fsm_wo?' '+esc(o.fsm_wo):''))}${lk(o.podium,'Podium contact')}${lk(dir,'Directions')}</div>`}
+${lk(o.zoho,'Zoho Projects')}${lk(o.companycam,'CompanyCam')}${lk(o.fsm,'FSM WO'+(o.fsm_wo?' '+esc(o.fsm_wo):''))}${lk(o.podium,'Podium contact')}<div class="pop-bottom">${lk(dir,'Directions')}${o.one_line_url&&/^https:\/\/workdrive\.zoho\.com\//.test(o.one_line_url)?`<a href="${esc(o.one_line_url)}" target="_blank" rel="noopener" class="one-line"${o.one_line_name?` title="${esc(o.one_line_name)}"`:''}>One Line</a>`:''}</div></div>`}
 /* Search: once the user picks a result (row click or pin button) while the search box has text, clear the box so the full list returns. */
 function clearSearchOnSelect(){const qi=document.getElementById('q');if(!qi.value)return false;qi.value='';return true}
 function render(){layer.clearLayers();markers={};const q=document.getElementById('q').value.toLowerCase();const list=document.getElementById('list');list.innerHTML='';const b=[];

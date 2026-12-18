@@ -6,7 +6,7 @@ Live refresh: regenerate `projects.json` from Zoho Projects (get_projects_list, 
 Run `python3 build_data.py` (needs Zoho/CompanyCam access on the box; no secrets are stored in this repo), then commit and push the updated `projects.json`. Pages redeploys automatically.
 
 ## One Line links (Zoho WorkDrive)
-Project popups show a **One Line** button (between Zoho Projects and CompanyCam) only when the project has `one_line_url` in `projects.json`. These links come straight from the WorkDrive project folders, not from a Zoho Projects field.
+Project popups show a purple **One Line** button (bottom row, right edge, opposite Directions) only when the project has `one_line_url` in `projects.json`. These links come straight from the WorkDrive project folders, not from a Zoho Projects field.
 - `workdrive_onelines.json` maps each PRJ key to its chosen One Line file: `{url, filename, file_id, updated_at, folder, candidates}`. It is built from a WorkDrive folder scan by `build_onelines.py`.
 - `python3 build_onelines.py <scan.json>` rewrites the file from a full scan. Add `--merge` to update only the PRJ keys in the scan and keep the rest. Scan format: `{"folders": {"PRJ-218": [{"id", "name"}, ...]}, "listings": {"<folder id>": {"files": [...]}}, "sub": {"<subfolder id>": {"parent", "files": [...]}}}` (WorkDrive team folders named `PRJ-xxx ...` plus workspace `PRJ-xxx-...-Attachments` folders, subfolders included).
 - Pick rule when a folder has several one-line files: stamped first, then newer; PDF over `.url` / `.vsd`; same modified time -> larger file.
