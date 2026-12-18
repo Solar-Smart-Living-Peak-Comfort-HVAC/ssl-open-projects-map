@@ -129,6 +129,8 @@ return `<div class="pop"><b>${esc(o.name)}</b><br>${esc(o.prj)} · <span style="
 ${esc(o.address||'address unavailable')}${o.outside?' <i>(outside El Paso/Las Cruces area)</i>':''}<br>
 📞 ${o.phone?`<a href="tel:${o.phone.replace(/\D/g,'')}">${esc(o.phone)}</a>`:'<span class="na">phone unavailable</span>'}<br>
 ${lk(o.zoho,'Zoho Projects')}${lk(o.companycam,'CompanyCam')}${lk(o.fsm,'FSM WO'+(o.fsm_wo?' '+esc(o.fsm_wo):''))}${lk(o.podium,'Podium contact')}${lk(dir,'Directions')}</div>`}
+/* Search: once the user picks a result (row click or pin button) while the search box has text, clear the box so the full list returns. */
+function clearSearchOnSelect(){const qi=document.getElementById('q');if(!qi.value)return false;qi.value='';return true}
 function render(){layer.clearLayers();markers={};const q=document.getElementById('q').value.toLowerCase();const list=document.getElementById('list');list.innerHTML='';const b=[];
 const match=o=>!q||(o.name+o.prj+(o.address||'')).toLowerCase().includes(q);
 const vis=o=>wtOk(o)&&evOk(o)&&!off.has(o.cat)&&!offS.has(o.stage)&&match(o);
@@ -137,8 +139,8 @@ const m=L.marker([o.lat,o.lng],{icon:L.divIcon({html,className:'',iconSize:[sz,s
 function addRow(o,note){const d=document.createElement('div');d.className='item'+(pinned.has(o.id)?' pinned':'');const cg=catInfo(o.cat);
 d.innerHTML=`<span style="display:inline-block;vertical-align:middle;margin-right:6px">${shp(o.cat,zcol(o.color),16,1)}</span><b>${esc(o.prj)}</b> ${esc(o.name)}<br><small>${esc(o.stage)} · ${tag(cg)} · ${esc(jobTxt(o))} · ${esc(o.address||'no address')}${note||''}</small>`;
 if(o.lat){const pb=document.createElement('button');pb.type='button';pb.className='pinbtn'+(pinned.has(o.id)?' on':'');pb.title=pinned.has(o.id)?'Unpin from map':'Keep on map';pb.setAttribute('aria-label',pb.title);pb.setAttribute('aria-pressed',pinned.has(o.id)?'true':'false');pb.innerHTML=PIN_SVG;
-pb.onclick=e=>{e.stopPropagation();if(pinned.has(o.id))pinned.delete(o.id);else pinned.add(o.id);savePinned();render()};d.prepend(pb);
-d.onclick=()=>{const m=markers[o.id];if(!m)return;map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}}}
+pb.onclick=e=>{e.stopPropagation();if(pinned.has(o.id))pinned.delete(o.id);else pinned.add(o.id);savePinned();clearSearchOnSelect();render()};d.prepend(pb);
+d.onclick=()=>{let m=markers[o.id];if(!m)return;if(clearSearchOnSelect()){render();m=markers[o.id]||m}map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}}}
 list.appendChild(d)}
 P.forEach(o=>{if(o.lat&&(vis(o)||pinned.has(o.id)))addMarker(o)});
 const bvis=o=>baseOn()&&(!q||[o.key,o.customer,o.address,o.title,o.wo,o.svc_job,schedLabel(o)].join(' ').toLowerCase().includes(q))&&!pinOnly()&&(baseSched==='all'||(baseSched==='scheduled'?isSched(o):!isSched(o)));
@@ -148,8 +150,8 @@ const bos=bosOf(o);const keyHtml=bos?`<a href="${esc(bos)}" target="_blank" rel=
 d.innerHTML=`<span style="display:inline-block;vertical-align:middle;margin-right:6px">${bshp(18,BASE_COL,di.od,sch)}</span>${keyHtml} ${esc(o.customer)}<br><small>${esc(o.priority||'')} · ${esc(baseTitle(o))} · ${esc(o.address||'no address')} · <span${di.od?' style="color:#c62828;font-weight:700"':''}>${esc(di.txt)}</span> · ${esc(o.wo||'')} · <span style="color:${sch?'#e65100':'#777'};font-weight:${sch?'700':'400'}">${esc(sl)}</span>${note||''}</small>`;
 d.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
 if(o.lat){const pb=document.createElement('button');pb.type='button';pb.className='pinbtn'+(pinned.has(baseId(o))?' on':'');pb.title=pinned.has(baseId(o))?'Unpin from map':'Keep on map';pb.setAttribute('aria-label',pb.title);pb.setAttribute('aria-pressed',pinned.has(baseId(o))?'true':'false');pb.innerHTML=PIN_SVG;
-pb.onclick=e=>{e.stopPropagation();if(pinned.has(baseId(o)))pinned.delete(baseId(o));else pinned.add(baseId(o));savePinned();render()};d.prepend(pb);
-d.onclick=()=>{const m=markers[baseId(o)];if(!m)return;map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}}}
+pb.onclick=e=>{e.stopPropagation();if(pinned.has(baseId(o)))pinned.delete(baseId(o));else pinned.add(baseId(o));savePinned();clearSearchOnSelect();render()};d.prepend(pb);
+d.onclick=()=>{let m=markers[baseId(o)];if(!m)return;if(clearSearchOnSelect()){render();m=markers[baseId(o)]||m}map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}}}
 list.appendChild(d)}
 B.forEach(o=>{if(o.lat&&(bvis(o)||pinned.has(baseId(o))))addBase(o)});const baseItems=B.filter(bvis);
 const pbar=document.getElementById('pins');
