@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "tickets": [
     {
       "key": "deps-gpk",
@@ -103,16 +103,20 @@
       "priority": "High",
       "due": "2026-12-30",
       "state": "Created",
-      "companycam": "https://app.companycam.com/projects/120392072"
+      "companycam": "https://app.companycam.com/projects/120392072",
+      "svc_job": "26001303SVC",
+      "wo": "26WO-2861"
     },
     {
       "key": "deps-p0m",
-      "customer": "",
+      "customer": "Freddie Torres",
       "address": "750 Martha Gale Dr, El Paso, TX",
       "title": "BM Communication Failure - (BM Warn 500.0, Warn 500.1: CAN Parallel Failure, BM Error 411.5, BM Protect 500.3, PM Error 411.5, BM Protect 410.2, BM Protect 411.1), BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
       "priority": "High",
       "due": "2026-12-31",
-      "state": "Created"
+      "state": "Created",
+      "svc_job": "26001304SVC",
+      "wo": "26WO-2862"
     },
     {
       "key": "deps-7ro",
@@ -171,20 +175,6 @@
       "wo": "26WO-2853"
     },
     {
-      "key": "deps-m1g",
-      "customer": "Steve Warren",
-      "address": "804 Villa Flores Dr, El Paso, TX",
-      "title": "BM Cell Failure (BM Error 1030 AND/OR BM Error 1105 AND/OR BM Protect/Error 1062 AND/OR BM 507)",
-      "priority": "High",
-      "due": "2026-12-01",
-      "state": "Scheduled",
-      "scheduled_for": "2026-12-17",
-      "schedule_sync": "Scheduled 12/15 Matthew Dovali 10 AM–12 PM",
-      "svc_job": "26001221SVC",
-      "wo": "26WO-2774",
-      "companycam": "https://app.companycam.com/projects/116111565"
-    },
-    {
       "key": "deps-msp",
       "customer": "Aaron Poole",
       "address": "1225 Calle Lago, El Paso, TX",
@@ -192,7 +182,7 @@
       "priority": "Medium",
       "due": "2026-12-21",
       "state": "Scheduled",
-      "scheduled_for": "2026-12-21",
+      "scheduled_for": "2026-12-17",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001243SVC",
       "wo": "26WO-2792",

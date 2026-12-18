@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T14:52:47-0700",
- "as_of": "2026-12-17",
+ "generated": "2026-12-18T07:00:19-0700",
+ "as_of": "2026-12-18",
  "tickets": [
   {
    "key": "deps-gpk",
@@ -238,12 +238,14 @@
    "due": "2026-12-30",
    "state": "Created",
    "companycam": "https://app.companycam.com/projects/120392072",
+   "svc_job": "26001303SVC",
+   "wo": "26WO-2861",
    "lat": 31.858820016733,
    "lng": -106.567814836688,
    "geocode": "census",
    "matched_address": "8628 LAKEHURST RD, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004450039",
    "schedule": {
     "scheduled": false,
     "date": null,
@@ -257,18 +259,20 @@
   },
   {
    "key": "deps-p0m",
-   "customer": "",
+   "customer": "Freddie Torres",
    "address": "750 Martha Gale Dr, El Paso, TX",
    "title": "BM Communication Failure - (BM Warn 500.0, Warn 500.1: CAN Parallel Failure, BM Error 411.5, BM Protect 500.3, PM Error 411.5, BM Protect 410.2, BM Protect 411.1), BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
    "priority": "High",
    "due": "2026-12-31",
    "state": "Created",
+   "svc_job": "26001304SVC",
+   "wo": "26WO-2862",
    "lat": 31.854889235646,
    "lng": -106.561831994954,
    "geocode": "census",
    "matched_address": "750 MARTHA GALE DR, EL PASO, TX, 79912",
    "appointment": null,
-   "fsm": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004454001",
    "schedule": {
     "scheduled": false,
     "date": null,
@@ -420,36 +424,6 @@
    "companycam": null
   },
   {
-   "key": "deps-m1g",
-   "customer": "Steve Warren",
-   "address": "804 Villa Flores Dr, El Paso, TX",
-   "title": "BM Cell Failure (BM Error 1030 AND/OR BM Error 1105 AND/OR BM Protect/Error 1062 AND/OR BM 507)",
-   "priority": "High",
-   "due": "2026-12-01",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-17",
-   "schedule_sync": "Scheduled 12/15 Matthew Dovali 10 AM\u201312 PM",
-   "svc_job": "26001221SVC",
-   "wo": "26WO-2774",
-   "companycam": "https://app.companycam.com/projects/116111565",
-   "lat": 31.857325335623,
-   "lng": -106.549458810199,
-   "geocode": "census",
-   "matched_address": "804 VILLA FLORES DR, EL PASO, TX, 79912",
-   "appointment": "AP-3250 \u00b7 'Luke Perea (lead), (Edgar Andrade \u00b7 Thu 12/17 08:00 AM MST \u2013 10:00 AM MST (In Progress)",
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004228521",
-   "schedule": {
-    "scheduled": true,
-    "date": "2026-12-17",
-    "date_label": "Thu 12/17",
-    "tech": "Luke Perea (lead), (Edgar Andrade",
-    "window": "8:00 AM \u2013 10:00 AM MST",
-    "label": "Scheduled Thu 12/17 \u00b7 Luke Perea (lead), (Edgar Andrade \u00b7 8:00 AM \u2013 10:00 AM MST",
-    "source": "fsm"
-   },
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-m1g"
-  },
-  {
    "key": "deps-msp",
    "customer": "Aaron Poole",
    "address": "1225 Calle Lago, El Paso, TX",
@@ -457,7 +431,7 @@
    "priority": "Medium",
    "due": "2026-12-21",
    "state": "Scheduled",
-   "scheduled_for": "2026-12-21",
+   "scheduled_for": "2026-12-17",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001243SVC",
    "wo": "26WO-2792",
@@ -470,11 +444,11 @@
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004281001",
    "schedule": {
     "scheduled": true,
-    "date": "2026-12-21",
-    "date_label": "Mon 12/21",
+    "date": "2026-12-17",
+    "date_label": "Thu 12/17",
     "tech": null,
     "window": null,
-    "label": "Scheduled Mon 12/21",
+    "label": "Scheduled Thu 12/17",
     "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-msp"
