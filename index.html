@@ -74,9 +74,9 @@ const catInfo=k=>CATS.find(x=>x.k===k);
 function wtOf(o){const g=(o.group||'').toLowerCase(),n=(o.name||'').toUpperCase();const w=[];
 if(g==='ee + hvac install'){w.push('EE','HVAC')}else if(g==='ee install'||g==='commercial'){w.push('EE')}else if(g==='hvac install'){w.push('HVAC')}
 else if(/HVAC/.test(n)){w.push('HVAC')}return w}
-/* Work type: clickable multi-select chips (EE / HVAC / Both / BASE), all on by default.
+/* Work type: clickable multi-select chips (EE / HVAC / Hybrid / BASE), all on by default.
    Buckets are mutually exclusive: EE = EE only, HVAC = HVAC only, both = EE + HVAC, BASE = BASE Service tickets.
-   Projects with no work type (wt = []) show while at least one project chip (EE, HVAC or Both) is on. */
+   Projects with no work type (wt = []) show while at least one project chip (EE, HVAC or Hybrid) is on. */
 const wtOff=new Set();const wtOn=k=>!wtOff.has(k);
 const wtBucket=o=>{const w=o.wt||[];return w.length===2?'both':w.length===1?w[0]:'none'};
 const anyProjWt=()=>wtOn('EE')||wtOn('HVAC')||wtOn('both');
@@ -168,7 +168,7 @@ const bar=document.createElement('div');bar.style.cssText='width:100%;display:fl
 const colB=document.createElement('button');colB.id='fcol';colB.type='button';colB.setAttribute('aria-controls','chips');colB.onclick=()=>{side.classList.toggle('filters-collapsed');try{localStorage.setItem('sslMap.filtersCollapsed',side.classList.contains('filters-collapsed')?'1':'0')}catch(e){}syncCol()};bar.appendChild(colB);
 if(mode==='statuses'){[['All',()=>offS.clear()],['None',()=>P.forEach(o=>offS.add(o.stage))]].forEach(([t,f])=>{const b=document.createElement('button');b.textContent=t;b.style.cssText='padding:3px 8px;border:1px solid #888;border-radius:12px;cursor:pointer;background:#fff';b.onclick=()=>{f();legend();render()};bar.appendChild(b)})}
 const wb=document.createElement('div');wb.style.cssText='width:100%;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;margin-bottom:4px';wb.appendChild(document.createTextNode('Work type:'));
-[['EE','EE'],['HVAC','HVAC'],['both','Both'],['BASE','BASE']].forEach(([k,t])=>{const isB=k==='BASE';if(isB&&!B.length)return;const n=isB?B.length:k==='both'?P.filter(o=>evOk(o)&&wtBucket(o)==='both').length:P.filter(o=>evOk(o)&&wtBucket(o)===k).length;
+[['EE','EE'],['HVAC','HVAC'],['both','Hybrid'],['BASE','BASE']].forEach(([k,t])=>{const isB=k==='BASE';if(isB&&!B.length)return;const n=isB?B.length:k==='both'?P.filter(o=>evOk(o)&&wtBucket(o)==='both').length:P.filter(o=>evOk(o)&&wtBucket(o)===k).length;
 const lb=document.createElement('label');lb.className='chip wtchip';lb.dataset.wt=k;lb.style.cssText='background:#eceff1;color:#111;border:2px solid '+(isB?BASE_COL:'#333')+';display:inline-flex;align-items:center;gap:6px';
 const cb=document.createElement('input');cb.type='checkbox';cb.checked=wtOn(k);cb.setAttribute('aria-label','Show '+t);cb.onchange=()=>{cb.checked?wtOff.delete(k):wtOff.add(k);legend();render()};
 lb.classList.toggle('off',!wtOn(k));lb.appendChild(cb);if(isB){const ic=document.createElement('span');ic.innerHTML=bshp(16,BASE_COL,false);ic.style.cssText='display:inline-flex;align-items:center';lb.appendChild(ic)}lb.appendChild(document.createTextNode(t+' ('+n+')'));wb.appendChild(lb)});
