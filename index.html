@@ -37,12 +37,33 @@ header{padding:6px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8
 #side.min #legend,#side.min #q,#side.min #list,#side.min #split,#side.min #pins{display:none}#legend{padding:6px 8px;max-height:none;overflow:visible}.chip{padding:5px 8px}#q{margin:4px 8px;padding:6px;font-size:14px}.item{padding:6px 10px}
 #chips{max-height:20dvh}
 .leaflet-control-layers{margin-top:6px}}
+
+#list{-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+#lexp{display:none}
+@media(max-width:700px){
+#lexp{display:inline-block;order:3;background:#1565c0;color:#fff;border:0;padding:6px 12px;border-radius:14px;font-size:13px;font-weight:600;white-space:nowrap}
+#side.list-expanded #lexp{background:#fff;color:#123}
+#split{height:18px;flex-basis:18px}
+#side.list-expanded{height:92dvh;max-height:92dvh}
+#side.list-expanded.filters-collapsed #split{display:block}
+#side.list-expanded #legend{display:none}
+#side.list-expanded #list{min-height:120px}
+#side.list-expanded #split::after{width:56px}
+}
+@media(max-width:700px){
+#side:not(.min):not(.list-expanded){height:58dvh}
+#side:not(.min):not(.list-expanded) #legend{flex:0 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#side:not(.min):not(.list-expanded) #list{flex:1 0 132px;min-height:132px}
+}
 </style></head><body><div id="app"><div id="side">
-<header><button id="toggle" onclick="toggleSide()">Filters &amp; list ▲</button><h1>SSL open Zoho Projects — El Paso / Las Cruces</h1><small id="meta">loading…</small></header><div id="stale" class="stale"></div>
+<header><button id="toggle" onclick="toggleSide()">Filters &amp; list ▲</button><button id="lexp" type="button" onclick="toggleListExpand()" aria-expanded="false">Expand list ▲</button><h1>SSL open Zoho Projects — El Paso / Las Cruces</h1><small id="meta">loading…</small></header><div id="stale" class="stale"></div>
 <div id="legend"></div><div id="split" role="separator" aria-orientation="horizontal" title="Drag to resize the status list"></div><input id="q" placeholder="Search name, PRJ, address…"><div id="pins" hidden></div><div id="list"></div></div><div id="map"></div></div>
 <script>
 const side=document.getElementById('side');
-function toggleSide(){side.classList.toggle('min');syncT();setTimeout(()=>map.invalidateSize(),60)}
+function toggleSide(){side.classList.remove('list-expanded');side.style.height='';side.style.maxHeight='';side.classList.toggle('min');syncT();syncLexp();setTimeout(()=>map.invalidateSize(),60)}
+function syncLexp(){const b=document.getElementById('lexp');if(!b)return;const on=side.classList.contains('list-expanded')&&!side.classList.contains('min');b.textContent=on?'Normal ▼':'Expand list ▲';b.setAttribute('aria-expanded',on?'true':'false');b.title=on?'Back to the normal split view':'Make the project list fill the screen'}
+function toggleListExpand(){const on=side.classList.contains('list-expanded')&&!side.classList.contains('min');side.style.height='';side.style.maxHeight='';if(on){side.classList.remove('list-expanded')}else{side.classList.remove('min');side.classList.add('list-expanded')}syncT();syncLexp();setTimeout(()=>map.invalidateSize(),80)}
+addEventListener('resize',()=>{if(innerWidth>700&&(side.classList.contains('list-expanded')||side.style.height)){side.classList.remove('list-expanded');side.style.height='';side.style.maxHeight='';syncLexp();setTimeout(()=>map.invalidateSize(),60)}});
 function syncT(){const t=document.getElementById('toggle');if(t)t.innerHTML=side.classList.contains('min')?'Filters &amp; list ▲':'Hide ▼'}
 if(innerWidth<=700)side.classList.add('min');
 const pinned=new Set();
@@ -54,7 +75,8 @@ try{if(localStorage.getItem('sslMap.filtersCollapsed')==='1')side.classList.add(
 function applyChipsH(){const c=document.getElementById('chips');if(!c||!chipsH)return;c.style.maxHeight=chipsH+'px';c.style.height=chipsH+'px'}
 function syncCol(){const b=document.getElementById('fcol');if(!b)return;const c=side.classList.contains('filters-collapsed');b.textContent=c?'Show statuses ▼':'Collapse ▲';b.setAttribute('aria-expanded',c?'false':'true');b.title=c?'Show the status list':'Hide the status list so you can see projects'}
 (function(){const split=document.getElementById('split');let startY,startH;
-function down(e){if(side.classList.contains('filters-collapsed'))return;const c=document.getElementById('chips');if(!c)return;startY=(e.touches?e.touches[0].clientY:e.clientY);startH=c.getBoundingClientRect().height;
+function mdown(e){const startY=e.touches?e.touches[0].clientY:e.clientY;const startH=side.getBoundingClientRect().height;const move=ev=>{const y=ev.touches?ev.touches[0].clientY:ev.clientY;if(ev.cancelable)ev.preventDefault();const h=Math.max(Math.round(innerHeight*0.25),Math.min(Math.round(innerHeight*0.92),Math.round(startH-(y-startY))));side.style.height=h+'px';side.style.maxHeight=h+'px';const big=h>=innerHeight*0.72;if(big!==side.classList.contains('list-expanded')){side.classList.toggle('list-expanded',big);syncLexp()}};const up=()=>{removeEventListener('mousemove',move);removeEventListener('mouseup',up);removeEventListener('touchmove',move);removeEventListener('touchend',up);removeEventListener('touchcancel',up);map.invalidateSize()};addEventListener('mousemove',move);addEventListener('mouseup',up);addEventListener('touchmove',move,{passive:false});addEventListener('touchend',up);addEventListener('touchcancel',up);if(e.cancelable)e.preventDefault()}
+function down(e){if(innerWidth<=700)return mdown(e);if(side.classList.contains('filters-collapsed'))return;const c=document.getElementById('chips');if(!c)return;startY=(e.touches?e.touches[0].clientY:e.clientY);startH=c.getBoundingClientRect().height;
 const move=ev=>{const y=ev.touches?ev.touches[0].clientY:ev.clientY;if(ev.cancelable)ev.preventDefault();const h=Math.max(48,Math.min(Math.round(innerHeight*0.6),Math.round(startH+(y-startY))));c.style.maxHeight=h+'px';c.style.height=h+'px';chipsH=h};
 const up=()=>{removeEventListener('mousemove',move);removeEventListener('mouseup',up);removeEventListener('touchmove',move);removeEventListener('touchend',up);if(chipsH)try{localStorage.setItem('sslMap.chipsHeight',String(chipsH))}catch(e){}};
 addEventListener('mousemove',move);addEventListener('mouseup',up);addEventListener('touchmove',move,{passive:false});addEventListener('touchend',up);if(e.cancelable)e.preventDefault()}
@@ -141,7 +163,7 @@ function addRow(o,note){const d=document.createElement('div');d.className='item'
 d.innerHTML=`<span style="display:inline-block;vertical-align:middle;margin-right:6px">${shp(o.cat,zcol(o.color),16,1)}</span><b>${esc(o.prj)}</b> ${esc(o.name)}${hasOL(o)?' <span class="pill-1l" title="One Line on file">1L</span>':''}<br><small>${esc(o.stage)} · ${tag(cg)} · ${esc(jobTxt(o))} · ${esc(o.address||'no address')}${note||''}</small>`;
 if(o.lat){const pb=document.createElement('button');pb.type='button';pb.className='pinbtn'+(pinned.has(o.id)?' on':'');pb.title=pinned.has(o.id)?'Unpin from map':'Keep on map';pb.setAttribute('aria-label',pb.title);pb.setAttribute('aria-pressed',pinned.has(o.id)?'true':'false');pb.innerHTML=PIN_SVG;
 pb.onclick=e=>{e.stopPropagation();if(pinned.has(o.id))pinned.delete(o.id);else pinned.add(o.id);savePinned();clearSearchOnSelect();render()};d.prepend(pb);
-d.onclick=()=>{let m=markers[o.id];if(!m)return;if(clearSearchOnSelect()){render();m=markers[o.id]||m}map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}}}
+d.onclick=()=>{let m=markers[o.id];if(!m)return;if(clearSearchOnSelect()){render();m=markers[o.id]||m}map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');side.classList.remove('list-expanded');side.style.height='';side.style.maxHeight='';syncT();syncLexp();setTimeout(()=>map.invalidateSize(),60)}}}
 list.appendChild(d)}
 P.forEach(o=>{if(o.lat&&(vis(o)||pinned.has(o.id)))addMarker(o)});
 const bvis=o=>baseOn()&&(!q||[o.key,o.customer,o.address,o.title,o.wo,o.svc_job,schedLabel(o)].join(' ').toLowerCase().includes(q))&&!pinOnly()&&(baseSched==='all'||(baseSched==='scheduled'?isSched(o):!isSched(o)));
@@ -152,7 +174,7 @@ d.innerHTML=`<span style="display:inline-block;vertical-align:middle;margin-righ
 d.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
 if(o.lat){const pb=document.createElement('button');pb.type='button';pb.className='pinbtn'+(pinned.has(baseId(o))?' on':'');pb.title=pinned.has(baseId(o))?'Unpin from map':'Keep on map';pb.setAttribute('aria-label',pb.title);pb.setAttribute('aria-pressed',pinned.has(baseId(o))?'true':'false');pb.innerHTML=PIN_SVG;
 pb.onclick=e=>{e.stopPropagation();if(pinned.has(baseId(o)))pinned.delete(baseId(o));else pinned.add(baseId(o));savePinned();clearSearchOnSelect();render()};d.prepend(pb);
-d.onclick=()=>{let m=markers[baseId(o)];if(!m)return;if(clearSearchOnSelect()){render();m=markers[baseId(o)]||m}map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');syncT();setTimeout(()=>map.invalidateSize(),60)}}}
+d.onclick=()=>{let m=markers[baseId(o)];if(!m)return;if(clearSearchOnSelect()){render();m=markers[baseId(o)]||m}map.setView([o.lat,o.lng],16);m.openPopup();if(innerWidth<=700){side.classList.add('min');side.classList.remove('list-expanded');side.style.height='';side.style.maxHeight='';syncT();syncLexp();setTimeout(()=>map.invalidateSize(),60)}}}
 list.appendChild(d)}
 B.forEach(o=>{if(o.lat&&(bvis(o)||pinned.has(baseId(o))))addBase(o)});const baseItems=B.filter(bvis);
 const pbar=document.getElementById('pins');
