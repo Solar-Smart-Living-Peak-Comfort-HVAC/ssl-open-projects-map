@@ -12,6 +12,21 @@ def geo(q):
   u='https://nominatim.openstreetmap.org/search?'+urllib.parse.urlencode({'q':q,'format':'json','limit':1,'countrycodes':'us','viewbox':'-107.5,32.6,-105.8,31.3'})
   r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'SSL-project-map/1.0 (luke internal)'})));time.sleep(1.1)
   gc[q]=[float(r[0]['lat']),float(r[0]['lon'])] if r else None; json.dump(gc,open(gc_path,'w')); return gc[q]
+# WorkDrive One Line links (PRJ key -> {url, filename, ...}), built by build_onelines.py from a WorkDrive folder scan.
+# If workdrive_onelines.json is missing, keep whatever one_line_url the previous projects.json had.
+ol_path='/workspace/ssl-map/workdrive_onelines.json'
+if os.path.exists(ol_path):
+  OL=json.load(open(ol_path)).get('projects',{})
+else:
+  OL={}
+  try:
+    for _o in json.load(open('/workspace/ssl-map/projects.json')).get('projects',[]):
+      if _o.get('one_line_url'): OL[_o.get('prj')]={'url':_o['one_line_url'],'filename':_o.get('one_line_name')}
+  except Exception: pass
+def oneline(key):
+  e=OL.get(key) or {}
+  u=e.get('url') or ''
+  return (u, e.get('filename')) if u.startswith('https://workdrive.zoho.com/') else (None, None)
 out=[]
 for p in L:
   grp=(p.get('project_group') or {}).get('name','')
@@ -51,6 +66,7 @@ for p in L:
     zoho=f"https://projects.zoho.com/portal/sslproject1#project/{p['id']}/dashboard",
     companycam=f"https://app.companycam.com/projects/{ccid}" if ccid else None,fsm=fl,fsm_wo=wo,podium=None,
     jobType=jobType,
+    one_line_url=oneline(p.get('key'))[0],one_line_name=oneline(p.get('key'))[1],
     outside=bool(lat and not (31.3<=lat<=32.6 and -107.5<=lng<=-105.8))))
 json.dump({'generated':time.strftime('%Y-%m-%dT%H:%M:%S%z'),'projects':out},open('/workspace/ssl-map/projects.json','w'),indent=1)
 import collections;print(len(out),sum(1 for o in out if o['lat']),sum(1 for o in out if not o['address']),sum(1 for o in out if o['address'] and not o['lat']),sum(o['outside'] for o in out),sum(1 for o in out if o['phone']))

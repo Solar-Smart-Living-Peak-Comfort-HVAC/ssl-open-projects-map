@@ -5,6 +5,13 @@ Live refresh: regenerate `projects.json` from Zoho Projects (get_projects_list, 
 ## Refresh
 Run `python3 build_data.py` (needs Zoho/CompanyCam access on the box; no secrets are stored in this repo), then commit and push the updated `projects.json`. Pages redeploys automatically.
 
+## One Line links (Zoho WorkDrive)
+Project popups show a **One Line** button (between Zoho Projects and CompanyCam) only when the project has `one_line_url` in `projects.json`. These links come straight from the WorkDrive project folders, not from a Zoho Projects field.
+- `workdrive_onelines.json` maps each PRJ key to its chosen One Line file: `{url, filename, file_id, updated_at, folder, candidates}`. It is built from a WorkDrive folder scan by `build_onelines.py`.
+- `python3 build_onelines.py <scan.json>` rewrites the file from a full scan. Add `--merge` to update only the PRJ keys in the scan and keep the rest. Scan format: `{"folders": {"PRJ-218": [{"id", "name"}, ...]}, "listings": {"<folder id>": {"files": [...]}}, "sub": {"<subfolder id>": {"parent", "files": [...]}}}` (WorkDrive team folders named `PRJ-xxx ...` plus workspace `PRJ-xxx-...-Attachments` folders, subfolders included).
+- Pick rule when a folder has several one-line files: stamped first, then newer; PDF over `.url` / `.vsd`; same modified time -> larger file.
+- `build_data.py` merges `one_line_url` and `one_line_name` (the filename, shown as the button tooltip) into each project. If `workdrive_onelines.json` is missing, it keeps the values already in `projects.json`.
+
 ## BASE Service layer (Base Power BOS tickets)
 Separate from the Zoho Projects data so a `build_data.py` refresh never touches it.
 - `base_tickets_input.json` — the open BOS tickets. Replace it from the BOS *Created* and *Scheduled* lists + 2026 Job Numbers BASE Service tab. `customer` must be first and last name; prefer the FSM work-order contact if the sheet is abbreviated or disagrees (e.g. sheet "DevMoor" vs FSM "Roger De Moor"). Optional `companycam` is an `https://app.companycam.com/projects/<id>` URL; keep it when refreshing the list, and only add or change it on a confident CompanyCam match of customer name **and** street address (skip if unsure).
