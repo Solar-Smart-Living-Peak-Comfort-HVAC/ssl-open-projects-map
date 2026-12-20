@@ -1,5 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="googlebot" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="SSL Map">
 <title>SSL open Zoho Projects — El Paso / Las Cruces</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -173,9 +177,40 @@ header{display:flex;flex-direction:column}header .hrow{width:100%}header .httl{f
 #legend .msec.base .btray{box-sizing:border-box;background:#102a17;border:1px solid rgba(178,221,121,.28);border-radius:10px;padding:6px 8px;margin-top:1px;gap:6px!important;color:#d8d7d5;font-size:11.5px!important;justify-content:center}
 #legend .msec.base .sbn{border-radius:999px!important;padding:3px 8px!important;border-width:1.5px!important;font-size:12px}
 #legend .msec.base .btray-lbl{flex:0 0 100%;text-align:center;font-size:10.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#b2dd79;opacity:.9}
+
+/* Project Status chips: never an inner scroll box, at any breakpoint or legacy inline height */
+#legend #chips,#chips{max-height:none!important;height:auto!important;overflow:visible!important}
+#split{display:none!important}
+/* Share buttons */
+.sharebtn{padding:4px 10px;border:1px solid #90a4ae;border-radius:12px;background:#fff;color:#123;font-weight:600;cursor:pointer;font-size:12px;white-space:nowrap}
+.sharebtn.copied{background:#2e7d32!important;color:#fff!important;border-color:#2e7d32!important}
+#pins .sharebtn{padding:2px 9px;font-size:12px;margin-left:6px}
+#mshare{margin-left:auto;margin-right:6px}
+.mfoot{display:flex;align-items:center}
+/* Unmapped pill in header */
+#meta .unmap{display:inline-block;margin:0 1px;padding:0 6px;border-radius:8px;background:#ffb300;color:#1a1a1a;font-weight:700;font-size:inherit;line-height:1.35;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:2px;vertical-align:baseline}
+#meta .unmap:hover,#meta .unmap:focus{background:#ffc933}
+/* Unmapped modal */
+#umodal{position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:12px}
+#umodal[hidden]{display:none}
+#umodal .ubox{background:#fff;border-radius:10px;max-width:520px;width:100%;max-height:86dvh;display:flex;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.35);overflow:hidden}
+#umodal .uhd{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#123;color:#fff}
+#umodal .uhd h2{margin:0;font-size:15px;flex:1}
+#umodal .uclose{background:#fff;color:#123;border:0;border-radius:6px;padding:4px 9px;font-weight:700;cursor:pointer}
+#umodal .ulist{overflow-y:auto;padding:6px 12px 12px}
+#umodal .uitem{padding:9px 0;border-bottom:1px solid #e0e0e0;font-size:13px;line-height:1.4}
+#umodal .uitem:last-child{border-bottom:0}
+#umodal .uitem b.un{font-size:13.5px}
+#umodal .umeta{color:#444;font-size:12px}
+#umodal .uaddr{margin:2px 0 5px}
+#umodal .uaddr.none{color:#b26a00;font-style:italic}
+#umodal a.uzoho{display:inline-block;padding:5px 9px;background:#1565c0;color:#fff;border-radius:4px;text-decoration:none;font-size:12.5px}
+/* Header subtitle wraps instead of truncating when the unmapped pill is shown */
+header>small#meta{white-space:normal;overflow:visible;text-overflow:clip}
 </style></head><body><div id="app"><div id="side">
 <header><div class="hrow"><div class="httl"><h1 title="SSL open Zoho Projects — El Paso / Las Cruces">SSL Open Projects</h1></div><button id="fbtn" type="button" onclick="toggleMenu()" aria-expanded="false" aria-controls="legend">☰ Filters<span id="fbadge" hidden></span></button><button id="toggle" onclick="toggleSide()">List ▲</button><button id="lexp" type="button" onclick="toggleListExpand()" aria-expanded="false">Expand list ▲</button></div><small id="meta">loading…</small></header><div id="stale" class="stale"></div>
 <div id="legend"></div><div id="split" role="separator" aria-orientation="horizontal" title="Drag to resize the status list"></div><input id="q" placeholder="Search name, PRJ, address…"><div id="pins" hidden></div><div id="list"></div></div><div id="map"></div></div>
+<div id="umodal" hidden role="dialog" aria-modal="true" aria-labelledby="utitle"><div class="ubox"><div class="uhd"><h2 id="utitle">Unmapped projects</h2><button type="button" class="uclose">Close ✕</button></div><div class="ulist"></div></div></div>
 <script>
 const side=document.getElementById('side');
 function toggleSide(){side.classList.remove('list-expanded');side.style.height='';side.style.maxHeight='';side.classList.toggle('min');syncT();syncLexp();setTimeout(()=>map.invalidateSize(),60)}
@@ -192,7 +227,7 @@ side.style.height='';side.style.maxHeight='';
 const fb=document.getElementById('fbtn');fb.setAttribute('aria-expanded',side.classList.contains('menu-open')?'true':'false');
 syncT();syncLexp();setTimeout(()=>map.invalidateSize(),80)}
 function closeMenuIfOpen(){if(side.classList.contains('menu-open'))toggleMenu()}
-function resetFilters(){wtOff.clear();evOnly=false;baseSched='all';mode='groups';off.clear();['in','co'].forEach(k=>off.add(k));offS.clear();legend();render()}
+function resetFilters(){wtOff.clear();evOnly=false;baseSched='all';mode='groups';off.clear();['in','co','oh'].forEach(k=>off.add(k));offS.clear();legend();render()}
 function filterBadge(){let n=0;['EE','HVAC','both'].forEach(k=>{if(!wtOn(k))n++});if(evOnly)n++;if(!wtOn('BASE'))n++;if(wtOn('BASE')&&baseSched!=='all')n++;
 if(mode==='groups'){if(!(off.size===2&&off.has('in')&&off.has('co')))n++}else{n++}
 const b=document.getElementById('fbadge');if(b){b.hidden=!n;b.textContent=n||''}}
@@ -202,15 +237,15 @@ const pinned=new Set();
 try{JSON.parse(localStorage.getItem('sslMap.pinned')||'[]').forEach(id=>{if(id!=null&&id!=='')pinned.add(String(id))})}catch(e){}
 function savePinned(){try{localStorage.setItem('sslMap.pinned',JSON.stringify([...pinned]))}catch(e){}}
 let chipsH=0;let legendOpen=false;
-try{const h=+localStorage.getItem('sslMap.chipsHeight');if(h>=48)chipsH=h}catch(e){}
+try{localStorage.removeItem('sslMap.chipsHeight')}catch(e){} /* legacy status-list height no longer used */
 try{if(localStorage.getItem('sslMap.filtersCollapsed')==='1')side.classList.add('filters-collapsed')}catch(e){}
-function applyChipsH(){const c=document.getElementById('chips');if(!c||!chipsH)return;c.style.maxHeight=chipsH+'px';c.style.height=chipsH+'px'}
+function applyChipsH(){const c=document.getElementById('chips');if(!c)return;c.style.removeProperty('max-height');c.style.removeProperty('height')}
 function syncCol(){const b=document.getElementById('fcol');if(!b)return;const c=side.classList.contains('filters-collapsed');b.textContent=c?'Show statuses ▼':'Collapse ▲';b.setAttribute('aria-expanded',c?'false':'true');b.title=c?'Show the status list':'Hide the status list so you can see projects'}
 (function(){const split=document.getElementById('split');let startY,startH;
 function mdown(e){const startY=e.touches?e.touches[0].clientY:e.clientY;const startH=side.getBoundingClientRect().height;const move=ev=>{const y=ev.touches?ev.touches[0].clientY:ev.clientY;if(ev.cancelable)ev.preventDefault();const h=Math.max(Math.round(innerHeight*0.25),Math.min(Math.round(innerHeight*0.92),Math.round(startH-(y-startY))));side.style.height=h+'px';side.style.maxHeight=h+'px';const big=h>=innerHeight*0.72;if(big!==side.classList.contains('list-expanded')){side.classList.toggle('list-expanded',big);syncLexp()}};const up=()=>{removeEventListener('mousemove',move);removeEventListener('mouseup',up);removeEventListener('touchmove',move);removeEventListener('touchend',up);removeEventListener('touchcancel',up);map.invalidateSize()};addEventListener('mousemove',move);addEventListener('mouseup',up);addEventListener('touchmove',move,{passive:false});addEventListener('touchend',up);addEventListener('touchcancel',up);if(e.cancelable)e.preventDefault()}
 function down(e){if(innerWidth<=700)return mdown(e);if(side.classList.contains('filters-collapsed'))return;const c=document.getElementById('chips');if(!c)return;startY=(e.touches?e.touches[0].clientY:e.clientY);startH=c.getBoundingClientRect().height;
 const move=ev=>{const y=ev.touches?ev.touches[0].clientY:ev.clientY;if(ev.cancelable)ev.preventDefault();const h=Math.max(48,Math.min(Math.round(innerHeight*0.6),Math.round(startH+(y-startY))));c.style.maxHeight=h+'px';c.style.height=h+'px';chipsH=h};
-const up=()=>{removeEventListener('mousemove',move);removeEventListener('mouseup',up);removeEventListener('touchmove',move);removeEventListener('touchend',up);if(chipsH)try{localStorage.setItem('sslMap.chipsHeight',String(chipsH))}catch(e){}};
+const up=()=>{removeEventListener('mousemove',move);removeEventListener('mouseup',up);removeEventListener('touchmove',move);removeEventListener('touchend',up);};
 addEventListener('mousemove',move);addEventListener('mouseup',up);addEventListener('touchmove',move,{passive:false});addEventListener('touchend',up);if(e.cancelable)e.preventDefault()}
 split.addEventListener('mousedown',down);split.addEventListener('touchstart',down,{passive:false})})();
 const sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imagery © Esri'});
@@ -218,8 +253,9 @@ const lbl=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Refe
 const street=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'});
 const map=L.map('map',{layers:[sat,lbl],tap:true}).setView([31.95,-106.5],9);
 L.control.layers({'Satellite':L.layerGroup([sat,lbl]),'Streets':street}).addTo(map);
-const CATS=[{k:'ns',n:'Not started',c:'#f9a825'},{k:'st',n:'Started',c:'#1e88e5'},{k:'in',n:'Inspections',c:'#8e24aa'},{k:'co',n:'Ops Completed',c:'#2e7d32'}];
+const CATS=[{k:'ns',n:'Not started',c:'#f9a825'},{k:'st',n:'Started',c:'#1e88e5'},{k:'in',n:'Inspections',c:'#8e24aa'},{k:'co',n:'Ops Completed',c:'#2e7d32'},{k:'oh',n:'On Hold',c:'#e11d48'}];
 function catOf(o){const m=/^\s*(\d+)/.exec(o.stage||'');const n=m?(m[1].length===3&&m[1][0]==='0'?parseInt(m[1],10)/10:parseInt(m[1],10)):null;const nm=(o.stage||'').toLowerCase();
+if(/^\s*00\b/.test(o.stage||'')||nm==='hold'||nm==='on hold')return 'oh'; /* only 00. Hold; 10. Started / On Hold stays Started */
 if(nm.includes('hybrid')||nm.includes('cancelled')||nm.includes('canceled'))return 'ns';
 if(nm==='completed'||nm.includes('collect')||nm.includes('accounting')||nm.includes('ops completed'))return 'co';
 if(nm.includes('inspection'))return 'in';
@@ -267,12 +303,12 @@ Schedule: ${sch?'<b style="color:#e65100">'+esc(sl)+'</b>':'<span class="na" sty
 ${lk(bos,'BOS ticket')}${o.companycam?lk(o.companycam,'CompanyCam'):''}${lk(o.fsm,'FSM WO'+(o.wo?' '+esc(o.wo):''))}${lk(dir,'Directions')}<div class="pop-pinrow">${popPinBtn(baseId(o))}</div></div>`}
 function zcol(c){c=(c||'').trim();if(/^#[0-9a-fA-F]{8}$/.test(c))c=c.slice(0,7)+'';if(/^#0{6,8}$/.test(c)||!/^#[0-9a-fA-F]{6}$/.test(c))return '#222222';return c}
 function tcol(c){const h=zcol(c).slice(1);const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (0.299*r+0.587*g+0.114*b)>150?'#111':'#fff'}
-const SHP={ns:'circle',st:'square',in:'diamond',co:'triangle'};
-function shp(k,fill,sz,sw){sz=sz||22;const p={circle:'<circle cx="12" cy="12" r="8.5"/>',square:'<rect x="4" y="4" width="16" height="16" rx="1.5"/>',diamond:'<polygon points="12,2 22,12 12,22 2,12"/>',triangle:'<polygon points="12,3 22.5,21 1.5,21"/>'}[SHP[k]];
+const SHP={ns:'circle',st:'square',in:'diamond',co:'triangle',oh:'octagon'};
+function shp(k,fill,sz,sw){sz=sz||22;const p={circle:'<circle cx="12" cy="12" r="8.5"/>',square:'<rect x="4" y="4" width="16" height="16" rx="1.5"/>',diamond:'<polygon points="12,2 22,12 12,22 2,12"/>',triangle:'<polygon points="12,3 22.5,21 1.5,21"/>',octagon:'<polygon points="7.6,2 16.4,2 22,7.6 22,16.4 16.4,22 7.6,22 2,16.4 2,7.6"/>'}[SHP[k]];
 return `<svg width="${sz}" height="${sz}" viewBox="0 0 24 24" style="display:block;overflow:visible"><g fill="${fill}" stroke="#fff" stroke-width="${(sw||2)+2.5}" stroke-linejoin="round">${p}</g><g fill="${fill}" stroke="#111" stroke-width="${sw||1.5}" stroke-linejoin="round">${p}</g></svg>`}
 const tag=cg=>`<span style="display:inline-flex;align-items:center;gap:3px;background:rgba(255,255,255,.9);color:#111;border-radius:8px;padding:0 6px 0 2px;font-size:10px;font-weight:600;white-space:nowrap">${shp(cg.k,'#777',12,1)}${esc(cg.n)}</span>`;
 const tagOld2=cg=>`<span style="background:${cg.c};color:#fff;border-radius:8px;padding:0 6px;font-size:10px;font-weight:600;white-space:nowrap">${esc(cg.n)}</span>`;
-let P=[],markers={},off=new Set(['in','co']),offS=new Set(),mode='groups',layer=L.layerGroup().addTo(map),first=true;
+let P=[],markers={},off=new Set(['in','co','oh']),offS=new Set(),mode='groups',layer=L.layerGroup().addTo(map),first=true;
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const col=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||'')?c:'#888';
 const lk=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:`<span class="na">${t} unavailable</span>`;
@@ -317,7 +353,7 @@ d.onclick=()=>{let m=markers[baseId(o)];if(!m)return;if(clearSearchOnSelect()){r
 list.appendChild(d)}
 B.forEach(o=>{if(o.lat&&(bvis(o)||pinned.has(baseId(o))))addBase(o)});const baseItems=B.filter(bvis);
 const pbar=document.getElementById('pins');
-if(pinned.size){pbar.hidden=false;pbar.innerHTML='';const nP=[...pinned].filter(id=>!String(id).startsWith('base:')).length,nB=pinned.size-nP;const s=document.createElement('span');s.textContent=(nP&&nB?nP+(nP===1?' project':' projects')+' and '+nB+' BASE ticket'+(nB===1?'':'s'):nB?nB+' BASE ticket'+(nB===1?'':'s'):pinned.size+(pinned.size===1?' project':' projects'))+' pinned on the map';const c=document.createElement('button');c.type='button';c.textContent='Clear';c.title='Clear all pins';c.onclick=()=>{pinned.clear();savePinned();render()};pbar.appendChild(s);pbar.appendChild(c)}
+if(pinned.size){pbar.hidden=false;pbar.innerHTML='';const nP=[...pinned].filter(id=>!String(id).startsWith('base:')).length,nB=pinned.size-nP;const s=document.createElement('span');s.textContent=(nP&&nB?nP+(nP===1?' project':' projects')+' and '+nB+' BASE ticket'+(nB===1?'':'s'):nB?nB+' BASE ticket'+(nB===1?'':'s'):pinned.size+(pinned.size===1?' project':' projects'))+' pinned on the map';const c=document.createElement('button');c.type='button';c.textContent='Clear';c.title='Clear all pins';c.onclick=()=>{pinned.clear();savePinned();render()};const sh=document.createElement('button');sh.type='button';sh.className='sharebtn';sh.textContent='🔗 Share';sh.title='Copy a link to this view with these pins';sh.onclick=e=>{e.stopPropagation();copyShare(e.currentTarget)};pbar.appendChild(s);pbar.appendChild(sh);pbar.appendChild(c)}
 else{pbar.hidden=true;pbar.innerHTML=''}
 const pinnedList=P.filter(o=>pinned.has(o.id));const pinnedBase=B.filter(o=>pinned.has(baseId(o)));
 if(pinnedList.length||pinnedBase.length){const h=document.createElement('div');h.style.cssText='padding:6px 10px;font-weight:600;font-size:13px;color:#111;background:#ffe082;display:flex;align-items:center;gap:8px';h.textContent='Pinned ('+(pinnedList.length+pinnedBase.length)+')';list.appendChild(h);pinnedList.forEach(o=>addRow(o,vis(o)?'':' · hidden by filter'));pinnedBase.forEach(o=>addBaseRow(o,bvis(o)?'':' · hidden by filter'))}
@@ -329,12 +365,12 @@ CATS.forEach(cg=>{const items=P.filter(o=>o.cat===cg.k&&vis(o));if(!items.length
  if(first&&b.length){map.fitBounds(b,{padding:[30,30]});first=false}}
 function legend(){const el=document.getElementById('legend');el.innerHTML='';
 const mkSec=(cls,title)=>{const d=document.createElement('section');d.className='msec '+cls;const h=document.createElement('h2');h.textContent=title;d.appendChild(h);return d};
-const foot=document.createElement('div');foot.className='mfoot';foot.innerHTML='<button id="mreset" type="button">Reset filters</button><button id="mdone" type="button">Done ✓</button>';el.appendChild(foot);
-foot.querySelector('#mreset').onclick=()=>resetFilters();foot.querySelector('#mdone').onclick=()=>closeMenuIfOpen();
+const foot=document.createElement('div');foot.className='mfoot';foot.innerHTML='<button id="mreset" type="button">Reset filters</button><button id="mshare" type="button" class="sharebtn">🔗 Share</button><button id="mdone" type="button">Done ✓</button>';el.appendChild(foot);
+foot.querySelector('#mreset').onclick=()=>resetFilters();foot.querySelector('#mdone').onclick=()=>closeMenuIfOpen();foot.querySelector('#mshare').onclick=e=>copyShare(e.currentTarget);
 const instSec=mkSec('inst','Installs');const baseSec=document.createElement('div');baseSec.style.cssText='width:100%;display:contents';
 const legD=document.createElement('details');legD.className='mleg';legD.open=legendOpen;const sm=document.createElement('summary');sm.textContent='Legend';legD.appendChild(sm);legD.ontoggle=()=>{legendOpen=legD.open};
 const bar=document.createElement('div');bar.style.cssText='width:100%;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;margin-bottom:2px';bar.appendChild(Object.assign(document.createElement('span'),{className:'mlbl',textContent:'Install status:'}));
-[['groups','4 groups'],['statuses','Each status']].forEach(([m,t])=>{const b=document.createElement('button');b.textContent=t;b.style.cssText='padding:3px 10px;border:1px solid #1565c0;border-radius:12px;cursor:pointer;background:'+(mode===m?'#1565c0':'#fff')+';color:'+(mode===m?'#fff':'#1565c0');b.onclick=()=>{mode=m;off.clear();offS.clear();legend();render()};bar.appendChild(b)});
+[['groups','5 groups'],['statuses','Each status']].forEach(([m,t])=>{const b=document.createElement('button');b.textContent=t;b.style.cssText='padding:3px 10px;border:1px solid #1565c0;border-radius:12px;cursor:pointer;background:'+(mode===m?'#1565c0':'#fff')+';color:'+(mode===m?'#fff':'#1565c0');b.onclick=()=>{mode=m;off.clear();offS.clear();legend();render()};bar.appendChild(b)});
 
 if(mode==='statuses'){[['All',()=>offS.clear()],['None',()=>P.forEach(o=>offS.add(o.stage))]].forEach(([t,f])=>{const b=document.createElement('button');b.textContent=t;b.style.cssText='padding:3px 8px;border:1px solid #888;border-radius:12px;cursor:pointer;background:#fff';b.onclick=()=>{f();legend();render()};bar.appendChild(b)})}
 const wb=document.createElement('div');wb.className='mrow';wb.style.cssText='width:100%;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px';wb.appendChild(Object.assign(document.createElement('span'),{className:'mlbl',textContent:'Work type:'}));
@@ -346,7 +382,7 @@ const evb=document.createElement('button');evb.id='evbtn';evb.textContent='EV ch
 
 const wtBlk=document.createElement('div');wtBlk.className='subblk wtblk';const wtH=document.createElement('div');wtH.className='subhd';wtH.textContent='Work type';wtBlk.appendChild(wtH);wb.querySelector('.mlbl')?.remove();wtBlk.appendChild(wb);
 const stBlk=document.createElement('div');stBlk.className='subblk stblk';bar.querySelector('.mlbl').textContent='Project status';stBlk.appendChild(bar);
-instSec.appendChild(wtBlk);instSec.appendChild(stBlk);const nt=document.createElement('div');nt.id='nt';nt.style.cssText='width:100%;font-size:11px;color:#444;margin-bottom:2px';nt.innerHTML='Shape = group · Color = Zoho status. ● Not started  ■ Started  ◆ Inspections  ▲ Ops Completed · <span class="lg-1l">1L</span> = One Line on file (purple badge) · BASE Service tickets = dark green hexagon “B” (red ring = overdue; '+bshp(16,BASE_COL,false,true)+' gold check = scheduled)';legD.appendChild(nt);
+instSec.appendChild(wtBlk);instSec.appendChild(stBlk);const nt=document.createElement('div');nt.id='nt';nt.style.cssText='width:100%;font-size:11px;color:#444;margin-bottom:2px';nt.innerHTML='Shape = group · Color = Zoho status. ● Not started  ■ Started  ◆ Inspections  ▲ Ops Completed  <span style="display:inline-block;vertical-align:-2px">'+shp('oh','#e11d48',12,1)+'</span> On Hold · <span class="lg-1l">1L</span> = One Line on file (purple badge) · BASE Service tickets = dark green hexagon “B” (red ring = overdue; '+bshp(16,BASE_COL,false,true)+' gold check = scheduled)';legD.appendChild(nt);
 const chips=document.createElement('div');chips.id='chips';stBlk.appendChild(chips);el.appendChild(instSec);
 if(B.length){const bs=document.createElement('div');bs.id='basesec';bs.className='msec base';
 {const lb=document.createElement('label');lb.className='chip wtchip';lb.dataset.wt='BASE';lb.style.cssText='background:#fff;color:#111;border:2px solid '+BASE_COL+';display:inline-flex;align-items:center;gap:6px;font-weight:600';
@@ -355,7 +391,7 @@ lb.classList.toggle('off',!wtOn('BASE'));lb.appendChild(cb);const ic=document.cr
 const nS=B.filter(isSched).length,nU=B.length-nS;const sb=document.createElement('div');sb.style.cssText='width:100%;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;margin:0';sb.className='btray';const sl=document.createElement('span');sl.className='btray-lbl';sl.textContent='Schedule:';sb.appendChild(sl);[['all','All ('+B.length+')','#ea580c','#fff7ed','#9a3412'],['scheduled','Scheduled ('+nS+')','#16a34a','#f0fdf4','#166534'],['unscheduled','Unscheduled ('+nU+')','#d97706','#fffbeb','#92400e']].forEach(([m,lab,sc,sf,stt])=>{const b=document.createElement('button');b.type='button';b.className='sbn';b.textContent=lab;b.setAttribute('aria-pressed',baseSched===m?'true':'false');b.style.cssText='--sb:'+sc+';--sbf:'+sf+';--sbt:'+stt;b.onclick=()=>{baseSched=m;legend();render()};sb.appendChild(b)});if(!wtOn('BASE'))sb.style.opacity='.5';if(wtOn('BASE'))bs.appendChild(sb);baseSec.appendChild(bs)}
 if(baseSec.firstChild){const h=document.createElement('h2');h.textContent='BASE Service';baseSec.firstChild.insertBefore(h,baseSec.firstChild.firstChild);el.appendChild(baseSec.firstChild)}
 applyChipsH();filterBadge();
-const GRP_STYLE={ns:['#fef3c7','#d97706','#92400e','#fffbeb','#f3d38a','#b08a4a','#f9a825'],st:['#ffedd5','#ea580c','#9a3412','#fff8f3','#f6c3a5','#c08568','#fb8c00'],in:['#ede9fe','#7c3aed','#5b21b6','#faf8ff','#cfc3f7','#9a8bc9','#8e24aa'],co:['#dcfce7','#16a34a','#166534','#f4fdf7','#a7e3bb','#79ab8b','#2e7d32']};
+const GRP_STYLE={ns:['#fef3c7','#d97706','#92400e','#fffbeb','#f3d38a','#b08a4a','#f9a825'],st:['#ffedd5','#ea580c','#9a3412','#fff8f3','#f6c3a5','#c08568','#fb8c00'],in:['#ede9fe','#7c3aed','#5b21b6','#faf8ff','#cfc3f7','#9a8bc9','#8e24aa'],co:['#dcfce7','#16a34a','#166534','#f4fdf7','#a7e3bb','#79ab8b','#2e7d32'],oh:['#ffe4e6','#e11d48','#9f1239','#fff5f6','#f6bcc7','#c98a99','#e11d48']};
 const hx=c=>{c=zcol(c).slice(1);return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16))};
 const mix=(c,w,t)=>{const a=hx(c),b=hx(w);return '#'+a.map((v,i)=>Math.round(v*(1-t)+b[i]*t).toString(16).padStart(2,'0')).join('')};
 const lum=c=>{const [r,g,b]=hx(c);return (0.299*r+0.587*g+0.114*b)/255};
@@ -368,11 +404,56 @@ lb.classList.toggle('off',isOff);lb.appendChild(cb);if(sk){const ic=document.cre
 if(mode==='groups'){CATS.forEach(cg=>mk(cg.n,'#eceff1',P.filter(o=>o.cat===cg.k&&wtOk(o)&&evOk(o)).length,off.has(cg.k),on=>on?off.delete(cg.k):off.add(cg.k),null,true,cg.k))}
 else{const st={};P.filter(o=>wtOk(o)&&evOk(o)).forEach(o=>{st[o.stage]=st[o.stage]||{n:0,cat:o.cat,color:o.color};st[o.stage].n++});Object.keys(st).sort().forEach(k=>mk(k,zcol(st[k].color),st[k].n,offS.has(k),on=>on?offS.delete(k):offS.add(k),catInfo(st[k].cat),true))}el.appendChild(legD);
 }
+
+/* ---- Shareable view links ---- */
+const SHARE_KEYS=['wt','ev','base','bs','mode','g','st','pin','q'];
+function shareParams(){const p=new URLSearchParams();
+const on=['EE','HVAC','both'].filter(wtOn);if(on.length!==3)p.set('wt',on.length?on.map(k=>k==='both'?'Hybrid':k).join(','):'none');
+if(evOnly)p.set('ev','1');
+if(!wtOn('BASE'))p.set('base','0');else if(baseSched!=='all')p.set('bs',baseSched);
+if(mode==='statuses'){p.set('mode','status');const all=[...new Set(P.map(o=>o.stage))];const vis=all.filter(x=>!offS.has(x));if(vis.length!==all.length)p.set('st',vis.length?vis.join('|'):'none')}
+else{const dflt=off.size===3&&['in','co','oh'].every(k=>off.has(k));if(!dflt){const g=CATS.filter(c=>!off.has(c.k)).map(c=>c.k);p.set('g',g.length?g.join(','):'none')}}
+if(pinned.size){const keys=[...pinned].map(id=>{if(String(id).startsWith('base:'))return id;const o=P.find(x=>String(x.id)===String(id));return o&&o.prj?o.prj:id});p.set('pin',keys.join(','))}
+const qv=document.getElementById('q').value.trim();if(qv)p.set('q',qv);
+return p}
+function shareURL(){const p=shareParams();const u=new URL(location.href);u.hash='';u.search='';const s=p.toString();return u.toString()+(s?'#'+s.replace(/%2C/gi,',').replace(/%7C/gi,'|'):'')}
+function readShareParams(){const h=location.hash.replace(/^#/,'');const src=h&&SHARE_KEYS.some(k=>new URLSearchParams(h).has(k))?h:location.search.replace(/^\?/,'');const p=new URLSearchParams(src);return SHARE_KEYS.some(k=>p.has(k))?p:null}
+let sharedApplied=false;
+function applyShareParams(){const p=readShareParams();if(!p)return;sharedApplied=true;
+wtOff.clear();['EE','HVAC','both'].forEach(k=>wtOff.add(k));
+if(p.has('wt')){const v=p.get('wt');if(v!=='none')v.split(',').map(x=>x.trim()).forEach(x=>{const k=/^hybrid$/i.test(x)?'both':x.toUpperCase();if(['EE','HVAC','both'].includes(k))wtOff.delete(k)})}else{wtOff.clear()}
+if(!p.has('wt')){} 
+evOnly=p.get('ev')==='1';
+if(p.get('base')==='0')wtOff.add('BASE');else wtOff.delete('BASE');
+const bs=p.get('bs');baseSched=['scheduled','unscheduled'].includes(bs)?bs:'all';
+off.clear();offS.clear();
+if(p.get('mode')==='status'){mode='statuses';if(p.has('st')){const v=p.get('st');const vis=v==='none'?[]:v.split('|');P.forEach(o=>{if(!vis.includes(o.stage))offS.add(o.stage)})}}
+else{mode='groups';if(p.has('g')){const v=p.get('g');const on=v==='none'?[]:v.split(',').map(x=>x.trim());CATS.forEach(c=>{if(!on.includes(c.k))off.add(c.k)})}else{['in','co','oh'].forEach(k=>off.add(k))}}
+{pinned.clear();if(p.has('pin')){p.get('pin').split(',').map(x=>x.trim()).filter(Boolean).forEach(k=>{if(k.startsWith('base:')){if(B.some(b=>baseId(b)===k))pinned.add(k);return}const o=P.find(x=>x.prj===k||String(x.id)===k);if(o)pinned.add(String(o.id))})}savePinned()}
+document.getElementById('q').value=p.get('q')||'';}
+function syncShareHash(){if(!P.length)return;try{const u=shareURL();const cur=location.href;if(u!==cur)history.replaceState(null,'',u)}catch(e){}}
+async function copyShare(btn){const url=shareURL();let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch(e){}if(!ok){try{const t=document.createElement('textarea');t.value=url;t.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0';t.setAttribute('readonly','');document.body.appendChild(t);t.focus();t.select();t.setSelectionRange(0,t.value.length);ok=document.execCommand('copy');t.remove()}catch(e){}}
+let manual=false;if(!ok){try{manual=window.prompt('Copy this link:',url)!==null}catch(e){}}
+const old=btn.dataset.label||btn.innerHTML;btn.dataset.label=old;btn.innerHTML=ok?'Copied ✓':(manual?'Copy link':'Copy failed');btn.classList.toggle('copied',ok);clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.innerHTML=btn.dataset.label;btn.classList.remove('copied')},2000)}
+const _renderShare=render;render=function(){_renderShare();syncShareHash()};
+/* ---- Unmapped projects modal ---- */
+function openUnmapped(){const m=document.getElementById('umodal');const ul=m.querySelector('.ulist');ul.innerHTML='';
+const un=P.filter(o=>!o.lat);
+const hb=B.filter(o=>!o.lat);
+m.querySelector('#utitle').textContent=(un.length+hb.length)+' unmapped project'+((un.length+hb.length)===1?'':'s');
+un.forEach(o=>{const d=document.createElement('div');d.className='uitem';const wt=(o.wt||[]).join(' + ')||'No work type';
+d.innerHTML=`<b class="un">${esc(o.prj)} · ${esc(o.name)}</b><div class="umeta">${esc(o.stage||'')} · ${esc(wt)}${o.jobType?' · '+esc(o.jobType):''}${o.group?' · '+esc(o.group):''}</div><div class="uaddr${o.address?'':' none'}">${o.address?'Address: '+esc(o.address)+' — could not be placed on the map':'No address on file'}</div>${o.zoho?`<a class="uzoho" href="${esc(o.zoho)}" target="_blank" rel="noopener">Zoho Projects</a>`:''}`;
+ul.appendChild(d)});
+hb.forEach(o=>{const d=document.createElement('div');d.className='uitem';d.innerHTML=`<b class="un">${esc(o.key)} · ${esc(o.customer)}</b><div class="umeta">BASE Service</div><div class="uaddr${o.address?'':' none'}">${o.address?'Address: '+esc(o.address)+' — could not be placed on the map':'No address on file'}</div>`;ul.appendChild(d)});
+if(!un.length&&!hb.length)ul.innerHTML='<div class="uitem">All projects are mapped.</div>';
+m.hidden=false;m.querySelector('.uclose').focus()}
+function closeUnmapped(){document.getElementById('umodal').hidden=true}
+(function(){const m=document.getElementById('umodal');m.addEventListener('click',e=>{if(e.target===m)closeUnmapped()});m.querySelector('.uclose').onclick=closeUnmapped;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)closeUnmapped()})})();
 async function load(){let j;try{const r=await fetch('projects.json?t='+Date.now());j=await r.json()}catch(e){const st=document.getElementById('stale');st.style.display='block';st.textContent='Warning: could not load data. Showing last loaded data, if any.';return}P=j.projects;P.forEach(o=>{o.cat=catOf(o);o.wt=wtOf(o)});window.GEN=j.generated;B=[];try{const rb=await fetch('base_tickets.json?t='+Date.now());if(rb.ok){const bj=await rb.json();B=bj.tickets||[]}}catch(e){}
 const genD=new Date(String(j.generated).replace(/([+-]\d\d)(\d\d)$/,'$1:$2'));
 const mt=d=>d.toLocaleString('en-US',{timeZone:'America/Denver',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
 const metaEl=document.getElementById('meta');
-metaEl.textContent=`${P.length} open · ${P.filter(o=>o.lat).length} mapped${B.length?' · '+B.length+' BASE':''} · ${isNaN(genD)?'unknown':mt(genD)}`;
+{const mapped=P.filter(o=>o.lat).length,unm=P.length-mapped+B.filter(o=>!o.lat).length;metaEl.textContent=`${P.length} open · ${mapped} mapped`;if(unm>0){metaEl.appendChild(document.createTextNode(' · '));const ub=document.createElement('button');ub.type='button';ub.className='unmap';ub.textContent=unm+' unmapped';ub.title='Show projects that could not be placed on the map';ub.onclick=openUnmapped;metaEl.appendChild(ub)}metaEl.appendChild(document.createTextNode(`${B.length?' · '+B.length+' BASE':''} · ${isNaN(genD)?'unknown':mt(genD)}`))}
 metaEl.title=`Data updated ${j.generated}. Data refreshes on weekdays around 7 AM, 11 AM and 3 PM Mountain; this page rechecks for new data every 30 min.`;
 const st=document.getElementById('stale');const now=Date.now();const age=isNaN(genD)?NaN:(now-genD.getTime())/60000;
 /* Expected refresh = latest weekday slot (7 AM / 11 AM / 3 PM Mountain, runs can land ~45 min early) that is at least 90 min in the past. */
@@ -385,6 +466,6 @@ const stale=isNaN(age)||(expected!==null&&genD.getTime()<expected-45*60000);
 if(stale){st.style.display='block';const hrs=age/60;const ago=hrs<1?Math.round(age)+' min':hrs<48?Math.round(hrs)+'h':Math.round(hrs/24)+' days';
 st.textContent=isNaN(age)?'⚠ Last-updated time unknown — may be out of date':`⚠ Data is ${ago} old — may be out of date`;
 st.title=isNaN(age)?'':`Last data update: ${mt(genD)} MT. A scheduled refresh (weekdays ~7 AM / 11 AM / 3 PM MT) may have been missed.`}else st.style.display='none';
-legend();render()}
+if(!sharedApplied)applyShareParams();legend();render()}
 document.getElementById('q').oninput=render;load();setInterval(load,1800000);
 </script></body></html>
