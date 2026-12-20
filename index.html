@@ -364,7 +364,7 @@ new LocateControl().addTo(map);
 const CATS=[{k:'ns',n:'Not started',c:'#f9a825'},{k:'st',n:'Started',c:'#1e88e5'},{k:'in',n:'Inspections',c:'#8e24aa'},{k:'co',n:'Ops Completed',c:'#2e7d32'},{k:'oh',n:'On Hold',c:'#e11d48'}];
 function catOf(o){const m=/^\s*(\d+)/.exec(o.stage||'');const n=m?(m[1].length===3&&m[1][0]==='0'?parseInt(m[1],10)/10:parseInt(m[1],10)):null;const nm=(o.stage||'').toLowerCase();
   if(/^\s*00\b/.test(o.stage||'')||nm==='hold'||nm==='on hold')return 'oh';
-  if(nm.includes('hybrid')||nm.includes('cancelled')||nm.includes('canceled'))return 'ns';
+  if(nm.includes('ready to schedule')||nm.includes('hybrid')||nm.includes('cancelled')||nm.includes('canceled'))return 'ns';
   if(nm==='completed'||nm.includes('collect')||nm.includes('accounting')||nm.includes('ops completed'))return 'co';
   if(nm.includes('inspection'))return 'in';
   if(n!==null){if(n>=16)return 'co';if(n>=14&&n<=15)return 'in';if(n>=5&&n<=13)return 'st';return 'ns'}return 'ns'}
