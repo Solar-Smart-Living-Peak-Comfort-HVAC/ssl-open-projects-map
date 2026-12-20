@@ -110,6 +110,24 @@ header{display:flex;flex-direction:column}header .hrow{width:100%}header .httl{f
 #mreset:hover{background:#ffe4e6!important;border-color:#fb7185!important;color:#9f1239!important}
 #mdone{background:#123!important;color:#fff!important;border-color:#123!important;box-shadow:0 1px 2px rgba(0,0,0,.25)}
 #mdone:hover{background:#1f3b57!important}
+
+/* BASE Service: Base Power brand theme (basepowercompany.com tokens: surface-dark #1e4d2b, brand green #b2dd79, deep green #102a17, warm grey #f0eeeb, gold #f7c33c) */
+#legend{gap:10px!important}
+#legend .msec.base{background:#1e4d2b!important;border:1px solid #1e4d2b!important;border-left:4px solid #b2dd79!important;color:#f0eeeb;margin-top:4px}
+#legend .msec.base h2{color:#b2dd79!important;letter-spacing:1.2px;font-weight:700}
+#legend .msec.base h2::before{content:"BASE";display:inline-block;margin-right:7px;padding:0 5px;border:1.5px solid #b2dd79;border-radius:4px;font-size:9px;line-height:14px;letter-spacing:.6px;vertical-align:1px;color:#b2dd79}
+#legend .msec.base h2{font-size:12px}
+#legend .msec.base .wtchip[data-wt="BASE"]{background:#b2dd79!important;border-color:#b2dd79!important;color:#102a17!important}
+#legend .msec.base .wtchip[data-wt="BASE"].off{background:transparent!important;border-color:#77a45a!important;color:#d8d7d5!important}
+#legend .msec.base .wtchip input{accent-color:#1e4d2b}
+#legend .msec.base .wtchip.off input{accent-color:#77a45a}
+#legend .msec.base>div{color:#f0eeeb}
+#legend .msec.base .sbn[aria-pressed="false"]{background:transparent!important;border-color:#a9c98a!important;color:#f0eeeb!important}
+#legend .msec.base .sbn[aria-pressed="true"]{background:#b2dd79!important;border-color:#b2dd79!important;color:#102a17!important}
+#legend .msec.base .sbn[aria-pressed="false"]:hover{background:rgba(178,221,121,.15)!important}
+#legend .msec.base:has(.wtchip.off){background:#3a4a3d!important;border-color:#3a4a3d!important;border-left-color:#77a45a!important}
+#legend .msec.base:has(.wtchip.off) h2,#legend .msec.base:has(.wtchip.off) h2::before{color:#c9d8b4!important;border-color:#c9d8b4}
+.base-sub{background:#1e4d2b!important;color:#f0eeeb!important;border-left:4px solid #b2dd79;letter-spacing:.3px}
 </style></head><body><div id="app"><div id="side">
 <header><div class="hrow"><div class="httl"><h1 title="SSL open Zoho Projects — El Paso / Las Cruces">SSL Open Projects</h1></div><button id="fbtn" type="button" onclick="toggleMenu()" aria-expanded="false" aria-controls="legend">☰ Filters<span id="fbadge" hidden></span></button><button id="toggle" onclick="toggleSide()">List ▲</button><button id="lexp" type="button" onclick="toggleListExpand()" aria-expanded="false">Expand list ▲</button></div><small id="meta">loading…</small></header><div id="stale" class="stale"></div>
 <div id="legend"></div><div id="split" role="separator" aria-orientation="horizontal" title="Drag to resize the status list"></div><input id="q" placeholder="Search name, PRJ, address…"><div id="pins" hidden></div><div id="list"></div></div><div id="map"></div></div>
@@ -177,7 +195,7 @@ const isEv=o=>/\bEV\b/i.test(o.jobType||'');
 let evOnly=false;const evOk=o=>!evOnly||isEv(o);
 const jobTxt=o=>o.jobType?wtTxt(o)+' · '+o.jobType:wtTxt(o);
 /* BASE Service tickets: separate layer loaded from base_tickets.json (independent of projects.json / build_data.py) */
-let B=[];const BASE_COL='#00897b';
+let B=[];const BASE_COL='#1e4d2b'; /* Base Power brand: --color-green-90 / surface-dark */
 /* BASE Service is service, not an install: controlled only by its own BASE Service toggle and the
    All / Scheduled / Unscheduled filter, never by install work types, EV, install groups or install statuses. */
 const baseOn=()=>wtOn('BASE');
@@ -254,7 +272,7 @@ CATS.forEach(cg=>{const items=P.filter(o=>o.cat===cg.k&&vis(o));if(!items.length
  const h=document.createElement('div');h.style.cssText='padding:6px 10px;font-weight:600;font-size:13px;color:#fff;background:#37474f;display:flex;align-items:center;gap:8px';h.innerHTML=shp(cg.k,'#cfd8dc',16,1)+'<span>'+esc(cg.n)+' ('+items.length+')</span>';list.appendChild(h);
  items.forEach(o=>addRow(o));
 });
- if(baseItems.length){const bItems=baseItems.slice().sort((a,c)=>(a.due||'9').localeCompare(c.due||'9'));const bh=document.createElement('div');bh.className='base-sub';bh.style.cssText='padding:6px 10px;font-weight:600;font-size:13px;color:#fff;background:'+BASE_COL+';display:flex;align-items:center;gap:8px';bh.innerHTML=bshp(16,'#00695c',false)+'<span>BASE Service ('+bItems.length+')</span>';list.appendChild(bh);bItems.forEach(o=>addBaseRow(o))}
+ if(baseItems.length){const bItems=baseItems.slice().sort((a,c)=>(a.due||'9').localeCompare(c.due||'9'));const bh=document.createElement('div');bh.className='base-sub';bh.style.cssText='padding:6px 10px;font-weight:600;font-size:13px;color:#fff;background:'+BASE_COL+';display:flex;align-items:center;gap:8px';bh.innerHTML=bshp(16,'#102a17',false)+'<span>BASE Service ('+bItems.length+')</span>';list.appendChild(bh);bItems.forEach(o=>addBaseRow(o))}
  if(first&&b.length){map.fitBounds(b,{padding:[30,30]});first=false}}
 function legend(){const el=document.getElementById('legend');el.innerHTML='';
 const mkSec=(cls,title)=>{const d=document.createElement('section');d.className='msec '+cls;const h=document.createElement('h2');h.textContent=title;d.appendChild(h);return d};
@@ -273,7 +291,7 @@ const cb=document.createElement('input');cb.type='checkbox';cb.checked=wtOn(k);c
 lb.classList.toggle('off',!wtOn(k));lb.appendChild(cb);if(isB){const ic=document.createElement('span');ic.innerHTML=bshp(16,BASE_COL,false);ic.style.cssText='display:inline-flex;align-items:center';lb.appendChild(ic)}lb.appendChild(document.createTextNode(t+' ('+n+')'));wb.appendChild(lb)});
 const evb=document.createElement('button');evb.id='evbtn';evb.textContent='EV chargers ('+P.filter(o=>isEv(o)&&wtOk(o)).length+')';evb.setAttribute('aria-pressed',evOnly?'true':'false');evb.style.cssText='padding:4px 12px;border:1px solid #6a1b9a;border-radius:12px;cursor:pointer;font-weight:600;margin-left:4px;background:'+(evOnly?'#6a1b9a':'#fff')+';color:'+(evOnly?'#fff':'#6a1b9a');evb.onclick=()=>{evOnly=!evOnly;if(evOnly&&!anyProjWt()){['EE','HVAC','both'].forEach(k=>wtOff.delete(k))}legend();render()};wb.appendChild(evb);
 
-instSec.appendChild(wb);instSec.appendChild(bar);const nt=document.createElement('div');nt.id='nt';nt.style.cssText='width:100%;font-size:11px;color:#444;margin-bottom:2px';nt.innerHTML='Shape = group · Color = Zoho status. ● Not started  ■ Started  ◆ Inspections  ▲ Ops Completed · <span class="lg-1l">1L</span> = One Line on file (purple badge) · BASE Service tickets = teal hexagon “B” (red ring = overdue; '+bshp(16,BASE_COL,false,true)+' gold check = scheduled)';legD.appendChild(nt);
+instSec.appendChild(wb);instSec.appendChild(bar);const nt=document.createElement('div');nt.id='nt';nt.style.cssText='width:100%;font-size:11px;color:#444;margin-bottom:2px';nt.innerHTML='Shape = group · Color = Zoho status. ● Not started  ■ Started  ◆ Inspections  ▲ Ops Completed · <span class="lg-1l">1L</span> = One Line on file (purple badge) · BASE Service tickets = dark green hexagon “B” (red ring = overdue; '+bshp(16,BASE_COL,false,true)+' gold check = scheduled)';legD.appendChild(nt);
 const chips=document.createElement('div');chips.id='chips';instSec.appendChild(chips);el.appendChild(instSec);
 if(B.length){const bs=document.createElement('div');bs.id='basesec';bs.className='msec base';
 {const lb=document.createElement('label');lb.className='chip wtchip';lb.dataset.wt='BASE';lb.style.cssText='background:#fff;color:#111;border:2px solid '+BASE_COL+';display:inline-flex;align-items:center;gap:6px;font-weight:600';
