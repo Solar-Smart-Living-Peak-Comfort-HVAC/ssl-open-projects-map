@@ -128,6 +128,27 @@ header{display:flex;flex-direction:column}header .hrow{width:100%}header .httl{f
 #legend .msec.base:has(.wtchip.off){background:#3a4a3d!important;border-color:#3a4a3d!important;border-left-color:#77a45a!important}
 #legend .msec.base:has(.wtchip.off) h2,#legend .msec.base:has(.wtchip.off) h2::before{color:#c9d8b4!important;border-color:#c9d8b4}
 .base-sub{background:#1e4d2b!important;color:#f0eeeb!important;border-left:4px solid #b2dd79;letter-spacing:.3px}
+
+/* Work type vs Project status differentiation inside INSTALLS */
+#legend .msec.inst{gap:8px}
+#legend .subblk{width:100%;border-radius:8px;padding:6px 8px 8px;display:flex;flex-direction:column;gap:6px}
+#legend .wtblk{background:#f1f5f9;border:1px solid #cbd5e1}
+#legend .stblk{background:#fff;border:1px solid #e2e8f0;border-left:3px solid #94a3b8}
+#legend .subhd,#legend .stblk .mlbl{font-size:10.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#475569}
+#legend .wtblk .wtchip,#legend #evbtn{border-radius:7px!important;padding:4px 9px!important;font-weight:700}
+#legend .wtblk .wtchip[data-wt="EE"]{background:#b45309!important;border-color:#92400e!important;color:#fff!important}
+#legend .wtblk .wtchip[data-wt="HVAC"]{background:#0369a1!important;border-color:#075985!important;color:#fff!important}
+#legend .wtblk .wtchip[data-wt="both"]{background:#4338ca!important;border-color:#3730a3!important;color:#fff!important}
+#legend #evbtn{margin-left:0;background:#7c3aed!important;border-color:#6d28d9!important;color:#fff!important}
+#legend .wtblk .wtchip[data-wt="EE"].off{background:#fff!important;border-color:#b45309!important;color:#92400e!important}
+#legend .wtblk .wtchip[data-wt="HVAC"].off{background:#fff!important;border-color:#0369a1!important;color:#075985!important}
+#legend .wtblk .wtchip[data-wt="both"].off{background:#fff!important;border-color:#4338ca!important;color:#3730a3!important}
+#legend #evbtn[aria-pressed="false"]{background:#fff!important;border-color:#7c3aed!important;color:#6d28d9!important}
+#legend .wtblk .wtchip input{accent-color:#fff}
+#legend .wtblk .wtchip.off input{accent-color:auto}
+#legend .wtblk .wtchip.off{opacity:.85}
+#legend .stblk .chip,#legend .stblk #chips .chip{border-radius:999px!important}
+#legend .stblk .chip.grp.off,#legend .stblk .chip.st.off{background:#fff!important}
 </style></head><body><div id="app"><div id="side">
 <header><div class="hrow"><div class="httl"><h1 title="SSL open Zoho Projects — El Paso / Las Cruces">SSL Open Projects</h1></div><button id="fbtn" type="button" onclick="toggleMenu()" aria-expanded="false" aria-controls="legend">☰ Filters<span id="fbadge" hidden></span></button><button id="toggle" onclick="toggleSide()">List ▲</button><button id="lexp" type="button" onclick="toggleListExpand()" aria-expanded="false">Expand list ▲</button></div><small id="meta">loading…</small></header><div id="stale" class="stale"></div>
 <div id="legend"></div><div id="split" role="separator" aria-orientation="horizontal" title="Drag to resize the status list"></div><input id="q" placeholder="Search name, PRJ, address…"><div id="pins" hidden></div><div id="list"></div></div><div id="map"></div></div>
@@ -291,8 +312,10 @@ const cb=document.createElement('input');cb.type='checkbox';cb.checked=wtOn(k);c
 lb.classList.toggle('off',!wtOn(k));lb.appendChild(cb);if(isB){const ic=document.createElement('span');ic.innerHTML=bshp(16,BASE_COL,false);ic.style.cssText='display:inline-flex;align-items:center';lb.appendChild(ic)}lb.appendChild(document.createTextNode(t+' ('+n+')'));wb.appendChild(lb)});
 const evb=document.createElement('button');evb.id='evbtn';evb.textContent='EV chargers ('+P.filter(o=>isEv(o)&&wtOk(o)).length+')';evb.setAttribute('aria-pressed',evOnly?'true':'false');evb.style.cssText='padding:4px 12px;border:1px solid #6a1b9a;border-radius:12px;cursor:pointer;font-weight:600;margin-left:4px;background:'+(evOnly?'#6a1b9a':'#fff')+';color:'+(evOnly?'#fff':'#6a1b9a');evb.onclick=()=>{evOnly=!evOnly;if(evOnly&&!anyProjWt()){['EE','HVAC','both'].forEach(k=>wtOff.delete(k))}legend();render()};wb.appendChild(evb);
 
-instSec.appendChild(wb);instSec.appendChild(bar);const nt=document.createElement('div');nt.id='nt';nt.style.cssText='width:100%;font-size:11px;color:#444;margin-bottom:2px';nt.innerHTML='Shape = group · Color = Zoho status. ● Not started  ■ Started  ◆ Inspections  ▲ Ops Completed · <span class="lg-1l">1L</span> = One Line on file (purple badge) · BASE Service tickets = dark green hexagon “B” (red ring = overdue; '+bshp(16,BASE_COL,false,true)+' gold check = scheduled)';legD.appendChild(nt);
-const chips=document.createElement('div');chips.id='chips';instSec.appendChild(chips);el.appendChild(instSec);
+const wtBlk=document.createElement('div');wtBlk.className='subblk wtblk';const wtH=document.createElement('div');wtH.className='subhd';wtH.textContent='Work type';wtBlk.appendChild(wtH);wb.querySelector('.mlbl')?.remove();wtBlk.appendChild(wb);
+const stBlk=document.createElement('div');stBlk.className='subblk stblk';bar.querySelector('.mlbl').textContent='Project status';stBlk.appendChild(bar);
+instSec.appendChild(wtBlk);instSec.appendChild(stBlk);const nt=document.createElement('div');nt.id='nt';nt.style.cssText='width:100%;font-size:11px;color:#444;margin-bottom:2px';nt.innerHTML='Shape = group · Color = Zoho status. ● Not started  ■ Started  ◆ Inspections  ▲ Ops Completed · <span class="lg-1l">1L</span> = One Line on file (purple badge) · BASE Service tickets = dark green hexagon “B” (red ring = overdue; '+bshp(16,BASE_COL,false,true)+' gold check = scheduled)';legD.appendChild(nt);
+const chips=document.createElement('div');chips.id='chips';stBlk.appendChild(chips);el.appendChild(instSec);
 if(B.length){const bs=document.createElement('div');bs.id='basesec';bs.className='msec base';
 {const lb=document.createElement('label');lb.className='chip wtchip';lb.dataset.wt='BASE';lb.style.cssText='background:#fff;color:#111;border:2px solid '+BASE_COL+';display:inline-flex;align-items:center;gap:6px;font-weight:600';
 const cb=document.createElement('input');cb.type='checkbox';cb.checked=wtOn('BASE');cb.setAttribute('aria-label','Show BASE Service');cb.onchange=()=>{cb.checked?wtOff.delete('BASE'):wtOff.add('BASE');legend();render()};
