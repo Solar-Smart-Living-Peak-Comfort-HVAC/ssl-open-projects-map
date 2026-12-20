@@ -128,12 +128,15 @@
     },
     {
       "key": "deps-7ro",
-      "customer": "",
+      "customer": "Rachel Cuellar",
       "address": "1005 Metate Pl, El Paso, TX",
       "title": "1005 METATE PL, EL PASO | Multiple issues, see full description. [MOLEX BM]",
       "priority": "Lowest",
       "due": "2027-01-01",
-      "state": "Created"
+      "state": "Created",
+      "schedule_sync": "Unscheduled",
+      "svc_job": "26001340SVC",
+      "wo": "26WO-2875"
     },
     {
       "key": "deps-nx0",
