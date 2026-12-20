@@ -149,6 +149,18 @@ header{display:flex;flex-direction:column}header .hrow{width:100%}header .httl{f
 #legend .wtblk .wtchip.off{opacity:.85}
 #legend .stblk .chip,#legend .stblk #chips .chip{border-radius:999px!important}
 #legend .stblk .chip.grp.off,#legend .stblk .chip.st.off{background:#fff!important}
+
+/* Filters menu: never clip inner content; only the outer menu (#legend) scrolls */
+#side.menu-open #legend>*{flex-shrink:0}
+#side.menu-open #legend .msec,#side.menu-open #legend .subblk{overflow:visible;max-height:none;flex-shrink:0}
+#side.menu-open #legend #chips{max-height:none!important;height:auto!important;overflow:visible!important;flex-shrink:0}
+#side.menu-open #legend{overflow-y:auto;-webkit-overflow-scrolling:touch}
+/* Pin button inside map popups */
+.pop .pop-phone{display:flex;align-items:center;gap:6px}
+.pop button.pop-pin{margin-left:auto;display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border:1px solid #999;border-radius:6px;background:#fff;color:#444;font-size:12px;font-weight:600;cursor:pointer;line-height:1.2}
+.pop button.pop-pin.on{background:#ffc107;border-color:#f9a825;color:#111}
+.pop .pop-pinrow{display:flex;justify-content:flex-end;margin-top:2px}
+.pop .pop-pinrow button.pop-pin{margin-left:0}
 </style></head><body><div id="app"><div id="side">
 <header><div class="hrow"><div class="httl"><h1 title="SSL open Zoho Projects — El Paso / Las Cruces">SSL Open Projects</h1></div><button id="fbtn" type="button" onclick="toggleMenu()" aria-expanded="false" aria-controls="legend">☰ Filters<span id="fbadge" hidden></span></button><button id="toggle" onclick="toggleSide()">List ▲</button><button id="lexp" type="button" onclick="toggleListExpand()" aria-expanded="false">Expand list ▲</button></div><small id="meta">loading…</small></header><div id="stale" class="stale"></div>
 <div id="legend"></div><div id="split" role="separator" aria-orientation="horizontal" title="Drag to resize the status list"></div><input id="q" placeholder="Search name, PRJ, address…"><div id="pins" hidden></div><div id="list"></div></div><div id="map"></div></div>
@@ -240,7 +252,7 @@ return `<div class="pop"><b>${esc(o.customer)}</b><br>${esc(o.key)} · <span sty
 Due: <b${di.od?' style="color:#c62828"':''}>${esc(di.txt)}</b><br>
 SVC Job #: <b>${esc(o.svc_job||'—')}</b> · WO: <b>${esc(o.wo||'—')}</b><br>
 Schedule: ${sch?'<b style="color:#e65100">'+esc(sl)+'</b>':'<span class="na" style="display:inline">Unscheduled</span>'}<br>
-${lk(bos,'BOS ticket')}${o.companycam?lk(o.companycam,'CompanyCam'):''}${lk(o.fsm,'FSM WO'+(o.wo?' '+esc(o.wo):''))}${lk(dir,'Directions')}</div>`}
+${lk(bos,'BOS ticket')}${o.companycam?lk(o.companycam,'CompanyCam'):''}${lk(o.fsm,'FSM WO'+(o.wo?' '+esc(o.wo):''))}${lk(dir,'Directions')}<div class="pop-pinrow">${popPinBtn(baseId(o))}</div></div>`}
 function zcol(c){c=(c||'').trim();if(/^#[0-9a-fA-F]{8}$/.test(c))c=c.slice(0,7)+'';if(/^#0{6,8}$/.test(c)||!/^#[0-9a-fA-F]{6}$/.test(c))return '#222222';return c}
 function tcol(c){const h=zcol(c).slice(1);const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (0.299*r+0.587*g+0.114*b)>150?'#111':'#fff'}
 const SHP={ns:'circle',st:'square',in:'diamond',co:'triangle'};
@@ -253,10 +265,18 @@ const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"
 const col=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||'')?c:'#888';
 const lk=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:`<span class="na">${t} unavailable</span>`;
 const PIN_SVG='<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 4a1 1 0 0 1 1 1v1.2l-3.4 3.4.8 5.4-2.5-1.3L10 18.3V21H8v-3.1L5.1 13.7l.8-5.4L2.5 6.2 2.4 5a1 1 0 0 1 1-1H16z"/></svg>';
+const popPinBtn=id=>{const on=pinned.has(id);return `<button type="button" class="pop-pin${on?' on':''}" data-pin="${esc(id)}" aria-pressed="${on}" title="${on?'Unpin from map':'Keep on map'}">${PIN_SVG}<span>${on?'Pinned':'Pin'}</span></button>`};
+function syncPopPin(btn){const on=pinned.has(btn.dataset.pin);btn.classList.toggle('on',on);btn.setAttribute('aria-pressed',on?'true':'false');btn.title=on?'Unpin from map':'Keep on map';btn.querySelector('span').textContent=on?'Pinned':'Pin'}
+function togglePinId(id){if(pinned.has(id))pinned.delete(id);else pinned.add(id);savePinned();clearSearchOnSelect();
+const popupEl=document.querySelector('.leaflet-popup');const keep=popupEl&&popupEl.contains(document.activeElement)||!!document.querySelector('.leaflet-popup');
+const openId=Object.keys(markers).find(k=>{const m=markers[k];return m.isPopupOpen&&m.isPopupOpen()});
+render();
+if(openId!=null&&markers[openId])markers[openId].openPopup();}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.pop-pin');if(!b)return;e.preventDefault();e.stopPropagation();togglePinId(b.dataset.pin)});
 function pop(o){const dir=o.address?'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(o.address):null;
 return `<div class="pop"><b>${esc(o.name)}</b><br>${esc(o.prj)} · <span style="background:${zcol(o.color)};color:${tcol(o.color)};padding:1px 5px;border-radius:3px">${esc(o.stage)}</span> ${tag(catInfo(o.cat))} <b>${esc(jobTxt(o))}</b><br>
 ${esc(o.address||'address unavailable')}${o.outside?' <i>(outside El Paso/Las Cruces area)</i>':''}<br>
-📞 ${o.phone?`<a href="tel:${o.phone.replace(/\D/g,'')}">${esc(o.phone)}</a>`:'<span class="na">phone unavailable</span>'}<br>
+<div class="pop-phone"><span>📞 ${o.phone?`<a href="tel:${o.phone.replace(/\D/g,'')}">${esc(o.phone)}</a>`:'<span class="na">phone unavailable</span>'}</span>${popPinBtn(String(o.id))}</div>
 ${lk(o.zoho,'Zoho Projects')}${lk(o.companycam,'CompanyCam')}${lk(o.fsm,'FSM WO'+(o.fsm_wo?' '+esc(o.fsm_wo):''))}${lk(o.podium,'Podium contact')}<div class="pop-bottom">${lk(dir,'Directions')}${o.one_line_url&&/^https:\/\/workdrive\.zoho\.com\//.test(o.one_line_url)?`<a href="${esc(o.one_line_url)}" target="_blank" rel="noopener" class="one-line"${o.one_line_name?` title="${esc(o.one_line_name)}"`:''}>One Line</a>`:''}</div></div>`}
 /* Search: once the user picks a result (row click or pin button) while the search box has text, clear the box so the full list returns. */
 function clearSearchOnSelect(){const qi=document.getElementById('q');if(!qi.value)return false;qi.value='';return true}
