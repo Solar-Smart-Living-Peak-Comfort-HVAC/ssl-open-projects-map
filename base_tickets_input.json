@@ -33,10 +33,11 @@
       "title": "1005 METATE PL, EL PASO | Multiple issues, see full description. [MOLEX BM]",
       "priority": "Lowest",
       "due": "2027-01-01",
-      "state": "Created",
+      "state": "Scheduled",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001340SVC",
-      "wo": "26WO-2875"
+      "wo": "26WO-2875",
+      "scheduled_for": "2026-12-23"
     },
     {
       "key": "deps-nx0",
@@ -45,11 +46,12 @@
       "title": "During our site visit the lead battery was dead and the inital issue was cleared.",
       "priority": "Medium",
       "due": "2027-01-05",
-      "state": "Created",
+      "state": "Scheduled",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001294SVC",
       "wo": "26WO-2852",
-      "companycam": "https://app.companycam.com/projects/112948612"
+      "companycam": "https://app.companycam.com/projects/112948612",
+      "scheduled_for": "2026-12-23"
     },
     {
       "key": "deps-nn9",
@@ -58,11 +60,12 @@
       "title": "BM Offline",
       "priority": "Low",
       "due": "2027-01-08",
-      "state": "Created",
+      "state": "Scheduled",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001283SVC",
       "wo": "26WO-2837",
-      "companycam": "https://app.companycam.com/projects/117809752"
+      "companycam": "https://app.companycam.com/projects/117809752",
+      "scheduled_for": "2026-12-23"
     },
     {
       "key": "deps-p51",
