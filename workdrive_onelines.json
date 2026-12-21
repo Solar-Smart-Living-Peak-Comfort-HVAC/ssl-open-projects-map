@@ -1,14 +1,30 @@
 {
- "generated": "2026-12-18T10:29:02-07:00",
+ "generated": "2026-12-21T07:06:41-07:00",
  "source": "Zoho WorkDrive project folders (team folders + Zoho Projects workspace Attachments folders)",
  "pick_rule": "stamped first, then newer; PDF over .url/.vsd; tie -> larger file",
  "projects": {
+  "PRJ-248": {
+   "url": "https://workdrive.zoho.com/file/12cjaea482ca8dcf74e13a579bf9365fddae9",
+   "filename": "One Line Cordova James.pdf",
+   "file_id": "12cjaea482ca8dcf74e13a579bf9365fddae9",
+   "updated_at": "Dec 17, 2:12 PM",
+   "folder": "PRJ-248 Cordova, James",
+   "candidates": 1
+  },
+  "PRJ-239": {
+   "url": "https://workdrive.zoho.com/file/12cja9c112393d7a447de929b7d7b4a46c2e4",
+   "filename": "One Line Valdez Ivan.pdf",
+   "file_id": "12cja9c112393d7a447de929b7d7b4a46c2e4",
+   "updated_at": "Dec 17, 8:20 AM",
+   "folder": "PRJ-239 Valdez, Ivan",
+   "candidates": 1
+  },
   "PRJ-238": {
    "url": "https://workdrive.zoho.com/file/85tpo448d02d9c2ff43418bc50d3e1c3af3af",
    "filename": "One Line San Jose Mayedel.pdf",
    "file_id": "85tpo448d02d9c2ff43418bc50d3e1c3af3af",
    "updated_at": "Dec 15, 8:04 AM",
-   "folder": "PRJ-238-San Jose, Mayedel - 5725 Valley Laurel St - 11/29/2026-Attachments",
+   "folder": "PRJ-238 San Jose, Mayedel",
    "candidates": 1
   },
   "PRJ-237": {
@@ -16,7 +32,7 @@
    "filename": "One Line Pridemore Robb.pdf",
    "file_id": "w36hh7ebbe188498c4954800296ba3b0d3194",
    "updated_at": "Dec 8, 3:08 PM",
-   "folder": "PRJ-237-Pridemore, Robb - 5365 Montoya Drive - 11/30/2026-Attachments",
+   "folder": "PRJ-237 Pridemore, Robb",
    "candidates": 1
   },
   "PRJ-235": {
@@ -24,7 +40,7 @@
    "filename": "Oneline & Sitemap Favela Jose.pdf",
    "file_id": "l20izbf4bb6b5652c4b3480a2fcb4cfb0e605",
    "updated_at": "Dec 11, 12:14 PM",
-   "folder": "PRJ-235-New Mexico Children First - 238 Tierra Vista Drive - 11/24/2026-Attachments",
+   "folder": "PRJ-235 New Mexico Children First",
    "candidates": 1
   },
   "PRJ-233": {
@@ -32,7 +48,7 @@
    "filename": "Oneline & Sitemap Coll.pdf",
    "file_id": "375i327e8d86e9c4b42239bcd77e271e586e0",
    "updated_at": "Dec 15, 1:01 PM",
-   "folder": "PRJ-233-Coll, Elizabeth - 7625 El Centro Boulevard - 11/20/2026-Attachments",
+   "folder": "PRJ-233 Coll, Elizabeth",
    "candidates": 1
   },
   "PRJ-225": {
@@ -40,7 +56,7 @@
    "filename": "Olivares One Line & Site Map.pdf",
    "file_id": "sh3wrc395f62657904434a3d7b09eb3566383",
    "updated_at": "Dec 7, 10:30 AM",
-   "folder": "PRJ-225-Olivares, Christopher - 386 Morning Star Dr - 11/04/2026-Attachments",
+   "folder": "PRJ-225 Olivares, Christopher",
    "candidates": 1
   },
   "PRJ-222": {
@@ -48,7 +64,7 @@
    "filename": "One Line Kiomi Green.pdf",
    "file_id": "bcjyqb92d2a13f25c4de2bdb888b2410c92ca",
    "updated_at": "Nov 19, 2:50 PM",
-   "folder": "PRJ-222 Green, Kimoni - 465 Davis Greenwood Ct - 1",
+   "folder": "PRJ-222 Green, Kimoni",
    "candidates": 1
   },
   "PRJ-218": {
@@ -56,7 +72,7 @@
    "filename": "Aguirre One Line & Site Map.pdf",
    "file_id": "wmvrq5f0525500f2f426393b5a0cd45d15a89",
    "updated_at": "Nov 18, 8:18 AM",
-   "folder": "PRJ-218 Aguirre, Monica Anais - 12162 Royal Woods ",
+   "folder": "PRJ-218 Aguirre, Monica Anais",
    "candidates": 1
   },
   "PRJ-210": {
@@ -64,7 +80,7 @@
    "filename": "One Line & Site Map Mark Marvin.pdf",
    "file_id": "h25js0a1d540c14c349aca39fcd618d9ac1d9",
    "updated_at": "Nov 30, 9:24 AM",
-   "folder": "PRJ-210 Marvin, Mark - 10046 Saragossa Ct - 10/28/",
+   "folder": "PRJ-210 Marvin, Mark",
    "candidates": 1
   },
   "PRJ-209": {
@@ -72,7 +88,7 @@
    "filename": "One Line Danforth Matthew.pdf",
    "file_id": "bv0ja423bd03bee9e486e8361c308848a57a4",
    "updated_at": "Dec 3, 11:00 AM",
-   "folder": "PRJ-209 Danforth, Matthew - 13614 Gatton St. - 10/",
+   "folder": "PRJ-209 Danforth, Matthew",
    "candidates": 1
   },
   "PRJ-208": {
@@ -80,7 +96,7 @@
    "filename": "One Line Sculthorpe.pdf",
    "file_id": "12g2ree8c280607b24c028f168f02d6a3bd47",
    "updated_at": "Dec 1, 2:44 PM",
-   "folder": "PRJ-208 Sculthorpe , Douglas  - 7314 Sidewinder Be",
+   "folder": "PRJ-208 Sculthorpe, Douglas",
    "candidates": 1
   },
   "PRJ-206": {
@@ -88,7 +104,7 @@
    "filename": "One Line Completed PE Stamped Plans_Jesus Salgado 11.24.26.pdf",
    "file_id": "cxejc6c53037b0a0e457eb434b7e91cabe11e",
    "updated_at": "Nov 24, 9:46 AM",
-   "folder": "PRJ-206 Salgado, Jesus - 437 Valle del Mar Dr - 10",
+   "folder": "PRJ-206 Salgado, Jesus",
    "candidates": 2
   },
   "PRJ-205": {
@@ -96,7 +112,7 @@
    "filename": "Martinez Nancy One Line.pdf",
    "file_id": "0eynfabe4fb7310bf4e3384e1f20886d808b8",
    "updated_at": "Nov 11, 8:01 AM",
-   "folder": "PRJ-205 Martinez, Nancy - 12825 Giovanni Grajeda A",
+   "folder": "PRJ-205 Martinez, Nancy",
    "candidates": 1
   },
   "PRJ-202": {
@@ -104,7 +120,7 @@
    "filename": "One Line David Stout Grant Ave.pdf",
    "file_id": "jy7jqb8c629c754f245e0b465e3cd6512626a",
    "updated_at": "Oct 16, 12:20 PM",
-   "folder": "PRJ-202 Stout, David - 10/15/2026",
+   "folder": "PRJ-202 Stout, David",
    "candidates": 1
   },
   "PRJ-201": {
@@ -112,7 +128,7 @@
    "filename": "One Line Alejandro Pariente (Google Drive 2019).url.url",
    "file_id": "s1nqr193982cfd9034c51a52deec6d3104fb7",
    "updated_at": "Oct 15, 12:48 PM",
-   "folder": "PRJ-201  Pariente, Alejandro - 10/13/2026",
+   "folder": "PRJ-201 Pariente, Alejandro",
    "candidates": 1
   },
   "PRJ-187": {
@@ -120,7 +136,7 @@
    "filename": "One Line Diaz Steven.pdf",
    "file_id": "9gzc2749826b89c5e4e84987539f21ac7104a",
    "updated_at": "Oct 20, 3:44 PM",
-   "folder": "PRJ-187 Diaz , Steven  - 14928 William Meshel Driv",
+   "folder": "PRJ-187 Diaz, Steven",
    "candidates": 1
   },
   "PRJ-185": {
@@ -128,7 +144,7 @@
    "filename": "One Line Holdridge Richard.pdf",
    "file_id": "lptnj4ec7ea29572540bc9e44f50efe5af0cc",
    "updated_at": "Oct 7, 10:46 AM",
-   "folder": "PRJ-185 Holdridge, Richard - 2601038BATT/EV",
+   "folder": "PRJ-185 Holdridge, Richard",
    "candidates": 1
   },
   "PRJ-183": {
@@ -216,7 +232,7 @@
    "filename": "One Line Diaz Chris 14248.pdf",
    "file_id": "nsneuaa7873eb55f84de49b40ad6a10238f82",
    "updated_at": "Sep 29, 12:04 PM",
-   "folder": "PRJ-147 Diaz, Chris - 2601092PV/BATT",
+   "folder": "PRJ-147 Diaz, Chris",
    "candidates": 1
   },
   "PRJ-144": {
@@ -232,7 +248,7 @@
    "filename": "Ismael One line & Site Map.pdf",
    "file_id": "7xc3r0529a362be4f4ef6b6f15943af7844a3",
    "updated_at": "Sep 24, 10:06 AM",
-   "folder": "PRJ-133 Rodriguez, Ismael - 2601085PV",
+   "folder": "PRJ-133 Rodriguez, Ismael",
    "candidates": 1
   },
   "PRJ-132": {
@@ -248,7 +264,7 @@
    "filename": "One Line Gerard Montrose 2026-08-14.pdf",
    "file_id": "h34lo5575267994634064bc596542dcec5413",
    "updated_at": "Oct 23, 7:22 AM",
-   "folder": "PRJ-131 Montrose, Gerard - 2601083PV/BATT/HDM",
+   "folder": "PRJ-131 Montrose, Gerard",
    "candidates": 2
   },
   "PRJ-111": {
@@ -256,7 +272,7 @@
    "filename": "One Line Laltrelli.pdf",
    "file_id": "b9qzj7add67b1ea1142dfbe26c783547426c6",
    "updated_at": "Sep 11, 5:59 AM",
-   "folder": "PRJ-111 Laltrelli, Alfred - 2601080PV",
+   "folder": "PRJ-111 Laltrelli, Alfred",
    "candidates": 1
   },
   "PRJ-110": {
@@ -264,7 +280,7 @@
    "filename": "One Line EV CP6000 Young Park (1).pdf",
    "file_id": "rw0b1ec941ba18f1241dcb86fdfcd239cbc94",
    "updated_at": "Aug 7, 9:10 AM",
-   "folder": "PRJ-110 Young Park EV Charger - 260006COMM",
+   "folder": "PRJ-110 Young Park EV Charger",
    "candidates": 1
   },
   "PRJ-109": {
@@ -272,7 +288,7 @@
    "filename": "One Line EV CP6000 Natatorium (1).pdf",
    "file_id": "rw0b1e8fa4bbdd4234d788c2f315184c043c5",
    "updated_at": "Aug 7, 8:58 AM",
-   "folder": "PRJ-109 Las Cruces Natatorium - 260005COMM",
+   "folder": "PRJ-109 Las Cruces Natatorium",
    "candidates": 1
   },
   "PRJ-108": {
@@ -280,7 +296,7 @@
    "filename": "One Line EV CP6000 Hadley Park.pdf",
    "file_id": "uc0e6fb8c8b18715d4345a6e2eab3bef69184",
    "updated_at": "Sep 15, 8:47 AM",
-   "folder": "PRJ-108 EV Chargers Hadley Ball Park - 260004COMM",
+   "folder": "PRJ-108 EV Chargers Hadley Ball Park",
    "candidates": 1
   },
   "PRJ-100": {
@@ -288,7 +304,7 @@
    "filename": "Oneline & Sitemap Branfield Katherine.pdf",
    "file_id": "3m7luc4f3688aa0634a70979a492d5f9695b5",
    "updated_at": "Oct 1, 6:58 AM",
-   "folder": "PRJ-100 Branfield, Katherine - 2601052BATT",
+   "folder": "PRJ-100 Branfield, Katherine",
    "candidates": 2
   },
   "PRJ-97": {
@@ -296,7 +312,7 @@
    "filename": "One Line Rico Sergio Expansion.pdf",
    "file_id": "b9qzjcce221d2ed97448f8ef78e878c29fd84",
    "updated_at": "Sep 11, 6:22 AM",
-   "folder": "PRJ-97 Rico, Sergio - 2601065PV/HDM",
+   "folder": "PRJ-97 Rico, Sergio",
    "candidates": 1
   },
   "PRJ-96": {
@@ -304,7 +320,7 @@
    "filename": "One Line Wurm Charles - Battery Addition EPE.pdf",
    "file_id": "7a6q91220cb49d7a542faa3c1a9e4c0033fa6",
    "updated_at": "Nov 23, 3:38 PM",
-   "folder": "PRJ-96 Wurm, Charles - 2601046BATT/HDM",
+   "folder": "PRJ-96 Wurm, Charles",
    "candidates": 1
   },
   "PRJ-87": {
@@ -312,7 +328,7 @@
    "filename": "One Line Winton Parade.pdf",
    "file_id": "oshtd63acb2725dec49a390bc8442fa4e86aa",
    "updated_at": "Dec 18, 8:35 AM",
-   "folder": "PRJ-87 Winton - 2601072PV/HVAC/BATT/EV/MPU",
+   "folder": "PRJ-87 Winton Parade of Homes",
    "candidates": 1
   },
   "PRJ-83": {
@@ -320,7 +336,7 @@
    "filename": "One Line Norris Cecillia.pdf",
    "file_id": "86wzi13e45ebc8b2943099519fca03005b577",
    "updated_at": "Oct 29, 7:59 AM",
-   "folder": "PRJ-83 Norris, Cecillia - 2601077PV/HVAC",
+   "folder": "PRJ-83 Norris, Cecilia",
    "candidates": 1
   },
   "PRJ-82": {
@@ -328,7 +344,7 @@
    "filename": "One Line Burson V16 + Expansion - Stamped.pdf",
    "file_id": "rgxiy0553a35106144ad3b5ebbf5a7164c819",
    "updated_at": "Oct 15, 9:31 AM",
-   "folder": "PRJ-82 Burson, Lloyd - 2601078BATT/PV",
+   "folder": "PRJ-82 Burson, Lloyd",
    "candidates": 1
   },
   "PRJ-81": {
@@ -336,15 +352,15 @@
    "filename": "20260818A-One Line Page Davis Stephen.pdf",
    "file_id": "wfbx193a2465da532409eb9a16f6b425efb39",
    "updated_at": "Sep 11, 8:22 PM",
-   "folder": "PRJ-81 Davis, Stephen - 2601056PV/PHP/MPU",
-   "candidates": 4
+   "folder": "PRJ-81 Davis, Stephen",
+   "candidates": 2
   },
   "PRJ-79": {
    "url": "https://workdrive.zoho.com/file/lh3a89130b005112244b190a852f6b95ad23d",
    "filename": "Stamped One Line & Site Map Plans.pdf",
    "file_id": "lh3a89130b005112244b190a852f6b95ad23d",
    "updated_at": "Oct 1, 11:16 AM",
-   "folder": "PRJ-79 Williams, Rashaad - 2601071PV",
+   "folder": "PRJ-79 Williams, Rashaad",
    "candidates": 2
   },
   "PRJ-78": {
@@ -352,7 +368,7 @@
    "filename": "One Line Lowitzer Michael.pdf",
    "file_id": "ve7qmcbfc82032cf9414497fcf400a073c50d",
    "updated_at": "Dec 10, 2:39 PM",
-   "folder": "PRJ-78 Lowitzer, Michael - 2601064PV/GM",
+   "folder": "PRJ-78 Lowitzer, Michael",
    "candidates": 1
   },
   "PRJ-76": {
@@ -368,7 +384,7 @@
    "filename": "One Line Jeddery Jose.pdf",
    "file_id": "fmclxd89aee94032a491c8d9f8b8e9a5d479e",
    "updated_at": "Aug 3, 2:14 PM",
-   "folder": "PRJ-75 Jeddery, Jose - 2601074PV/MPU/HDM",
+   "folder": "PRJ-75 Jeddery, Jose",
    "candidates": 1
   },
   "PRJ-74": {
@@ -376,7 +392,7 @@
    "filename": "One Line Shepard Del 18-09-2026 23:26:27:896.pdf",
    "file_id": "8uwd5052c9ea8902b44fba86eb8109cfe9185",
    "updated_at": "Sep 18, 11:26 PM",
-   "folder": "PRJ-74 Shepard, Del - 2601073BATT/HVAC/HDM",
+   "folder": "PRJ-74 Shepard, Del",
    "candidates": 3
   },
   "PRJ-73": {
@@ -384,7 +400,7 @@
    "filename": "One Line Telles David Addition 18-09-2026 23:41:40:371.pdf",
    "file_id": "rpq7380d452c8d1dc4989821ca52f107fedc4",
    "updated_at": "Sep 18, 11:41 PM",
-   "folder": "PRJ-73 Telles, David - 2601049PV/HDM + 2601059BATT",
+   "folder": "PRJ-73 Telles, David",
    "candidates": 2
   },
   "PRJ-71": {
@@ -392,7 +408,7 @@
    "filename": "20260715A-One Line Kinter Christopher (1).pdf",
    "file_id": "b9qzj3cc6688b8dc9490b9ff3641e0e1aae28",
    "updated_at": "Sep 11, 7:23 AM",
-   "folder": "PRJ-71 Kintner, Christopher - 2601062BATT",
+   "folder": "PRJ-71 Kintner, Christopher",
    "candidates": 2
   },
   "PRJ-70": {
@@ -400,7 +416,7 @@
    "filename": "One Line Mireles Gerardo Stamped.pdf",
    "file_id": "hrnfi988336e384394704a2c46d3691ba0458",
    "updated_at": "Nov 17, 1:09 PM",
-   "folder": "PRJ-70 Mireles, Gerardo - 2601075PV",
+   "folder": "PRJ-70 Mireles, Gerardo",
    "candidates": 2
   },
   "PRJ-65": {
@@ -408,7 +424,7 @@
    "filename": "One Line Verlander John 16-09-2026 11:56:16:112.pdf",
    "file_id": "jpdqi176d4f635c514222b3d71abb6a488b12",
    "updated_at": "Sep 16, 11:56 AM",
-   "folder": "PRJ-65 Verlander, John - 2601057BATT+2601060WATER",
+   "folder": "PRJ-65 Verlander, John",
    "candidates": 5
   },
   "PRJ-59": {
