@@ -43,6 +43,7 @@ header :is(button,a):focus-visible{outline-color:#ffd54f}
 /* Search & list */
 #q{margin:6px 8px;padding:8px 10px;font-size:16px;line-height:1.3;border:1px solid #94a3b8;border-radius:8px;background:#fff;color:#111;flex:0 0 auto}
 #list{flex:1;overflow:auto;min-height:0;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:env(safe-area-inset-bottom,0px)}
+#msearch{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:7px 10px;background:#fff8e1;border:1.5px solid #e0a800;border-radius:10px;font-size:12.5px;line-height:1.35;color:#111}#msearch button{flex:none;min-height:34px;padding:4px 10px;border:1px solid #8d6e00;border-radius:12px;background:#fff;color:#111;cursor:pointer;font-size:12.5px;font-weight:600}
 #pins{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 10px;background:#fff8e1;border-bottom:1px solid #e0c36a;font-size:12.5px;flex:0 0 auto;flex-wrap:wrap}
 #pins[hidden]{display:none}
 #pins button{min-height:34px;padding:4px 10px;border:1px solid #8d6e00;border-radius:12px;background:#fff;color:#111;cursor:pointer;font-size:12.5px;font-weight:600}
@@ -274,6 +275,7 @@ function syncLexp(){const b=document.getElementById('lexp');if(!b)return;const o
 
 let menuReturn=null;
 function openMenu(){if(side.classList.contains('menu-open'))return;
+  legend();
   menuReturn={min:side.classList.contains('min'),exp:side.classList.contains('list-expanded')};
   side.classList.remove('min','list-expanded');side.classList.add('menu-open');
   side.style.height='';side.style.maxHeight='';
@@ -482,7 +484,7 @@ function pop(o){
   ${o.address?'<div class="pop-bottom">'+dirLinks(o.address)+'</div>':''}</div>`;
 }
 
-function clearSearchOnSelect(){const qi=document.getElementById('q');if(!qi.value)return false;qi.value='';return true}
+function clearSearchOnSelect(){const qi=document.getElementById('q');if(!qi.value)return false;qi.value='';filterBadge();return true}
 
 function selectMapItem(id,lat,lng){
   let m=markers[id];if(!m)return;
@@ -609,7 +611,7 @@ function render(opts){
   if(!opts.skipHash)syncShareHash();
 }
 
-function resetFilters(){wtOff.clear();evOnly=false;baseSched='all';mode='groups';off.clear();['in','co','oh'].forEach(k=>off.add(k));offS.clear();legend();render()}
+function resetFilters(){const qr=document.getElementById('q');if(qr)qr.value='';wtOff.clear();evOnly=false;baseSched='all';mode='groups';off.clear();['in','co','oh'].forEach(k=>off.add(k));offS.clear();legend();render()}
 function filterBadge(){
   let n=0;
   ['EE','HVAC','both'].forEach(k=>{if(!wtOn(k))n++});
@@ -617,6 +619,7 @@ function filterBadge(){
   if(!wtOn('BASE'))n++;
   if(wtOn('BASE')&&baseSched!=='all')n++;
   if(mode==='groups'){if(!(off.size===3&&off.has('in')&&off.has('co')&&off.has('oh')))n++}else{n++}
+  const qf=document.getElementById('q');if(qf&&qf.value.trim())n++;
   const b=document.getElementById('fbadge');if(b){b.hidden=!n;b.textContent=n||''}
 }
 
@@ -629,6 +632,14 @@ function legend(){
   foot.querySelector('#mreset').onclick=()=>resetFilters();
   foot.querySelector('#mdone').onclick=()=>closeMenuIfOpen();
   foot.querySelector('#mshare').onclick=e=>copyShare(e.currentTarget);
+  const qv=(document.getElementById('q').value||'').trim();
+  if(qv){
+    const sn=document.createElement('div');sn.id='msearch';sn.setAttribute('role','status');
+    const st=document.createElement('span');st.innerHTML='&#128269; Search <b>&ldquo;'+esc(qv)+'&rdquo;</b> is on &mdash; only matching projects and BASE tickets are shown.';
+    const sc=document.createElement('button');sc.type='button';sc.id='msearchclear';sc.textContent='Clear search ✕';sc.title='Clear the search and show all pins that match the filters';
+    sc.onclick=()=>{document.getElementById('q').value='';legend();render()};
+    sn.appendChild(st);sn.appendChild(sc);el.appendChild(sn);
+  }
 
   const instSec=mkSec('inst','Installs');
   const legD=document.createElement('details');legD.className='mleg';legD.open=legendOpen;
@@ -842,7 +853,7 @@ window.addEventListener('popstate',()=>{
 /* Debounced search input */
 let searchHashTimer=null;
 document.getElementById('q').addEventListener('input',()=>{
-  render({skipHash:true});
+  render({skipHash:true});filterBadge();if(side.classList.contains('menu-open'))legend();
   clearTimeout(searchHashTimer);
   searchHashTimer=setTimeout(syncShareHash,400);
 });
