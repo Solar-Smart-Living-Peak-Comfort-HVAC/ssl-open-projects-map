@@ -266,7 +266,17 @@ try{localStorage.removeItem('sslMap.chipsHeight');localStorage.removeItem('sslMa
 let overlayClosingByPop=false;
 let lastFocusEl=null;
 function pushOverlay(kind){try{if(!history.state||history.state.sslOverlay!==kind)history.pushState({sslOverlay:kind},'',location.href)}catch(e){}}
-function popOverlayIfActive(kind){if(overlayClosingByPop)return;try{if(history.state&&history.state.sslOverlay===kind){overlayClosingByPop=true;history.back();setTimeout(()=>{overlayClosingByPop=false},50)}}catch(e){}}
+/* Filters changed while an overlay (Filters menu / Unmapped modal) is open are written with replaceState onto the
+   overlay's own history entry, so the entry underneath still holds the URL from BEFORE the overlay opened.
+   Popping the overlay (Done, Filters button, Expand, Escape, Back) would land on that stale URL and hashchange would
+   re-apply the old filters. Remember the live view URL and restore it once the pop lands. */
+let overlayKeepURL=null,ignoreShareHashUntil=0;
+function popOverlayIfActive(kind){if(overlayClosingByPop)return;try{if(history.state&&history.state.sslOverlay===kind){overlayClosingByPop=true;overlayKeepURL=P.length?shareURL():location.href;history.back();setTimeout(()=>{overlayClosingByPop=false},50)}}catch(e){}}
+function restoreViewAfterOverlayPop(){if(overlayKeepURL===null)return;const keep=overlayKeepURL;overlayKeepURL=null;
+  try{if(location.href!==keep){history.replaceState(null,'',keep);ignoreShareHashUntil=performance.now()+1500}}catch(e){}
+  /* The live filter state is the source of truth; make sure the URL matches it */
+  syncShareHash();
+}
 
 function showToast(msg){const t=document.getElementById('toast');if(!t)return;t.textContent=msg;t.classList.add('show');clearTimeout(t._tm);t._tm=setTimeout(()=>t.classList.remove('show'),3200)}
 
@@ -778,7 +788,9 @@ function applyShareParams(){
   return true;
 }
 function syncShareHash(){if(!P.length)return;try{const u=shareURL();if(u!==location.href)history.replaceState(history.state,'',u)}catch(e){}}
-window.addEventListener('hashchange',()=>{if(!P.length)return;if(applyShareParams()){legend();render({skipHash:true})}});
+window.addEventListener('hashchange',()=>{if(!P.length)return;
+  if(ignoreShareHashUntil){const until=ignoreShareHashUntil;ignoreShareHashUntil=0;if(performance.now()<until){syncShareHash();return}}
+  if(applyShareParams()){legend();render({skipHash:true})}});
 async function copyShare(btn){
   const url=shareURL();const ok=await copyText(url);
   let manual=false;if(!ok){try{manual=window.prompt('Copy this link:',url)!==null}catch(e){}}
@@ -844,10 +856,10 @@ document.addEventListener('keydown',e=>{
   }
 });
 window.addEventListener('popstate',()=>{
-  if(overlayClosingByPop)return;
+  if(overlayClosingByPop){restoreViewAfterOverlayPop();return}
   const m=document.getElementById('umodal');
-  if(!m.hidden){overlayClosingByPop=true;closeUnmapped(true);overlayClosingByPop=false;return}
-  if(side.classList.contains('menu-open')){overlayClosingByPop=true;closeMenu(true);overlayClosingByPop=false;return}
+  if(!m.hidden){overlayClosingByPop=true;overlayKeepURL=P.length?shareURL():location.href;closeUnmapped(true);restoreViewAfterOverlayPop();overlayClosingByPop=false;return}
+  if(side.classList.contains('menu-open')){overlayClosingByPop=true;overlayKeepURL=P.length?shareURL():location.href;closeMenu(true);restoreViewAfterOverlayPop();overlayClosingByPop=false;return}
 });
 
 /* Debounced search input */
