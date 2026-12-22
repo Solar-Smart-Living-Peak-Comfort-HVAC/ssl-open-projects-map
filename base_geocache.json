@@ -136,5 +136,17 @@
   -106.561831994954,
   "census",
   "750 MARTHA GALE DR, EL PASO, TX, 79912"
+ ],
+ "600 Bristol Dr, El Paso, TX": [
+  31.849531393852,
+  -106.558903472992,
+  "census",
+  "600 BRISTOL DR, EL PASO, TX, 79912"
+ ],
+ "732 Brisa Del Mar Dr, El Paso, TX": [
+  31.855354006549,
+  -106.549095533431,
+  "census",
+  "732 BRISA DEL MAR DR, EL PASO, TX, 79912"
  ]
 }

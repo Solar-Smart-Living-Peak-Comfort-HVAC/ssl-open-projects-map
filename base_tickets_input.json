@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "tickets": [
     {
       "key": "deps-gpk",
@@ -211,6 +211,29 @@
       "schedule_sync": "Scheduled 12/28 Edgar Andrade 10 AM–12 PM",
       "svc_job": "26001304SVC",
       "wo": "26WO-2862"
+    },
+    {
+      "key": "deps-p98",
+      "customer": "DANA Properties",
+      "address": "600 Bristol Dr, El Paso, TX",
+      "title": "Gateway or Telemetry Offline",
+      "priority": "High",
+      "due": "2027-01-05",
+      "state": "Created",
+      "svc_job": "26001344SVC",
+      "wo": "26WO-2890"
+    },
+    {
+      "key": "deps-p9d",
+      "customer": "Nathaniel Bell",
+      "address": "732 Brisa Del Mar Dr, El Paso, TX",
+      "title": "Inverter Issues (Hub/Inverter Grid Disagreement)",
+      "priority": "High",
+      "due": "2027-01-05",
+      "state": "Created",
+      "svc_job": "26001345SVC",
+      "wo": "26WO-2891",
+      "companycam": "https://app.companycam.com/projects/111598190"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T14:54:15-0700",
- "as_of": "2026-12-21",
+ "generated": "2026-12-22T06:56:08-0700",
+ "as_of": "2026-12-22",
  "tickets": [
   {
    "key": "deps-gpk",
@@ -476,6 +476,62 @@
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-p0m",
    "companycam": null
+  },
+  {
+   "key": "deps-p98",
+   "customer": "DANA Properties",
+   "address": "600 Bristol Dr, El Paso, TX",
+   "title": "Gateway or Telemetry Offline",
+   "priority": "High",
+   "due": "2027-01-05",
+   "state": "Created",
+   "svc_job": "26001344SVC",
+   "wo": "26WO-2890",
+   "lat": 31.849531393852,
+   "lng": -106.558903472992,
+   "geocode": "census",
+   "matched_address": "600 BRISTOL DR, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004476003",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-p98",
+   "companycam": null
+  },
+  {
+   "key": "deps-p9d",
+   "customer": "Nathaniel Bell",
+   "address": "732 Brisa Del Mar Dr, El Paso, TX",
+   "title": "Inverter Issues (Hub/Inverter Grid Disagreement)",
+   "priority": "High",
+   "due": "2027-01-05",
+   "state": "Created",
+   "svc_job": "26001345SVC",
+   "wo": "26WO-2891",
+   "companycam": "https://app.companycam.com/projects/111598190",
+   "lat": 31.855354006549,
+   "lng": -106.549095533431,
+   "geocode": "census",
+   "matched_address": "732 BRISA DEL MAR DR, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004478039",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-p9d"
   }
  ],
  "geocode_failures": []
