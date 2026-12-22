@@ -134,6 +134,7 @@ header :is(button,a):focus-visible{outline-color:#ffd54f}
 #mdone:hover{background:#1f3b57!important}
 #legend details.mleg{width:100%;font-size:12px;color:#334155;line-height:1.45}
 #legend details.mleg summary{cursor:pointer;font-weight:700;color:#123;padding:6px 0;min-height:36px;display:flex;align-items:center}
+.modeseg{display:inline-flex;flex-wrap:nowrap;align-items:center;gap:6px;flex:none;white-space:nowrap;max-width:100%}.modeseg .modebtn{white-space:nowrap;flex:none}
 .modebtn{min-height:34px;padding:4px 11px;border:1.5px solid #1565c0;border-radius:12px;cursor:pointer;font-size:12.5px;font-weight:600}
 .modebtn.sm{border-color:#64748b;background:#fff;color:#1e293b}
 
@@ -390,7 +391,7 @@ function wtOf(o){const g=(o.group||'').toLowerCase(),n=(o.name||'').toUpperCase(
   if(g==='ee + hvac install'){w.push('EE','HVAC')}else if(g==='ee install'||g==='commercial'){w.push('EE')}else if(g==='hvac install'){w.push('HVAC')}
   else if(/HVAC/.test(n)){w.push('HVAC')}return w}
 
-const wtOff=new Set();const wtOn=k=>!wtOff.has(k);
+const wtOff=new Set(['BASE']);const wtOn=k=>!wtOff.has(k); /* BASE Service is OFF by default */
 const wtBucket=o=>{const w=o.wt||[];return w.length===2?'both':w.length===1?w[0]:'none'};
 const anyProjWt=()=>wtOn('EE')||wtOn('HVAC')||wtOn('both');
 const wtOk=o=>{const b=wtBucket(o);return b==='none'?anyProjWt():wtOn(b)};
@@ -424,7 +425,7 @@ function shp(k,fill,sz,sw){sz=sz||22;const p={circle:'<circle cx="12" cy="12" r=
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tag=cg=>`<span style="display:inline-flex;align-items:center;gap:3px;background:#f1f5f9;color:#111;border:1px solid #cbd5e1;border-radius:8px;padding:1px 6px 1px 3px;font-size:11px;font-weight:600;white-space:nowrap">${shp(cg.k,'#64748b',12,1)}${esc(cg.n)}</span>`;
 
-let P=[],markers={},off=new Set(['in','co','oh']),offS=new Set(),mode='groups',layer=L.layerGroup().addTo(map),first=true;
+let P=[],markers={},off=new Set(['ns','in','co','oh']),offS=new Set(),mode='groups',layer=L.layerGroup().addTo(map),first=true;
 /* Hide unavailable links completely to keep popups clean and compact */
 const lk=(u,t,cls)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener"${cls?' class="'+cls+'"':''}>${t}</a>`:'';
 const PIN_SVG='<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 4a1 1 0 0 1 1 1v1.2l-3.4 3.4.8 5.4-2.5-1.3L10 18.3V21H8v-3.1L5.1 13.7l.8-5.4L2.5 6.2 2.4 5a1 1 0 0 1 1-1H16z"/></svg>';
@@ -621,14 +622,13 @@ function render(opts){
   if(!opts.skipHash)syncShareHash();
 }
 
-function resetFilters(){const qr=document.getElementById('q');if(qr)qr.value='';wtOff.clear();evOnly=false;baseSched='all';mode='groups';off.clear();['in','co','oh'].forEach(k=>off.add(k));offS.clear();legend();render()}
+function resetFilters(){const qr=document.getElementById('q');if(qr)qr.value='';wtOff.clear();wtOff.add('BASE');evOnly=false;baseSched='all';mode='groups';off.clear();['ns','in','co','oh'].forEach(k=>off.add(k));offS.clear();legend();render()}
 function filterBadge(){
   let n=0;
   ['EE','HVAC','both'].forEach(k=>{if(!wtOn(k))n++});
   if(evOnly)n++;
-  if(!wtOn('BASE'))n++;
-  if(wtOn('BASE')&&baseSched!=='all')n++;
-  if(mode==='groups'){if(!(off.size===3&&off.has('in')&&off.has('co')&&off.has('oh')))n++}else{n++}
+  if(wtOn('BASE'))n++; /* BASE Service OFF is the default; ON (All/Scheduled/Unscheduled) is an active filter */
+  if(mode==='groups'){if(!(off.size===4&&['ns','in','co','oh'].every(k=>off.has(k))))n++}else{n++}
   const qf=document.getElementById('q');if(qf&&qf.value.trim())n++;
   const b=document.getElementById('fbadge');if(b){b.hidden=!n;b.textContent=n||''}
 }
@@ -658,11 +658,15 @@ function legend(){
 
   const bar=document.createElement('div');bar.style.cssText='width:100%;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12.5px;margin-bottom:2px';
   bar.appendChild(Object.assign(document.createElement('span'),{className:'mlbl',textContent:'Project status'}));
+  /* Keep "5 groups" and "Each status" together as a pair so they never split across lines */
+  const mseg=document.createElement('span');mseg.className='modeseg';mseg.setAttribute('role','group');mseg.setAttribute('aria-label','Project status view');
   [['groups','5 groups'],['statuses','Each status']].forEach(([m,t])=>{
     const b=document.createElement('button');b.type='button';b.className='modebtn';b.textContent=t;
+    b.setAttribute('aria-pressed',mode===m?'true':'false');
     b.style.background=mode===m?'#1565c0':'#fff';b.style.color=mode===m?'#fff':'#1565c0';
-    b.onclick=()=>{mode=m;off.clear();offS.clear();legend();render()};bar.appendChild(b);
+    b.onclick=()=>{mode=m;off.clear();offS.clear();legend();render()};mseg.appendChild(b);
   });
+  bar.appendChild(mseg);
   if(mode==='statuses'){
     [['All',()=>offS.clear()],['None',()=>P.forEach(o=>offS.add(o.stage))]].forEach(([t,f])=>{
       const b=document.createElement('button');b.type='button';b.className='modebtn sm';b.textContent=t;
@@ -760,9 +764,9 @@ function shareParams(){
   const p=new URLSearchParams();
   const on=['EE','HVAC','both'].filter(wtOn);if(on.length!==3)p.set('wt',on.length?on.map(k=>k==='both'?'Hybrid':k).join(','):'none');
   if(evOnly)p.set('ev','1');
-  if(!wtOn('BASE'))p.set('base','0');else if(baseSched!=='all')p.set('bs',baseSched);
+  if(wtOn('BASE'))p.set('base',baseSched==='all'?'all':baseSched); /* BASE OFF (default) writes nothing; legacy links used base=0 = off, bs=scheduled|unscheduled = on */
   if(mode==='statuses'){p.set('mode','status');const all=[...new Set(P.map(o=>o.stage))];const vis=all.filter(x=>!offS.has(x));if(vis.length!==all.length)p.set('st',vis.length?vis.join('|'):'none')}
-  else{const dflt=off.size===3&&['in','co','oh'].every(k=>off.has(k));if(!dflt){const g=CATS.filter(c=>!off.has(c.k)).map(c=>c.k);p.set('g',g.length?g.join(','):'none')}}
+  else{const dflt=off.size===4&&['ns','in','co','oh'].every(k=>off.has(k));if(!dflt){const g=CATS.filter(c=>!off.has(c.k)).map(c=>c.k);p.set('g',g.length?g.join(','):'none')}}
   const ap=allPinned();
   if(ap.size){const keys=[...ap].map(id=>{if(String(id).startsWith('base:'))return id;const o=P.find(x=>String(x.id)===String(id));return o&&o.prj?o.prj:id});p.set('pin',keys.join(','))}
   const qv=document.getElementById('q').value.trim();if(qv)p.set('q',qv);
@@ -776,11 +780,13 @@ function applyShareParams(){
   wtOff.clear();
   if(p.has('wt')){['EE','HVAC','both'].forEach(k=>wtOff.add(k));const v=p.get('wt');if(v!=='none')v.split(',').map(x=>x.trim()).forEach(x=>{const k=/^hybrid$/i.test(x)?'both':x.toUpperCase();if(['EE','HVAC','both'].includes(k))wtOff.delete(k)})}
   evOnly=p.get('ev')==='1';
-  if(p.get('base')==='0')wtOff.add('BASE');else wtOff.delete('BASE');
-  const bs=p.get('bs');baseSched=['scheduled','unscheduled'].includes(bs)?bs:'all';
+  const bv=(p.get('base')||'').trim().toLowerCase(),bs=(p.get('bs')||'').trim().toLowerCase();
+  const baseShown=['1','all','on','scheduled','sched','unscheduled','unsched'].includes(bv)||(!p.has('base')&&['scheduled','unscheduled'].includes(bs));
+  if(baseShown)wtOff.delete('BASE');else wtOff.add('BASE');
+  baseSched=['scheduled','sched'].includes(bv)||bv===''&&bs==='scheduled'?'scheduled':(['unscheduled','unsched'].includes(bv)||bv===''&&bs==='unscheduled'?'unscheduled':'all');
   off.clear();offS.clear();
   if(p.get('mode')==='status'){mode='statuses';if(p.has('st')){const v=p.get('st');const vis=v==='none'?[]:v.split('|');P.forEach(o=>{if(!vis.includes(o.stage))offS.add(o.stage)})}}
-  else{mode='groups';if(p.has('g')){const v=p.get('g');const on=v==='none'?[]:v.split(',').map(x=>x.trim());CATS.forEach(c=>{if(!on.includes(c.k))off.add(c.k)})}else{['in','co','oh'].forEach(k=>off.add(k))}}
+  else{mode='groups';if(p.has('g')){const v=p.get('g');const on=v==='none'?[]:v.split(',').map(x=>x.trim());CATS.forEach(c=>{if(!on.includes(c.k))off.add(c.k)})}else{['ns','in','co','oh'].forEach(k=>off.add(k))}}
   /* Never wipe recipient's savedPinned; shared #pin= values live in ephemeral sharedPinned */
   sharedPinned.clear();
   if(p.has('pin')){p.get('pin').split(',').map(x=>x.trim()).filter(Boolean).forEach(k=>{if(k.startsWith('base:')){if(B.some(b=>baseId(b)===k))sharedPinned.add(k);return}const o=P.find(x=>x.prj===k||String(x.id)===k);if(o)sharedPinned.add(String(o.id))})}
