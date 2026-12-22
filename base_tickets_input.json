@@ -106,33 +106,6 @@
    "wo": "26WO-2853"
   },
   {
-   "key": "deps-nn8",
-   "customer": "Patty Avila",
-   "address": "500 Candado Pl, El Paso, TX",
-   "title": "Gateway or Telemetry Offline",
-   "priority": "High",
-   "due": "2026-12-25",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-22",
-   "schedule_sync": "Scheduled 12/22 Edgar Andrade 10 AM–12 PM",
-   "svc_job": "26001282SVC",
-   "wo": "26WO-2836"
-  },
-  {
-   "key": "deps-nsy",
-   "customer": "Eric Benn",
-   "address": "900 Sun Ridge Dr, El Paso, TX",
-   "title": "BM Communication Failure - (BM Protect 411.1 - Stack 2 Module 5) + BM Temperature Sensor Failure - (BM Warn 1040 - Both Stacks ALL Modules)",
-   "priority": "High",
-   "due": "2026-12-28",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-22",
-   "schedule_sync": "Scheduled 12/22 Edgar Andrade 1–3 PM",
-   "svc_job": "26001288SVC",
-   "wo": "26WO-2842",
-   "companycam": "https://app.companycam.com/projects/117809771"
-  },
-  {
    "key": "deps-ntz",
    "customer": "Luz Candia",
    "address": "7780 Waterhouse Dr, El Paso, TX",
@@ -157,44 +130,6 @@
    "schedule_sync": "Scheduled 12/28 Edgar Andrade 8–10 AM",
    "svc_job": "26001293SVC",
    "wo": "26WO-2851"
-  },
-  {
-   "key": "deps-nxq",
-   "customer": "Rene Armijo",
-   "address": "8628 Lakehurst Rd, El Paso, TX",
-   "title": "BM or PM Hardware Malfunction - TZ Failure (BM Protect 416.1, PM 416.1)",
-   "priority": "High",
-   "due": "2026-12-30",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-22",
-   "schedule_sync": "Scheduled 12/22 Luke Perea + Brian Valenzuela 10 AM–12 PM",
-   "svc_job": "26001303SVC",
-   "wo": "26WO-2861",
-   "companycam": "https://app.companycam.com/projects/120392072"
-  },
-  {
-   "key": "deps-p0m",
-   "customer": "Freddie Torres",
-   "address": "750 Martha Gale Dr, El Paso, TX",
-   "title": "BM Communication Failure - (BM Warn 500.0, Warn 500.1: CAN Parallel Failure, BM Error 411.5, BM Protect 500.3, PM Error 411.5, BM Protect 410.2, BM Protect 411.1), BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
-   "priority": "High",
-   "due": "2026-12-31",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-22",
-   "schedule_sync": "Scheduled 12/28 Edgar Andrade 10 AM–12 PM",
-   "svc_job": "26001304SVC",
-   "wo": "26WO-2862"
-  },
-  {
-   "key": "deps-p98",
-   "customer": "DANA Properties",
-   "address": "600 Bristol Dr, El Paso, TX",
-   "title": "Gateway or Telemetry Offline",
-   "priority": "High",
-   "due": "2027-01-05",
-   "state": "Created",
-   "svc_job": "26001344SVC",
-   "wo": "26WO-2890"
   },
   {
    "key": "deps-p9d",
