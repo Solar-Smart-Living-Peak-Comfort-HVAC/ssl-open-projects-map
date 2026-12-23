@@ -148,5 +148,11 @@
   -106.549095533431,
   "census",
   "732 BRISA DEL MAR DR, EL PASO, TX, 79912"
+ ],
+ "6200 Via Aventura Dr, El Paso, TX": [
+  31.855787106454,
+  -106.528427978512,
+  "census",
+  "6200 VIA AVENTURA DR, EL PASO, TX, 79912"
  ]
 }

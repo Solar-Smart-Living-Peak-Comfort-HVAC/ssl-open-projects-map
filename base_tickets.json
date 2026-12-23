@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T14:58:49-0700",
- "as_of": "2026-12-22",
+ "generated": "2026-12-23T06:56:10-0700",
+ "as_of": "2026-12-23",
  "tickets": [
   {
    "key": "deps-gpk",
@@ -157,11 +157,12 @@
    "title": "Solar Telemetry Issue",
    "priority": "Medium",
    "due": "2027-01-09",
-   "state": "Created",
+   "state": "Scheduled",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001339SVC",
    "wo": "26WO-2873",
    "companycam": "https://app.companycam.com/projects/112810300",
+   "scheduled_for": "2026-12-23",
    "lat": 31.852646311411,
    "lng": -106.524949091413,
    "geocode": "census",
@@ -169,13 +170,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004458005",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-23",
+    "date_label": "Wed 12/23",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Wed 12/23",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-p51"
   },
@@ -186,11 +187,12 @@
    "title": "BM Offline",
    "priority": "Low",
    "due": "2027-01-12",
-   "state": "Created",
+   "state": "Scheduled",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001290SVC",
    "wo": "26WO-2844",
    "companycam": "https://app.companycam.com/projects/117772029",
+   "scheduled_for": "2026-12-23",
    "lat": 31.851140166514,
    "lng": -106.538906427526,
    "geocode": "census",
@@ -198,13 +200,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004423005",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-23",
+    "date_label": "Wed 12/23",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Wed 12/23",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nu7"
   },
@@ -215,10 +217,11 @@
    "title": "BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
    "priority": "Low",
    "due": "2027-01-12",
-   "state": "Created",
+   "state": "Scheduled",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001295SVC",
    "wo": "26WO-2853",
+   "scheduled_for": "2026-12-23",
    "lat": 31.861832048441,
    "lng": -106.567200828207,
    "geocode": "census",
@@ -226,13 +229,13 @@
    "appointment": null,
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004425921",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
+    "scheduled": true,
+    "date": "2026-12-23",
+    "date_label": "Wed 12/23",
     "tech": null,
     "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "label": "Scheduled Wed 12/23",
+    "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nw5",
    "companycam": null
@@ -324,6 +327,34 @@
     "source": null
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-p9d"
+  },
+  {
+   "key": "deps-pd0",
+   "customer": "Ryan Gee",
+   "address": "6200 Via Aventura Dr, El Paso, TX",
+   "title": "BM Unable to Resolve Standby",
+   "priority": "High",
+   "due": "2027-01-06",
+   "svc_job": "26001348SVC",
+   "wo": "26WO-2899",
+   "state": "Created",
+   "lat": 31.855787106454,
+   "lng": -106.528427978512,
+   "geocode": "census",
+   "matched_address": "6200 VIA AVENTURA DR, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004484325",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-pd0",
+   "companycam": null
   }
  ],
  "geocode_failures": []

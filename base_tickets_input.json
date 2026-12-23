@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "tickets": [
   {
    "key": "deps-gpk",
@@ -74,11 +74,12 @@
    "title": "Solar Telemetry Issue",
    "priority": "Medium",
    "due": "2027-01-09",
-   "state": "Created",
+   "state": "Scheduled",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001339SVC",
    "wo": "26WO-2873",
-   "companycam": "https://app.companycam.com/projects/112810300"
+   "companycam": "https://app.companycam.com/projects/112810300",
+   "scheduled_for": "2026-12-23"
   },
   {
    "key": "deps-nu7",
@@ -87,11 +88,12 @@
    "title": "BM Offline",
    "priority": "Low",
    "due": "2027-01-12",
-   "state": "Created",
+   "state": "Scheduled",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001290SVC",
    "wo": "26WO-2844",
-   "companycam": "https://app.companycam.com/projects/117772029"
+   "companycam": "https://app.companycam.com/projects/117772029",
+   "scheduled_for": "2026-12-23"
   },
   {
    "key": "deps-nw5",
@@ -100,10 +102,11 @@
    "title": "BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
    "priority": "Low",
    "due": "2027-01-12",
-   "state": "Created",
+   "state": "Scheduled",
    "schedule_sync": "Unscheduled",
    "svc_job": "26001295SVC",
-   "wo": "26WO-2853"
+   "wo": "26WO-2853",
+   "scheduled_for": "2026-12-23"
   },
   {
    "key": "deps-ntz",
@@ -142,6 +145,17 @@
    "svc_job": "26001345SVC",
    "wo": "26WO-2891",
    "companycam": "https://app.companycam.com/projects/111598190"
+  },
+  {
+   "key": "deps-pd0",
+   "customer": "Ryan Gee",
+   "address": "6200 Via Aventura Dr, El Paso, TX",
+   "title": "BM Unable to Resolve Standby",
+   "priority": "High",
+   "due": "2027-01-06",
+   "svc_job": "26001348SVC",
+   "wo": "26WO-2899",
+   "state": "Created"
   }
  ]
 }
