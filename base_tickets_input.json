@@ -51,7 +51,7 @@
    "svc_job": "26001294SVC",
    "wo": "26WO-2852",
    "companycam": "https://app.companycam.com/projects/112948612",
-   "scheduled_for": "2026-12-23"
+   "scheduled_for": "2026-12-28"
   },
   {
    "key": "deps-nn9",
@@ -68,34 +68,6 @@
    "scheduled_for": "2026-12-23"
   },
   {
-   "key": "deps-p51",
-   "customer": "Danita Welsh",
-   "address": "6060 Bandolero Dr, El Paso, TX",
-   "title": "Solar Telemetry Issue",
-   "priority": "Medium",
-   "due": "2027-01-09",
-   "state": "Scheduled",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001339SVC",
-   "wo": "26WO-2873",
-   "companycam": "https://app.companycam.com/projects/112810300",
-   "scheduled_for": "2026-12-23"
-  },
-  {
-   "key": "deps-nu7",
-   "customer": "Anna Furlong",
-   "address": "6605 Camino Fuente Dr, El Paso, TX",
-   "title": "BM Offline",
-   "priority": "Low",
-   "due": "2027-01-12",
-   "state": "Scheduled",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001290SVC",
-   "wo": "26WO-2844",
-   "companycam": "https://app.companycam.com/projects/117772029",
-   "scheduled_for": "2026-12-23"
-  },
-  {
    "key": "deps-nw5",
    "customer": "Susan Enney",
    "address": "7628 Windcrest Dr, El Paso, TX",
@@ -106,7 +78,7 @@
    "schedule_sync": "Unscheduled",
    "svc_job": "26001295SVC",
    "wo": "26WO-2853",
-   "scheduled_for": "2026-12-23"
+   "scheduled_for": "2026-12-28"
   },
   {
    "key": "deps-ntz",

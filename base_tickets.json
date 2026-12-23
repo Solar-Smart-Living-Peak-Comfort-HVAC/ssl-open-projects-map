@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T06:56:10-0700",
+ "generated": "2026-12-23T10:54:59-0700",
  "as_of": "2026-12-23",
  "tickets": [
   {
@@ -102,7 +102,7 @@
    "svc_job": "26001294SVC",
    "wo": "26WO-2852",
    "companycam": "https://app.companycam.com/projects/112948612",
-   "scheduled_for": "2026-12-23",
+   "scheduled_for": "2026-12-28",
    "lat": 31.861192245317,
    "lng": -106.529801435695,
    "geocode": "census",
@@ -111,11 +111,11 @@
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004425911",
    "schedule": {
     "scheduled": true,
-    "date": "2026-12-23",
-    "date_label": "Wed 12/23",
+    "date": "2026-12-28",
+    "date_label": "Mon 12/28",
     "tech": null,
     "window": null,
-    "label": "Scheduled Wed 12/23",
+    "label": "Scheduled Mon 12/28",
     "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nx0"
@@ -151,66 +151,6 @@
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nn9"
   },
   {
-   "key": "deps-p51",
-   "customer": "Danita Welsh",
-   "address": "6060 Bandolero Dr, El Paso, TX",
-   "title": "Solar Telemetry Issue",
-   "priority": "Medium",
-   "due": "2027-01-09",
-   "state": "Scheduled",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001339SVC",
-   "wo": "26WO-2873",
-   "companycam": "https://app.companycam.com/projects/112810300",
-   "scheduled_for": "2026-12-23",
-   "lat": 31.852646311411,
-   "lng": -106.524949091413,
-   "geocode": "census",
-   "matched_address": "6060 BANDOLERO DR, EL PASO, TX, 79912",
-   "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004458005",
-   "schedule": {
-    "scheduled": true,
-    "date": "2026-12-23",
-    "date_label": "Wed 12/23",
-    "tech": null,
-    "window": null,
-    "label": "Scheduled Wed 12/23",
-    "source": "bos"
-   },
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-p51"
-  },
-  {
-   "key": "deps-nu7",
-   "customer": "Anna Furlong",
-   "address": "6605 Camino Fuente Dr, El Paso, TX",
-   "title": "BM Offline",
-   "priority": "Low",
-   "due": "2027-01-12",
-   "state": "Scheduled",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001290SVC",
-   "wo": "26WO-2844",
-   "companycam": "https://app.companycam.com/projects/117772029",
-   "scheduled_for": "2026-12-23",
-   "lat": 31.851140166514,
-   "lng": -106.538906427526,
-   "geocode": "census",
-   "matched_address": "6605 CAMINO FUENTE DR, EL PASO, TX, 79912",
-   "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004423005",
-   "schedule": {
-    "scheduled": true,
-    "date": "2026-12-23",
-    "date_label": "Wed 12/23",
-    "tech": null,
-    "window": null,
-    "label": "Scheduled Wed 12/23",
-    "source": "bos"
-   },
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nu7"
-  },
-  {
    "key": "deps-nw5",
    "customer": "Susan Enney",
    "address": "7628 Windcrest Dr, El Paso, TX",
@@ -221,7 +161,7 @@
    "schedule_sync": "Unscheduled",
    "svc_job": "26001295SVC",
    "wo": "26WO-2853",
-   "scheduled_for": "2026-12-23",
+   "scheduled_for": "2026-12-28",
    "lat": 31.861832048441,
    "lng": -106.567200828207,
    "geocode": "census",
@@ -230,11 +170,11 @@
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004425921",
    "schedule": {
     "scheduled": true,
-    "date": "2026-12-23",
-    "date_label": "Wed 12/23",
+    "date": "2026-12-28",
+    "date_label": "Mon 12/28",
     "tech": null,
     "window": null,
-    "label": "Scheduled Wed 12/23",
+    "label": "Scheduled Mon 12/28",
     "source": "bos"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nw5",
