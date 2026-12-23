@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T06:50:55-0700",
+ "generated": "2026-12-23T10:54:37-0700",
  "projects": [
   {
    "prj": "PRJ-257",
@@ -1039,8 +1039,8 @@
    "prj": "PRJ-183",
    "id": "1521004000001017099",
    "name": "Clement, Christopher (Solar) - 5914 Mira Hermosa Drive - 09/30/2026",
-   "stage": "11. Installed",
-   "color": "#F9A2C5",
+   "stage": "14. AHJ Inspection",
+   "color": "#808080",
    "group": "EE Install",
    "address": "5914 Mira Hermosa Dr, El Paso, TX 79912",
    "lat": 31.858253,
