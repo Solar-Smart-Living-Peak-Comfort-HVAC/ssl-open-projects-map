@@ -154,5 +154,23 @@
   -106.528427978512,
   "census",
   "6200 VIA AVENTURA DR, EL PASO, TX, 79912"
+ ],
+ "6761 Isla Del Rey Dr, El Paso, TX": [
+  31.861249741903,
+  -106.546914614687,
+  "census",
+  "6761 ISLA DEL REY DR, EL PASO, TX, 79912"
+ ],
+ "701 Dulce Tierra Dr, El Paso, TX": [
+  31.851500503289,
+  -106.526491655838,
+  "census",
+  "701 DULCE TIERRA DR, EL PASO, TX, 79912"
+ ],
+ "6841 Canyon View Ln, El Paso, TX": [
+  31.838312,
+  -106.5458843,
+  "nominatim",
+  "6841, Canyon View Lane, West Side, El Paso, El Paso County, Texas, 79912, United States"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "tickets": [
   {
    "key": "deps-gpk",
@@ -27,19 +27,6 @@
    "wo": "26WO-2777"
   },
   {
-   "key": "deps-7ro",
-   "customer": "Rachel Cuellar",
-   "address": "1005 Metate Pl, El Paso, TX",
-   "title": "1005 METATE PL, EL PASO | Multiple issues, see full description. [MOLEX BM]",
-   "priority": "Lowest",
-   "due": "2027-01-01",
-   "state": "Scheduled",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001340SVC",
-   "wo": "26WO-2875",
-   "scheduled_for": "2026-12-23"
-  },
-  {
    "key": "deps-nx0",
    "customer": "Roger De Moor",
    "address": "6228 Brisa Del Mar Dr, El Paso, TX",
@@ -52,20 +39,6 @@
    "wo": "26WO-2852",
    "companycam": "https://app.companycam.com/projects/112948612",
    "scheduled_for": "2026-12-28"
-  },
-  {
-   "key": "deps-nn9",
-   "customer": "Carlos Villa",
-   "address": "6933 Granero Dr, El Paso, TX",
-   "title": "BM Offline",
-   "priority": "Low",
-   "due": "2027-01-08",
-   "state": "Scheduled",
-   "schedule_sync": "Unscheduled",
-   "svc_job": "26001283SVC",
-   "wo": "26WO-2837",
-   "companycam": "https://app.companycam.com/projects/117809752",
-   "scheduled_for": "2026-12-23"
   },
   {
    "key": "deps-nw5",
@@ -128,6 +101,52 @@
    "svc_job": "26001348SVC",
    "wo": "26WO-2899",
    "state": "Created"
+  },
+  {
+   "key": "deps-pda",
+   "customer": "Carlos Villa",
+   "address": "6933 Granero Dr, El Paso, TX",
+   "title": "DO NOT SCHEDULE UNTIL SSL HAS INVERTERS IN STOCK - BM Offline - Return: Replace Growatt inverter (internal arcing)",
+   "priority": "High",
+   "due": "2027-01-06",
+   "state": "Created",
+   "svc_job": "26001354SVC",
+   "wo": "26WO-2906",
+   "companycam": "https://app.companycam.com/projects/117809752"
+  },
+  {
+   "key": "deps-pdq",
+   "customer": "Rafael Natividad",
+   "address": "6761 Isla Del Rey Dr, El Paso, TX",
+   "title": "BM Offline",
+   "priority": "Low",
+   "due": "2027-01-21",
+   "state": "Created",
+   "svc_job": "26001355SVC",
+   "wo": "26WO-2907"
+  },
+  {
+   "key": "deps-pe8",
+   "customer": "Carl Trominski",
+   "address": "701 Dulce Tierra Dr, El Paso, TX",
+   "title": "BM Temperature Sensor Failure (no faults/warnings, BM standby, Protect 507, BM Warn 1016/1040, Fault 700.0)",
+   "priority": "Low",
+   "due": "2027-01-21",
+   "state": "Created",
+   "svc_job": "26001356SVC",
+   "wo": "26WO-2908",
+   "companycam": "https://app.companycam.com/projects/117920157"
+  },
+  {
+   "key": "deps-pe9",
+   "customer": "Juan P Cardenas",
+   "address": "6841 Canyon View Ln, El Paso, TX",
+   "title": "BM Temperature Sensor Failure (no faults/warnings, BM standby, Protect 507, BM Warn 1016/1040, Fault 700.0)",
+   "priority": "Low",
+   "due": "2027-01-21",
+   "state": "Created",
+   "svc_job": "26001357SVC",
+   "wo": "26WO-2909"
   }
  ]
 }
