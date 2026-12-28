@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T06:57:17-0700",
+ "generated": "2026-12-28T10:58:28-0700",
  "as_of": "2026-12-28",
  "tickets": [
   {
@@ -151,36 +151,6 @@
    "companycam": null
   },
   {
-   "key": "deps-nxg",
-   "customer": "Eric Smith",
-   "address": "609 Espina Dulce Pl, El Paso, TX",
-   "title": "Gateway or Telemetry Offline",
-   "priority": "High",
-   "due": "2026-12-30",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-28",
-   "schedule_sync": "Scheduled 12/28 Edgar Andrade 8\u201310 AM",
-   "svc_job": "26001293SVC",
-   "wo": "26WO-2851",
-   "lat": 31.849761613328,
-   "lng": -106.535254426009,
-   "geocode": "census",
-   "matched_address": "609 ESPINA DULCE PL, EL PASO, TX, 79912",
-   "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004428431",
-   "schedule": {
-    "scheduled": true,
-    "date": "2026-12-28",
-    "date_label": "Mon 12/28",
-    "tech": null,
-    "window": null,
-    "label": "Scheduled Mon 12/28",
-    "source": "bos"
-   },
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-nxg",
-   "companycam": null
-  },
-  {
    "key": "deps-p9d",
    "customer": "Nathaniel Bell",
    "address": "732 Brisa Del Mar Dr, El Paso, TX",
@@ -263,6 +233,32 @@
     "source": null
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-pda"
+  },
+  {
+   "key": "deps-pfz",
+   "customer": "Eric Smith",
+   "address": "609 Espina Dulce Pl, El Paso, TX",
+   "title": "Gateway or Telemetry Offline, Previous Ticket Failure - Other",
+   "priority": "High",
+   "due": "2027-01-11",
+   "state": "Created",
+   "lat": 31.849761613328,
+   "lng": -106.535254426009,
+   "geocode": "census",
+   "matched_address": "609 ESPINA DULCE PL, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": null,
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-pfz",
+   "companycam": null
   },
   {
    "key": "deps-pdq",

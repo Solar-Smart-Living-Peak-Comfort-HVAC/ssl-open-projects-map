@@ -67,19 +67,6 @@
    "wo": "26WO-2843"
   },
   {
-   "key": "deps-nxg",
-   "customer": "Eric Smith",
-   "address": "609 Espina Dulce Pl, El Paso, TX",
-   "title": "Gateway or Telemetry Offline",
-   "priority": "High",
-   "due": "2026-12-30",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-28",
-   "schedule_sync": "Scheduled 12/28 Edgar Andrade 8–10 AM",
-   "svc_job": "26001293SVC",
-   "wo": "26WO-2851"
-  },
-  {
    "key": "deps-p9d",
    "customer": "Nathaniel Bell",
    "address": "732 Brisa Del Mar Dr, El Paso, TX",
@@ -113,6 +100,15 @@
    "svc_job": "26001354SVC",
    "wo": "26WO-2906",
    "companycam": "https://app.companycam.com/projects/117809752"
+  },
+  {
+   "key": "deps-pfz",
+   "customer": "Eric Smith",
+   "address": "609 Espina Dulce Pl, El Paso, TX",
+   "title": "Gateway or Telemetry Offline, Previous Ticket Failure - Other",
+   "priority": "High",
+   "due": "2027-01-11",
+   "state": "Created"
   },
   {
    "key": "deps-pdq",
