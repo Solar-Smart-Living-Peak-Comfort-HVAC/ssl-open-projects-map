@@ -1,0 +1,501 @@
+{
+ "generated": "2026-12-29T13:53:55-07:00",
+ "source": "Zoho WorkDrive project folders (team folders + Zoho Projects workspace Attachments folders)",
+ "pick_rule": "PDF with HIC in the name; ignore OLD / completion certificate / report card; one candidate -> chosen; several -> override or ambiguous",
+ "projects": {
+  "PRJ-261": {
+   "url": "https://workdrive.zoho.com/file/pq6mx00fe512c19e0458fbd36b9a1a3f6fd56",
+   "filename": "Cooper, Jud HIC PV PRJ-261.pdf",
+   "file_id": "pq6mx00fe512c19e0458fbd36b9a1a3f6fd56",
+   "updated_at": "Dec 29, 7:19 AM",
+   "folder": "PRJ-261 Cooper, Jud - 10024 Contana Court - 12/28/",
+   "candidates": 1
+  },
+  "PRJ-260": {
+   "url": "https://workdrive.zoho.com/file/vg5vs887252aa59404e01a4deb821d196b307",
+   "filename": "Jarnagin, Randy HIC HVAC PRJ-260.pdf",
+   "file_id": "vg5vs887252aa59404e01a4deb821d196b307",
+   "updated_at": "Dec 29, 5:34 AM",
+   "folder": "PRJ-260 Jarnagin, Randy - 7340 Wind Song Drive - 1",
+   "candidates": 1
+  },
+  "PRJ-258": {
+   "url": "https://workdrive.zoho.com/file/7auksc06374d746e047fb8744d0ed44c00a87",
+   "filename": "Steele, Thad HIC Batt PRJ-258.pdf",
+   "file_id": "7auksc06374d746e047fb8744d0ed44c00a87",
+   "updated_at": "Dec 23, 5:14 PM",
+   "folder": "PRJ-258 Steele, Thad - 1004 Star Ridge Place - 12/",
+   "candidates": 1
+  },
+  "PRJ-257": {
+   "url": "https://workdrive.zoho.com/file/6vee43b326ce9a8b64f8a8a4680620dcc7f5c",
+   "filename": "Barret, Andrae HIC HVAC PRJ-257.pdf",
+   "file_id": "6vee43b326ce9a8b64f8a8a4680620dcc7f5c",
+   "updated_at": "Dec 23, 6:05 AM",
+   "folder": "PRJ-257 Barret, Andrae - 12441 Nina Pearl Drive - ",
+   "candidates": 1
+  },
+  "PRJ-256": {
+   "url": "https://workdrive.zoho.com/file/lsgye9e375e2fd52e42839f889d317aeeec60",
+   "filename": "Bernal, Luis HIC PV PRJ-256.pdf",
+   "file_id": "lsgye9e375e2fd52e42839f889d317aeeec60",
+   "updated_at": "Dec 22, 9:22 AM",
+   "folder": "PRJ-256 Bernal, Luis - 695 Codford - 12/11/2026",
+   "candidates": 1
+  },
+  "PRJ-255": {
+   "url": "https://workdrive.zoho.com/file/lsgye63570a7d51e843a980db873f48deabf4",
+   "filename": "Clark, Garrett HIC EV PRJ-255.pdf",
+   "file_id": "lsgye63570a7d51e843a980db873f48deabf4",
+   "updated_at": "Dec 22, 9:22 AM",
+   "folder": "PRJ-255 Clark, Garrett - 396 Coleford Lane - 12/21",
+   "candidates": 1
+  },
+  "PRJ-253": {
+   "url": "https://workdrive.zoho.com/file/w8myt1607fae0f99e4f1d990294ff7ca98798",
+   "filename": "Morales, Ricardo HIC HVAC PRJ-253.pdf",
+   "file_id": "w8myt1607fae0f99e4f1d990294ff7ca98798",
+   "updated_at": "Dec 21, 8:37 AM",
+   "folder": "PRJ-253 Morales, Ricardo - 12720 Tierra Monje Lane",
+   "candidates": 1
+  },
+  "PRJ-252": {
+   "url": "https://workdrive.zoho.com/file/w8mytb7e317a9c5134e6fb29c411c724afbcf",
+   "filename": "Morales, Ricardo HIC PV PRJ-252.pdf",
+   "file_id": "w8mytb7e317a9c5134e6fb29c411c724afbcf",
+   "updated_at": "Dec 21, 8:07 AM",
+   "folder": "PRJ-252 Morales, Ricardo - 12720 Tierra Monje Lane",
+   "candidates": 1
+  },
+  "PRJ-251": {
+   "url": "https://workdrive.zoho.com/file/om0iv0c8d4de59a3941dda93acb4f56be05ce",
+   "filename": "Diaz, Robert HIC PV PRJ-251.pdf",
+   "file_id": "om0iv0c8d4de59a3941dda93acb4f56be05ce",
+   "updated_at": "Dec 17, 2:39 PM",
+   "folder": "PRJ-251 Diaz, Robert",
+   "candidates": 1
+  },
+  "PRJ-250": {
+   "url": "https://workdrive.zoho.com/file/sb5x69ef88df2189f4b03baad6a28d4c479f7",
+   "filename": "Wood, Reag HIC EV PRJ-250.pdf",
+   "file_id": "sb5x69ef88df2189f4b03baad6a28d4c479f7",
+   "updated_at": "Dec 17, 5:15 AM",
+   "folder": "PRJ-250 Wood, Reag",
+   "candidates": 1
+  },
+  "PRJ-249": {
+   "url": "https://workdrive.zoho.com/file/udmg0edb72907ce6c452aad138224ef472f02",
+   "filename": "Diaz, Robert HIC Batt PRJ-249.pdf",
+   "file_id": "udmg0edb72907ce6c452aad138224ef472f02",
+   "updated_at": "Dec 16, 7:32 PM",
+   "folder": "PRJ-249 Diaz, Robert",
+   "candidates": 1
+  },
+  "PRJ-248": {
+   "url": "https://workdrive.zoho.com/file/udmg0a156eef3160b4cb6ac84867c3bcc641a",
+   "filename": "Cordova, James HIC PV PRJ-248.pdf",
+   "file_id": "udmg0a156eef3160b4cb6ac84867c3bcc641a",
+   "updated_at": "Dec 16, 4:34 PM",
+   "folder": "PRJ-248 Cordova, James",
+   "candidates": 1
+  },
+  "PRJ-246": {
+   "url": "https://workdrive.zoho.com/file/veu2313661c967aeb42f58d233a0b8d05d298",
+   "filename": "Bernal, Luis HIC HVAC PRJ-246.pdf",
+   "file_id": "veu2313661c967aeb42f58d233a0b8d05d298",
+   "updated_at": "Dec 14, 7:40 AM",
+   "folder": "PRJ-246 Bernal, Luis",
+   "candidates": 1
+  },
+  "PRJ-245": {
+   "url": "https://workdrive.zoho.com/file/ve7qmdb52ebb55e9b44259d6488e332b2f822",
+   "filename": "Heras, Ricardo HIC Solar PRJ-245.pdf",
+   "file_id": "ve7qmdb52ebb55e9b44259d6488e332b2f822",
+   "updated_at": "Dec 10, 1:38 PM",
+   "folder": "PRJ-245 Heras, Ricardo",
+   "candidates": 1
+  },
+  "PRJ-242": {
+   "url": "https://workdrive.zoho.com/file/exzjwd7630b67236a4da594f46f86af99861f",
+   "filename": "Puschett, Mitch HIC 1980 (Cash).pdf",
+   "file_id": "exzjwd7630b67236a4da594f46f86af99861f",
+   "updated_at": "Dec 4, 5:24 AM",
+   "folder": "PRJ-242 Glen-Puschett, Catherine",
+   "candidates": 1
+  },
+  "PRJ-241": {
+   "url": "https://workdrive.zoho.com/file/03xei2f3f5f006b644ed39917fb428fb98aa8",
+   "filename": "Chavez, Ruben HIC R&R (Cash).pdf",
+   "file_id": "03xei2f3f5f006b644ed39917fb428fb98aa8",
+   "updated_at": "Dec 3, 5:21 AM",
+   "folder": "PRJ-241 Chavez, Ruben",
+   "candidates": 1
+  },
+  "PRJ-239": {
+   "url": "https://workdrive.zoho.com/file/bwt978241b58b8d24409fbc9fa82614d147cc",
+   "filename": "Valdez, Ivan HIC 11060 (Special).pdf",
+   "file_id": "bwt978241b58b8d24409fbc9fa82614d147cc",
+   "updated_at": "Dec 2, 6:40 AM",
+   "folder": "PRJ-239 Valdez, Ivan",
+   "candidates": 1
+  },
+  "PRJ-238": {
+   "url": "https://workdrive.zoho.com/file/9rai3f2ef05d02e82474987121f5bd8623277",
+   "filename": "San Jose, Mayedel HIC BATT (Cash).pdf",
+   "file_id": "9rai3f2ef05d02e82474987121f5bd8623277",
+   "updated_at": "Dec 2, 6:10 AM",
+   "folder": "PRJ-238 San Jose, Mayedel",
+   "candidates": 1
+  },
+  "PRJ-237": {
+   "url": "https://workdrive.zoho.com/file/pqp6t244e1b94eb9b40c7b4d2096249b7f48b",
+   "filename": "Pridemore, Robb HIC BATT (Cash).pdf",
+   "file_id": "pqp6t244e1b94eb9b40c7b4d2096249b7f48b",
+   "updated_at": "Dec 1, 9:19 AM",
+   "folder": "PRJ-237 Pridemore, Robb",
+   "candidates": 1
+  },
+  "PRJ-236": {
+   "url": "https://workdrive.zoho.com/file/uzwko14c5d007d1674fa19cf8b65dcda5c0f6",
+   "filename": "Miller, George HIC 19360 (Cash).pdf",
+   "file_id": "uzwko14c5d007d1674fa19cf8b65dcda5c0f6",
+   "updated_at": "Nov 25, 5:36 AM",
+   "folder": "PRJ-236 Miller, George",
+   "candidates": 1
+  },
+  "PRJ-235": {
+   "url": "https://workdrive.zoho.com/file/uzwko01d8204727944c3f81ce8b17ed188125",
+   "filename": "NM Children First HIC 26070 (Cash).pdf",
+   "file_id": "uzwko01d8204727944c3f81ce8b17ed188125",
+   "updated_at": "Nov 24, 4:23 PM",
+   "folder": "PRJ-235 New Mexico Children First",
+   "candidates": 1
+  },
+  "PRJ-234": {
+   "url": "https://workdrive.zoho.com/file/qc2lidf3ea932aed74401ad70e7f6f4d37e2e",
+   "filename": "Zaragoza, Manuel HIC 2370 (Cash).pdf",
+   "file_id": "qc2lidf3ea932aed74401ad70e7f6f4d37e2e",
+   "updated_at": "Nov 23, 1:35 PM",
+   "folder": "PRJ-234 Zaragoza, Manuel",
+   "candidates": 1
+  },
+  "PRJ-233": {
+   "url": "https://workdrive.zoho.com/file/biu94d90d7a7df60542a681e2315440c96ea5",
+   "filename": "Coll, Elizabeth HIC BATT (Cash).pdf",
+   "file_id": "biu94d90d7a7df60542a681e2315440c96ea5",
+   "updated_at": "Nov 22, 5:58 AM",
+   "folder": "PRJ-233 Coll, Elizabeth",
+   "candidates": 1
+  },
+  "PRJ-225": {
+   "url": "https://workdrive.zoho.com/file/qvayl7f3df7a8c20e45e5994ab299dc6cd28d",
+   "filename": "Olivares Concert HIC.pdf",
+   "file_id": "qvayl7f3df7a8c20e45e5994ab299dc6cd28d",
+   "updated_at": "Nov 8, 6:02 AM",
+   "folder": "PRJ-225 Olivares, Christopher",
+   "candidates": 2,
+   "note": "Two HIC-named files. 'Olivares Concert HIC.pdf' is the signed Energy Services Agreement (DocuSign). 'Olivares, Christopher HIC 9680 (Concert).pdf' is the Installation Scope of Work & Warranty Disclosure plus Solar Insure addendum, not the contract."
+  },
+  "PRJ-223": {
+   "url": "https://workdrive.zoho.com/file/isbgh4f032f70d35b43f6a7bdf296b14bbc42",
+   "filename": "Morlan, William HIC EV (Cash).pdf",
+   "file_id": "isbgh4f032f70d35b43f6a7bdf296b14bbc42",
+   "updated_at": "Nov 8, 6:13 AM",
+   "folder": "PRJ-223 Morlan, William",
+   "candidates": 1
+  },
+  "PRJ-218": {
+   "url": "https://workdrive.zoho.com/file/vk0ri700827a9c2894524813349e1aad21b5a",
+   "filename": "Aguirre, Monica HIC 8360 (Concert-Propel).pdf",
+   "file_id": "vk0ri700827a9c2894524813349e1aad21b5a",
+   "updated_at": "Nov 5, 6:03 AM",
+   "folder": "PRJ-218 Aguirre, Monica Anais",
+   "candidates": 1
+  },
+  "PRJ-217": {
+   "url": "https://workdrive.zoho.com/file/p8q2y3c13697803294a50ade01e52929e9c96",
+   "filename": "Good Samaritan Tower 2 HIC HVAC (Cash).pdf",
+   "file_id": "p8q2y3c13697803294a50ade01e52929e9c96",
+   "updated_at": "Nov 2, 3:48 PM",
+   "folder": "PRJ-217 Good Samaritan Tower 2",
+   "candidates": 1
+  },
+  "PRJ-212": {
+   "url": "https://workdrive.zoho.com/file/plj0f483cff22171c424491c411197ada26f2",
+   "filename": "ASFAW LLC HIC EV (Cash).pdf",
+   "file_id": "plj0f483cff22171c424491c411197ada26f2",
+   "updated_at": "Oct 29, 4:15 PM",
+   "folder": "PRJ-212 ASFAW LLC",
+   "candidates": 1
+  },
+  "PRJ-211": {
+   "url": "https://workdrive.zoho.com/file/86wzi37927d11a3c04013999579b4e30d07f4",
+   "filename": "Umeh, Randle HIC EV (Cash).pdf",
+   "file_id": "86wzi37927d11a3c04013999579b4e30d07f4",
+   "updated_at": "Oct 29, 8:20 AM",
+   "folder": "PRJ-211 Umeh, Randle",
+   "candidates": 1
+  },
+  "PRJ-210": {
+   "url": "https://workdrive.zoho.com/file/nh7gj74c1d550397544118f2095c2e7eb0054",
+   "filename": "Marvin, Mark HIC R&R (Cash).pdf",
+   "file_id": "nh7gj74c1d550397544118f2095c2e7eb0054",
+   "updated_at": "Oct 28, 3:27 PM",
+   "folder": "PRJ-210 Marvin, Mark",
+   "candidates": 1
+  },
+  "PRJ-209": {
+   "url": "https://workdrive.zoho.com/file/9yrgo78bf5421680d4261abe90f2bb35f5e88",
+   "filename": "Danforth, Matthew New HIC 2430 Cash).pdf",
+   "file_id": "9yrgo78bf5421680d4261abe90f2bb35f5e88",
+   "updated_at": "Dec 3, 7:46 AM",
+   "folder": "PRJ-209 Danforth, Matthew",
+   "candidates": 1
+  },
+  "PRJ-208": {
+   "url": "https://workdrive.zoho.com/file/k26ra0d2594a2379a4f8aba62dd06c7ad5032",
+   "filename": "Sculthorpe, Douglas HIC 6715 (Cash).pdf",
+   "file_id": "k26ra0d2594a2379a4f8aba62dd06c7ad5032",
+   "updated_at": "Oct 24, 5:03 AM",
+   "folder": "PRJ-208 Sculthorpe, Douglas",
+   "candidates": 1
+  },
+  "PRJ-206": {
+   "url": "https://workdrive.zoho.com/file/4xendc9f53bc6d35f49778b0f653ed13d2c79",
+   "filename": "Salgado, Jesus HIC BATT (Nusenda).pdf",
+   "file_id": "4xendc9f53bc6d35f49778b0f653ed13d2c79",
+   "updated_at": "Oct 20, 6:29 AM",
+   "folder": "PRJ-206 Salgado, Jesus",
+   "candidates": 1
+  },
+  "PRJ-205": {
+   "url": "https://workdrive.zoho.com/file/4xendebbd30ca89e5414ba1930533ebc4e1c8",
+   "filename": "Martinez, Nancy HIC 10120 (ConcertPropel).pdf",
+   "file_id": "4xendebbd30ca89e5414ba1930533ebc4e1c8",
+   "updated_at": "Oct 20, 5:41 AM",
+   "folder": "PRJ-205 Martinez, Nancy",
+   "candidates": 1
+  },
+  "PRJ-203": {
+   "url": "https://workdrive.zoho.com/file/49s2jb06b6e39f73c4b82aa2bf91572fb8056",
+   "filename": "Kroeger, Rodney HIC 8910 (Cash).pdf",
+   "file_id": "49s2jb06b6e39f73c4b82aa2bf91572fb8056",
+   "updated_at": "Oct 16, 5:04 AM",
+   "folder": "PRJ-203 Kroeger, Rodney",
+   "candidates": 1
+  },
+  "PRJ-187": {
+   "url": "https://workdrive.zoho.com/file/nkf75197db3b05c0849ea995e788cffeb7b9f",
+   "filename": "Diaz, Steven HIC 7560 (Credit Human).pdf",
+   "file_id": "nkf75197db3b05c0849ea995e788cffeb7b9f",
+   "updated_at": "Oct 11, 4:40 AM",
+   "folder": "PRJ-187 Diaz, Steven",
+   "candidates": 1
+  },
+  "PRJ-183": {
+   "url": "https://workdrive.zoho.com/file/wif789b5e96a9dc354726a3c4fd6b52331217",
+   "filename": "Clement, Christopher HIC 5880 (Nusenda).pdf",
+   "file_id": "wif789b5e96a9dc354726a3c4fd6b52331217",
+   "updated_at": "Oct 4, 5:34 AM",
+   "folder": "PRJ-183 Clement, Christopher (Solar)",
+   "candidates": 1
+  },
+  "PRJ-182": {
+   "url": "https://workdrive.zoho.com/file/wif781f79fd21ee0d4115a8e1db59907aabac",
+   "filename": "Clement, Christopher HIC HVAC (Cash).pdf",
+   "file_id": "wif781f79fd21ee0d4115a8e1db59907aabac",
+   "updated_at": "Oct 4, 5:34 AM",
+   "folder": "PRJ-182 Clement, Christopher (HVAC)",
+   "candidates": 1
+  },
+  "PRJ-181": {
+   "url": "https://workdrive.zoho.com/file/3m7lubc40aef63ed1480694cfa0a52affd6aa",
+   "filename": "Pike, Andrew HIC BATT (Cash).pdf",
+   "file_id": "3m7lubc40aef63ed1480694cfa0a52affd6aa",
+   "updated_at": "Oct 1, 5:48 AM",
+   "folder": "PRJ-181 Pike, Andrew",
+   "candidates": 1
+  },
+  "PRJ-179": {
+   "url": "https://workdrive.zoho.com/file/7kp1e5b25e6e3f65e4af0ba4a1b7d7dac29a0",
+   "filename": "CDK66 Entrerprises HIC HVAC (Cash).pdf",
+   "file_id": "7kp1e5b25e6e3f65e4af0ba4a1b7d7dac29a0",
+   "updated_at": "Sep 28, 4:15 PM",
+   "folder": "PRJ-179 CDK66 Enterprises",
+   "candidates": 1
+  },
+  "PRJ-177": {
+   "url": "https://workdrive.zoho.com/file/jmdh63028bc19dfc24a41a1a9e94301698a44",
+   "filename": "Welsh, Susan HIC 6160 (Concert-Propel).pdf",
+   "file_id": "jmdh63028bc19dfc24a41a1a9e94301698a44",
+   "updated_at": "Sep 26, 6:34 AM",
+   "folder": "PRJ-177 Welsh, Susan",
+   "candidates": 2,
+   "note": "Two HIC-named files. 'Welsh, Susan HIC 6160 (Concert-Propel).pdf' is the SSL Residential Solar System Installation Agreement. 'Welsh, Susan CP HIC.pdf' is the Concert Energy Services Agreement."
+  },
+  "PRJ-171": {
+   "url": "https://workdrive.zoho.com/file/r06kp7e2c45b08262466caa0bd08158402ad8",
+   "filename": "Marquez, Luis HIC 7480 (Concert-Propel).pdf",
+   "file_id": "r06kp7e2c45b08262466caa0bd08158402ad8",
+   "updated_at": "Sep 17, 12:11 PM",
+   "folder": "PRJ-171 Marquez, Luis",
+   "candidates": 1
+  },
+  "PRJ-169": {
+   "url": "https://workdrive.zoho.com/file/tdro0a3f119ea3ec946fdbf27576cb4082f86",
+   "filename": "McCorkhill, Jeff HIC 14220 (Nusenda).pdf",
+   "file_id": "tdro0a3f119ea3ec946fdbf27576cb4082f86",
+   "updated_at": "Sep 17, 5:38 AM",
+   "folder": "PRJ-169 McCorkhill, Jeff",
+   "candidates": 1
+  },
+  "PRJ-168": {
+   "url": "https://workdrive.zoho.com/file/su2r4dda5c26d66134d13a33b98079887d98e",
+   "filename": "Ortiz, Ramon HIC BATT (Nusenda).pdf",
+   "file_id": "su2r4dda5c26d66134d13a33b98079887d98e",
+   "updated_at": "Sep 16, 6:22 AM",
+   "folder": "PRJ-168 Ortiz, Ramon",
+   "candidates": 1
+  },
+  "PRJ-167": {
+   "url": "https://workdrive.zoho.com/file/pqe207be3952c0b0a4accbec2aac5aaeac008",
+   "filename": "Dominguez, Oscar HIC 15400 (Concert-Propel).pdf",
+   "file_id": "pqe207be3952c0b0a4accbec2aac5aaeac008",
+   "updated_at": "Sep 17, 8:30 AM",
+   "folder": "PRJ-167 Dominguez, Oscar",
+   "candidates": 1
+  },
+  "PRJ-163": {
+   "url": "https://workdrive.zoho.com/file/s2pzt2af64a01ce514b7ab7834e51c108b1d0",
+   "filename": "Rangel, Carlos HIC HVAC (Cash).pdf",
+   "file_id": "s2pzt2af64a01ce514b7ab7834e51c108b1d0",
+   "updated_at": "Sep 13, 5:55 AM",
+   "folder": "PRJ-163 Rangel, Carlos",
+   "candidates": 1
+  },
+  "PRJ-158": {
+   "url": "https://workdrive.zoho.com/file/rzv8i7b17134488dd4b7e894585a98313ef9a",
+   "filename": "Garcia, Pablo HIC BATT (Cash).pdf",
+   "file_id": "rzv8i7b17134488dd4b7e894585a98313ef9a",
+   "updated_at": "Sep 10, 3:35 PM",
+   "folder": "PRJ-158 Garcia, Pablo",
+   "candidates": 1
+  },
+  "PRJ-148": {
+   "url": "https://workdrive.zoho.com/file/aofp7bcba72e5c58a42b29e847617df8eb6ab",
+   "filename": "Diaz, Chris HIC BATT (Nusenda).pdf",
+   "file_id": "aofp7bcba72e5c58a42b29e847617df8eb6ab",
+   "updated_at": "Sep 11, 3:37 AM",
+   "folder": "PRJ-148 Diaz, Chris",
+   "candidates": 1
+  },
+  "PRJ-133": {
+   "url": "https://workdrive.zoho.com/file/jx5di19e87761a0c94532b2454eae3958a2c7",
+   "filename": "Rodriguez, Ismael HIC 14960 (ConcertPropel).pdf",
+   "file_id": "jx5di19e87761a0c94532b2454eae3958a2c7",
+   "updated_at": "Aug 17, 11:25 AM",
+   "folder": "PRJ-133 Rodriguez, Ismael",
+   "candidates": 1
+  },
+  "PRJ-95": {
+   "url": "https://workdrive.zoho.com/file/fzb9y03f6b5f3629b4bf5b2c46972b7bbb1d7",
+   "filename": "Fernandez, Pablo HIC HVAC (Soarion).pdf",
+   "file_id": "fzb9y03f6b5f3629b4bf5b2c46972b7bbb1d7",
+   "updated_at": "Aug 18, 2:22 PM",
+   "folder": "PRJ-95 Fernandez, Pablo",
+   "candidates": 1
+  },
+  "PRJ-83": {
+   "url": "https://workdrive.zoho.com/file/8uwd5b5cdb7580a654d929026bc22c88d4a82",
+   "filename": "Norris, Cecelia HIC 5530 (Cash).pdf",
+   "file_id": "8uwd5b5cdb7580a654d929026bc22c88d4a82",
+   "updated_at": "Aug 18, 11:13 AM",
+   "folder": "PRJ-83 Norris, Cecilia",
+   "candidates": 1
+  },
+  "PRJ-82": {
+   "url": "https://workdrive.zoho.com/file/b9qzjb5eb5c9fa8f7427dacdc5a328f3db6f9",
+   "filename": "Burson, Lloyd HIC 2430 (Cash).pdf",
+   "file_id": "b9qzjb5eb5c9fa8f7427dacdc5a328f3db6f9",
+   "updated_at": "Sep 11, 6:32 AM",
+   "folder": "PRJ-82 Burson, Lloyd",
+   "candidates": 1
+  },
+  "PRJ-81": {
+   "url": "https://workdrive.zoho.com/file/wfbx1b6d868576fae4e60ae7053a6542fe5d5",
+   "filename": "Davis, Stephen HIC 9720 (Nusenda).pdf",
+   "file_id": "wfbx1b6d868576fae4e60ae7053a6542fe5d5",
+   "updated_at": "Sep 11, 8:26 PM",
+   "folder": "PRJ-81 Davis, Stephen",
+   "candidates": 1
+  }
+ },
+ "ambiguous": {
+  "PRJ-176": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "Toole, Dan CP HIC.pdf",
+    "Toole, Dan HIC 12320 (Concert-Propel).pdf"
+   ]
+  },
+  "PRJ-150": {
+   "reason": "The project folder still has the superseded 'Zuniga, Maria Adelita HIC 9090 (Cash).pdf'. The current signed contract 'Zuniga, Maria HIC 10670 (Cash) .pdf' (executed 23 Nov 2026) is in WorkDrive folder 'Zoho Projects/SS-0-Luke & Irasema Template 1-Attachments 03-09-2026 07:05:28:832', not in the PRJ-150 folder, so no link is set.",
+   "candidates": [
+    "Zuniga, Maria Adelita HIC 9090 (Cash).pdf"
+   ]
+  },
+  "PRJ-116": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "Elkington, Craig HIC HVAC (Soarion) 19-09-2026 02:49:10:126.pdf",
+    "Elkington, Craig HIC HVAC (Soarion).pdf"
+   ]
+  },
+  "PRJ-87": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "Winton POH HIC SP (Cash).pdf",
+    "Winton POH HIC 4200 (Cash).pdf"
+   ]
+  },
+  "PRJ-65": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "Verlander, John HIC BATT (Cash) 16-09-2026 11:56:16:112.pdf",
+    "Verlander, John HIC BATT (Cash).pdf"
+   ]
+  }
+ },
+ "missing": [
+  "PRJ-259",
+  "PRJ-254",
+  "PRJ-247",
+  "PRJ-224",
+  "PRJ-222",
+  "PRJ-221",
+  "PRJ-214",
+  "PRJ-213",
+  "PRJ-207",
+  "PRJ-204",
+  "PRJ-202",
+  "PRJ-201",
+  "PRJ-185",
+  "PRJ-131",
+  "PRJ-115",
+  "PRJ-114",
+  "PRJ-111",
+  "PRJ-110",
+  "PRJ-109",
+  "PRJ-108",
+  "PRJ-100",
+  "PRJ-97",
+  "PRJ-96",
+  "PRJ-90",
+  "PRJ-79",
+  "PRJ-78",
+  "PRJ-75",
+  "PRJ-74",
+  "PRJ-73",
+  "PRJ-70"
+ ]
+}

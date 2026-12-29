@@ -1,0 +1,17 @@
+{
+  "note": "Reviewed HIC choices that the filename rule cannot make on its own. 'skip' leaves the project without an HIC button. file_id must be a file inside that project's own WorkDrive folder.",
+  "projects": {
+    "PRJ-225": {
+      "file_id": "qvayl7f3df7a8c20e45e5994ab299dc6cd28d",
+      "reason": "Two HIC-named files. 'Olivares Concert HIC.pdf' is the signed Energy Services Agreement (DocuSign). 'Olivares, Christopher HIC 9680 (Concert).pdf' is the Installation Scope of Work & Warranty Disclosure plus Solar Insure addendum, not the contract."
+    },
+    "PRJ-177": {
+      "file_id": "jmdh63028bc19dfc24a41a1a9e94301698a44",
+      "reason": "Two HIC-named files. 'Welsh, Susan HIC 6160 (Concert-Propel).pdf' is the SSL Residential Solar System Installation Agreement. 'Welsh, Susan CP HIC.pdf' is the Concert Energy Services Agreement."
+    },
+    "PRJ-150": {
+      "skip": true,
+      "reason": "The project folder still has the superseded 'Zuniga, Maria Adelita HIC 9090 (Cash).pdf'. The current signed contract 'Zuniga, Maria HIC 10670 (Cash) .pdf' (executed 23 Nov 2026) is in WorkDrive folder 'Zoho Projects/SS-0-Luke & Irasema Template 1-Attachments 03-09-2026 07:05:28:832', not in the PRJ-150 folder, so no link is set."
+    }
+  }
+}

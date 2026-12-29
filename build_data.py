@@ -27,6 +27,22 @@ def oneline(key):
   e=OL.get(key) or {}
   u=e.get('url') or ''
   return (u, e.get('filename')) if u.startswith('https://workdrive.zoho.com/') else (None, None)
+# WorkDrive HIC (signed home improvement contract) links, built by build_hics.py from the same WorkDrive folder scan.
+# If workdrive_hics.json is missing, keep whatever hic_url the previous projects.json had.
+hic_path='/workspace/ssl-map/workdrive_hics.json'
+if os.path.exists(hic_path):
+  HIC=json.load(open(hic_path)).get('projects',{})
+else:
+  HIC={}
+  try:
+    for _o in json.load(open('/workspace/ssl-map/projects.json')).get('projects',[]):
+      if _o.get('hic_url'): HIC[_o.get('prj')]={'url':_o['hic_url'],'filename':_o.get('hic_name')}
+  except Exception: pass
+def hic(key):
+  e=HIC.get(key) or {}
+  u=e.get('url') or ''
+  # ordinary WorkDrive file URL only (requires Zoho sign-in); never an external share link
+  return (u, e.get('filename')) if u.startswith('https://workdrive.zoho.com/file/') else (None, None)
 out=[]
 for p in L:
   grp=(p.get('project_group') or {}).get('name','')
@@ -67,6 +83,7 @@ for p in L:
     companycam=f"https://app.companycam.com/projects/{ccid}" if ccid else None,fsm=fl,fsm_wo=wo,podium=None,
     jobType=jobType,
     one_line_url=oneline(p.get('key'))[0],one_line_name=oneline(p.get('key'))[1],
+    hic_url=hic(p.get('key'))[0],hic_name=hic(p.get('key'))[1],
     outside=bool(lat and not (31.3<=lat<=32.6 and -107.5<=lng<=-105.8))))
 json.dump({'generated':time.strftime('%Y-%m-%dT%H:%M:%S%z'),'projects':out},open('/workspace/ssl-map/projects.json','w'),indent=1)
 import collections;print(len(out),sum(1 for o in out if o['lat']),sum(1 for o in out if not o['address']),sum(1 for o in out if o['address'] and not o['lat']),sum(o['outside'] for o in out),sum(1 for o in out if o['phone']))

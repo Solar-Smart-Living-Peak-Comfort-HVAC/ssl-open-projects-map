@@ -82,6 +82,10 @@ header :is(button,a):focus-visible{outline-color:#ffd54f}
 .pop-bottom button.copy-addr.copied{background:#166534;color:#fff;border-color:#166534}
 .pop a.one-line{flex:none;margin-left:auto;background:#7c3aed;color:#fff;white-space:nowrap}
 .pop a.one-line:hover,.pop a.one-line:focus{background:#6d28d9;color:#fff}
+.pop-docs{display:flex;flex-direction:column;align-items:stretch;gap:6px;margin-left:auto;flex:none}
+.pop-docs a.one-line{margin-left:0}
+.pop a.hic{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 10px;border:0;border-radius:6px;text-decoration:none;font-size:12.5px;font-weight:600;cursor:pointer;line-height:1.2;background:#0f766e;color:#fff;white-space:nowrap}
+.pop a.hic:hover,.pop a.hic:focus{background:#115e59;color:#fff}
 .pop button.pop-pin{margin-left:auto;display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:5px 10px;border:1px solid #64748b;border-radius:6px;background:#fff;color:#1e293b;font-size:12.5px;font-weight:600;cursor:pointer;line-height:1.2}
 .pop button.pop-pin.on{background:#ffc107;border-color:#d97706;color:#111}
 .pop .pop-pinrow{display:flex;justify-content:flex-end;margin-top:6px}
@@ -227,7 +231,7 @@ header :is(button,a):focus-visible{outline-color:#ffd54f}
   .viewseg button{flex:1 1 0;min-height:40px;padding:6px 6px;font-size:13px}
   .chip,.mfoot button,.sharebtn,.modebtn,#legend .wtblk .wtchip,#legend #evbtn,#legend .msec.base .sbn{min-height:40px}
   .pinbtn{min-width:42px;min-height:42px;width:42px;height:42px}
-  .pop-actions a,.pop-bottom a,.pop-bottom button.copy-addr,.pop a.one-line,.pop button.pop-pin{min-height:40px}
+  .pop-actions a,.pop-bottom a,.pop-bottom button.copy-addr,.pop a.one-line,.pop a.hic,.pop button.pop-pin{min-height:40px}
   .leaflet-bar a{width:40px!important;height:40px!important;line-height:40px!important}
   #side.min #legend,#side.min #q,#side.min #list,#side.min #pins{display:none}
   #side:not(.min):not(.list-expanded):not(.menu-open){height:58dvh;max-height:58dvh}
@@ -518,12 +522,15 @@ function bpop(o){
 function pop(o){
   const actions=[lk(o.zoho,'Zoho Projects'),lk(o.companycam,'CompanyCam'),lk(o.fsm,'FSM WO'+(o.fsm_wo?' '+esc(o.fsm_wo):'')),lk(o.podium,'Podium')].filter(Boolean).join('');
   const ol=(o.one_line_url&&/^https:\/\/workdrive\.zoho\.com\//.test(o.one_line_url))?`<a href="${esc(o.one_line_url)}" target="_blank" rel="noopener" class="one-line"${o.one_line_name?` title="${esc(o.one_line_name)}"`:''}>One Line</a>`:'';
+  const hicStage=(()=>{const m=String(o.stage||'').match(/^(\d+)\./);return !!m&&Number(m[1])<=9})();
+  const hic=(hicStage&&o.hic_url&&/^https:\/\/workdrive\.zoho\.com\/file\//.test(o.hic_url))?`<a href="${esc(o.hic_url)}" target="_blank" rel="noopener" class="hic"${o.hic_name?` title="${esc(o.hic_name)}"`:''}>HIC</a>`:'';
+  const docs=(ol||hic)?'<div class="pop-docs">'+ol+hic+'</div>':'';
   const phoneHtml=o.phone?`<a href="tel:${o.phone.replace(/\D/g,'')}">📞 ${esc(o.phone)}</a>`:'<span class="na">No phone</span>';
   return `<div class="pop"><div class="pop-title">${esc(o.name)}</div>
   <div class="pop-meta"><span><b>${esc(o.prj)}</b></span><span style="background:${zcol(o.color)};color:${tcol(o.color)};padding:1px 6px;border-radius:4px;font-weight:600">${esc(o.stage)}</span>${tag(catInfo(o.cat))}<b>${esc(jobTxt(o))}</b></div>
   <div class="pop-addr">${esc(o.address||'Address unavailable')}${o.outside?' <i>(outside El Paso/Las Cruces area)</i>':''}</div>
   <div class="pop-phone">${phoneHtml}${popPinBtn(String(o.id))}</div>
-  ${(actions||ol)?'<div class="pop-mid">'+(actions?'<div class="pop-actions">'+actions+'</div>':'')+ol+'</div>':''}
+  ${(actions||docs)?'<div class="pop-mid">'+(actions?'<div class="pop-actions">'+actions+'</div>':'')+docs+'</div>':''}
   ${o.address?'<div class="pop-bottom">'+dirLinks(o.address)+'</div>':''}</div>`;
 }
 

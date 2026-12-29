@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:52:57-0700",
+ "generated": "2026-12-29T13:54:06-0700",
  "projects": [
   {
    "prj": "PRJ-261",
@@ -21,6 +21,8 @@
    "jobType": "PV + ESS + S.I. Total + HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/pq6mx00fe512c19e0458fbd36b9a1a3f6fd56",
+   "hic_name": "Cooper, Jud HIC PV PRJ-261.pdf",
    "outside": false
   },
   {
@@ -43,6 +45,8 @@
    "jobType": "HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/vg5vs887252aa59404e01a4deb821d196b307",
+   "hic_name": "Jarnagin, Randy HIC HVAC PRJ-260.pdf",
    "outside": false
   },
   {
@@ -65,6 +69,8 @@
    "jobType": "HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -87,6 +93,8 @@
    "jobType": "Electrical Work + ESS + S. I. Batt",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/7auksc06374d746e047fb8744d0ed44c00a87",
+   "hic_name": "Steele, Thad HIC Batt PRJ-258.pdf",
    "outside": false
   },
   {
@@ -109,6 +117,8 @@
    "jobType": "HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/6vee43b326ce9a8b64f8a8a4680620dcc7f5c",
+   "hic_name": "Barret, Andrae HIC HVAC PRJ-257.pdf",
    "outside": false
   },
   {
@@ -131,6 +141,8 @@
    "jobType": "EV + S. I. Solar + PV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/lsgye9e375e2fd52e42839f889d317aeeec60",
+   "hic_name": "Bernal, Luis HIC PV PRJ-256.pdf",
    "outside": false
   },
   {
@@ -153,6 +165,8 @@
    "jobType": "EV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/lsgye63570a7d51e843a980db873f48deabf4",
+   "hic_name": "Clark, Garrett HIC EV PRJ-255.pdf",
    "outside": false
   },
   {
@@ -175,6 +189,8 @@
    "jobType": "Electrical Work",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -197,6 +213,8 @@
    "jobType": "JB Warranty + HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/w8myt1607fae0f99e4f1d990294ff7ca98798",
+   "hic_name": "Morales, Ricardo HIC HVAC PRJ-253.pdf",
    "outside": false
   },
   {
@@ -219,6 +237,8 @@
    "jobType": "S. I. Solar + PV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/w8mytb7e317a9c5134e6fb29c411c724afbcf",
+   "hic_name": "Morales, Ricardo HIC PV PRJ-252.pdf",
    "outside": false
   },
   {
@@ -241,6 +261,8 @@
    "jobType": "S. I. Solar + PV + HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/om0iv0c8d4de59a3941dda93acb4f56be05ce",
+   "hic_name": "Diaz, Robert HIC PV PRJ-251.pdf",
    "outside": false
   },
   {
@@ -263,6 +285,8 @@
    "jobType": "EV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/sb5x69ef88df2189f4b03baad6a28d4c479f7",
+   "hic_name": "Wood, Reag HIC EV PRJ-250.pdf",
    "outside": false
   },
   {
@@ -285,6 +309,8 @@
    "jobType": "ESS",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/udmg0edb72907ce6c452aad138224ef472f02",
+   "hic_name": "Diaz, Robert HIC Batt PRJ-249.pdf",
    "outside": false
   },
   {
@@ -307,6 +333,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/12cjaea482ca8dcf74e13a579bf9365fddae9",
    "one_line_name": "One Line Cordova James.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/udmg0a156eef3160b4cb6ac84867c3bcc641a",
+   "hic_name": "Cordova, James HIC PV PRJ-248.pdf",
    "outside": false
   },
   {
@@ -329,6 +357,8 @@
    "jobType": "Electrical Work + R&R",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -351,6 +381,8 @@
    "jobType": "JB Warranty + HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/veu2313661c967aeb42f58d233a0b8d05d298",
+   "hic_name": "Bernal, Luis HIC HVAC PRJ-246.pdf",
    "outside": false
   },
   {
@@ -373,6 +405,8 @@
    "jobType": "S. I. Solar + PV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/ve7qmdb52ebb55e9b44259d6488e332b2f822",
+   "hic_name": "Heras, Ricardo HIC Solar PRJ-245.pdf",
    "outside": false
   },
   {
@@ -395,6 +429,8 @@
    "jobType": "PV + JB Warranty + HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/exzjwd7630b67236a4da594f46f86af99861f",
+   "hic_name": "Puschett, Mitch HIC 1980 (Cash).pdf",
    "outside": false
   },
   {
@@ -417,6 +453,8 @@
    "jobType": "R&R",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/03xei2f3f5f006b644ed39917fb428fb98aa8",
+   "hic_name": "Chavez, Ruben HIC R&R (Cash).pdf",
    "outside": false
   },
   {
@@ -439,6 +477,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/12cja9c112393d7a447de929b7d7b4a46c2e4",
    "one_line_name": "One Line Valdez Ivan.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/bwt978241b58b8d24409fbc9fa82614d147cc",
+   "hic_name": "Valdez, Ivan HIC 11060 (Special).pdf",
    "outside": false
   },
   {
@@ -461,6 +501,8 @@
    "jobType": "ESS",
    "one_line_url": "https://workdrive.zoho.com/file/85tpo448d02d9c2ff43418bc50d3e1c3af3af",
    "one_line_name": "One Line San Jose Mayedel.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/9rai3f2ef05d02e82474987121f5bd8623277",
+   "hic_name": "San Jose, Mayedel HIC BATT (Cash).pdf",
    "outside": false
   },
   {
@@ -483,6 +525,8 @@
    "jobType": "ESS",
    "one_line_url": "https://workdrive.zoho.com/file/w36hh7ebbe188498c4954800296ba3b0d3194",
    "one_line_name": "One Line Pridemore Robb.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/pqp6t244e1b94eb9b40c7b4d2096249b7f48b",
+   "hic_name": "Pridemore, Robb HIC BATT (Cash).pdf",
    "outside": false
   },
   {
@@ -505,6 +549,8 @@
    "jobType": "S. I. Solar + PV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/uzwko14c5d007d1674fa19cf8b65dcda5c0f6",
+   "hic_name": "Miller, George HIC 19360 (Cash).pdf",
    "outside": false
   },
   {
@@ -527,6 +573,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/l20izbf4bb6b5652c4b3480a2fcb4cfb0e605",
    "one_line_name": "Oneline & Sitemap Favela Jose.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/uzwko01d8204727944c3f81ce8b17ed188125",
+   "hic_name": "NM Children First HIC 26070 (Cash).pdf",
    "outside": false
   },
   {
@@ -549,6 +597,8 @@
    "jobType": "PV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qc2lidf3ea932aed74401ad70e7f6f4d37e2e",
+   "hic_name": "Zaragoza, Manuel HIC 2370 (Cash).pdf",
    "outside": false
   },
   {
@@ -571,6 +621,8 @@
    "jobType": "ESS",
    "one_line_url": "https://workdrive.zoho.com/file/375i327e8d86e9c4b42239bcd77e271e586e0",
    "one_line_name": "Oneline & Sitemap Coll.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/biu94d90d7a7df60542a681e2315440c96ea5",
+   "hic_name": "Coll, Elizabeth HIC BATT (Cash).pdf",
    "outside": false
   },
   {
@@ -593,6 +645,8 @@
    "jobType": "MPU + PV",
    "one_line_url": "https://workdrive.zoho.com/file/sh3wrc395f62657904434a3d7b09eb3566383",
    "one_line_name": "Olivares One Line & Site Map.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/qvayl7f3df7a8c20e45e5994ab299dc6cd28d",
+   "hic_name": "Olivares Concert HIC.pdf",
    "outside": false
   },
   {
@@ -615,6 +669,8 @@
    "jobType": "MPU",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -637,6 +693,8 @@
    "jobType": "EV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/isbgh4f032f70d35b43f6a7bdf296b14bbc42",
+   "hic_name": "Morlan, William HIC EV (Cash).pdf",
    "outside": false
   },
   {
@@ -659,6 +717,8 @@
    "jobType": "z. Other (Include in Notes)",
    "one_line_url": "https://workdrive.zoho.com/file/bcjyqb92d2a13f25c4de2bdb888b2410c92ca",
    "one_line_name": "One Line Kiomi Green.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -681,6 +741,8 @@
    "jobType": "R&R + z. Other (Include in Notes)",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -703,6 +765,8 @@
    "jobType": "PV + HVAC",
    "one_line_url": "https://workdrive.zoho.com/file/wmvrq5f0525500f2f426393b5a0cd45d15a89",
    "one_line_name": "Aguirre One Line & Site Map.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/vk0ri700827a9c2894524813349e1aad21b5a",
+   "hic_name": "Aguirre, Monica HIC 8360 (Concert-Propel).pdf",
    "outside": false
   },
   {
@@ -725,6 +789,8 @@
    "jobType": "HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/p8q2y3c13697803294a50ade01e52929e9c96",
+   "hic_name": "Good Samaritan Tower 2 HIC HVAC (Cash).pdf",
    "outside": false
   },
   {
@@ -747,6 +813,8 @@
    "jobType": "R&R + z. Other (Include in Notes)",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -769,6 +837,8 @@
    "jobType": "PV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -791,6 +861,8 @@
    "jobType": "EV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/plj0f483cff22171c424491c411197ada26f2",
+   "hic_name": "ASFAW LLC HIC EV (Cash).pdf",
    "outside": false
   },
   {
@@ -813,6 +885,8 @@
    "jobType": "EV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/86wzi37927d11a3c04013999579b4e30d07f4",
+   "hic_name": "Umeh, Randle HIC EV (Cash).pdf",
    "outside": false
   },
   {
@@ -835,6 +909,8 @@
    "jobType": "R&R",
    "one_line_url": "https://workdrive.zoho.com/file/h25js0a1d540c14c349aca39fcd618d9ac1d9",
    "one_line_name": "One Line & Site Map Mark Marvin.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/nh7gj74c1d550397544118f2095c2e7eb0054",
+   "hic_name": "Marvin, Mark HIC R&R (Cash).pdf",
    "outside": false
   },
   {
@@ -857,6 +933,8 @@
    "jobType": "EV + PV",
    "one_line_url": "https://workdrive.zoho.com/file/egz2z545d5231357e477d99fe35a3cdb7a40c",
    "one_line_name": "One Line Danforth Matthew.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/9yrgo78bf5421680d4261abe90f2bb35f5e88",
+   "hic_name": "Danforth, Matthew New HIC 2430 Cash).pdf",
    "outside": false
   },
   {
@@ -879,6 +957,8 @@
    "jobType": "PV + ESS + S.I. Total + z. Other (Include in Notes)",
    "one_line_url": "https://workdrive.zoho.com/file/12g2ree8c280607b24c028f168f02d6a3bd47",
    "one_line_name": "One Line Sculthorpe.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/k26ra0d2594a2379a4f8aba62dd06c7ad5032",
+   "hic_name": "Sculthorpe, Douglas HIC 6715 (Cash).pdf",
    "outside": false
   },
   {
@@ -901,6 +981,8 @@
    "jobType": "PV + ESS",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -923,6 +1005,8 @@
    "jobType": "ESS",
    "one_line_url": "https://workdrive.zoho.com/file/cxejc6c53037b0a0e457eb434b7e91cabe11e",
    "one_line_name": "One Line Completed PE Stamped Plans_Jesus Salgado 11.24.26.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/4xendc9f53bc6d35f49778b0f653ed13d2c79",
+   "hic_name": "Salgado, Jesus HIC BATT (Nusenda).pdf",
    "outside": false
   },
   {
@@ -945,6 +1029,8 @@
    "jobType": "S. I. Solar",
    "one_line_url": "https://workdrive.zoho.com/file/0eynfabe4fb7310bf4e3384e1f20886d808b8",
    "one_line_name": "Martinez Nancy One Line.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/4xendebbd30ca89e5414ba1930533ebc4e1c8",
+   "hic_name": "Martinez, Nancy HIC 10120 (ConcertPropel).pdf",
    "outside": false
   },
   {
@@ -967,6 +1053,8 @@
    "jobType": "MPU",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -989,6 +1077,8 @@
    "jobType": "PV + R&R",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/49s2jb06b6e39f73c4b82aa2bf91572fb8056",
+   "hic_name": "Kroeger, Rodney HIC 8910 (Cash).pdf",
    "outside": false
   },
   {
@@ -1011,6 +1101,8 @@
    "jobType": "PV",
    "one_line_url": "https://workdrive.zoho.com/file/jy7jqb8c629c754f245e0b465e3cd6512626a",
    "one_line_name": "One Line David Stout Grant Ave.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1033,6 +1125,8 @@
    "jobType": "R&R",
    "one_line_url": "https://workdrive.zoho.com/file/s1nqr193982cfd9034c51a52deec6d3104fb7",
    "one_line_name": "One Line Alejandro Pariente (Google Drive 2019).url.url",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1055,6 +1149,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/9gzc2749826b89c5e4e84987539f21ac7104a",
    "one_line_name": "One Line Diaz Steven.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/nkf75197db3b05c0849ea995e788cffeb7b9f",
+   "hic_name": "Diaz, Steven HIC 7560 (Credit Human).pdf",
    "outside": false
   },
   {
@@ -1077,6 +1173,8 @@
    "jobType": "MPU",
    "one_line_url": "https://workdrive.zoho.com/file/lptnj4ec7ea29572540bc9e44f50efe5af0cc",
    "one_line_name": "One Line Holdridge Richard.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": true
   },
   {
@@ -1099,6 +1197,8 @@
    "jobType": "MPU + PV + ESS + S.I. Total",
    "one_line_url": "https://workdrive.zoho.com/file/6xj5u836fbe14134f4ad7a8a11df090fef294",
    "one_line_name": "One Line Clement Christopher.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/wif789b5e96a9dc354726a3c4fd6b52331217",
+   "hic_name": "Clement, Christopher HIC 5880 (Nusenda).pdf",
    "outside": false
   },
   {
@@ -1121,6 +1221,8 @@
    "jobType": "JB Warranty + HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/wif781f79fd21ee0d4115a8e1db59907aabac",
+   "hic_name": "Clement, Christopher HIC HVAC (Cash).pdf",
    "outside": false
   },
   {
@@ -1143,6 +1245,8 @@
    "jobType": "MPU + ESS + S. I. Batt",
    "one_line_url": "https://workdrive.zoho.com/file/cxejcf5e600351e6a496da05561f8a6082459",
    "one_line_name": "One Line Completed PE Stamped Plans_Andrew Pike 11.24.26.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/3m7lubc40aef63ed1480694cfa0a52affd6aa",
+   "hic_name": "Pike, Andrew HIC BATT (Cash).pdf",
    "outside": true
   },
   {
@@ -1165,6 +1269,8 @@
    "jobType": "HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/7kp1e5b25e6e3f65e4af0ba4a1b7d7dac29a0",
+   "hic_name": "CDK66 Entrerprises HIC HVAC (Cash).pdf",
    "outside": false
   },
   {
@@ -1187,6 +1293,8 @@
    "jobType": "S. I. Solar + PV + HVAC",
    "one_line_url": "https://workdrive.zoho.com/file/wlmsxce4e8b5c766a42609a17f247ef9908eb",
    "one_line_name": "Welsh Susan One Line.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/jmdh63028bc19dfc24a41a1a9e94301698a44",
+   "hic_name": "Welsh, Susan HIC 6160 (Concert-Propel).pdf",
    "outside": false
   },
   {
@@ -1209,6 +1317,8 @@
    "jobType": "S. I. Solar + PV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1231,6 +1341,8 @@
    "jobType": "S. I. Solar + PV + HVAC",
    "one_line_url": "https://workdrive.zoho.com/file/jc45na8d078ca389344e18e30da55a3015fb6",
    "one_line_name": "One Line Marquez Luis.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/r06kp7e2c45b08262466caa0bd08158402ad8",
+   "hic_name": "Marquez, Luis HIC 7480 (Concert-Propel).pdf",
    "outside": false
   },
   {
@@ -1253,6 +1365,8 @@
    "jobType": "PV + ESS + S.I. Total + z. Other (Include in Notes)",
    "one_line_url": "https://workdrive.zoho.com/file/4e76h5d8d280b0c6346238c612e0e8b364408",
    "one_line_name": "One Line McCorkhill Jeff.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/tdro0a3f119ea3ec946fdbf27576cb4082f86",
+   "hic_name": "McCorkhill, Jeff HIC 14220 (Nusenda).pdf",
    "outside": false
   },
   {
@@ -1275,6 +1389,8 @@
    "jobType": "EV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/ojth583fe3fae232342ed9e3a7df42bc24965",
    "one_line_name": "One Line Ortiz Ramon.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/su2r4dda5c26d66134d13a33b98079887d98e",
+   "hic_name": "Ortiz, Ramon HIC BATT (Nusenda).pdf",
    "outside": false
   },
   {
@@ -1297,6 +1413,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/c8m7r268f0bcff108450b933165369327a9fa",
    "one_line_name": "Dominguez Oscar One Line.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/pqe207be3952c0b0a4accbec2aac5aaeac008",
+   "hic_name": "Dominguez, Oscar HIC 15400 (Concert-Propel).pdf",
    "outside": false
   },
   {
@@ -1319,6 +1437,8 @@
    "jobType": "MPU + HVAC + z. Other (Include in Notes)",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/s2pzt2af64a01ce514b7ab7834e51c108b1d0",
+   "hic_name": "Rangel, Carlos HIC HVAC (Cash).pdf",
    "outside": false
   },
   {
@@ -1341,6 +1461,8 @@
    "jobType": "ESS + z. Other (Include in Notes)",
    "one_line_url": "https://workdrive.zoho.com/file/fl5i20225fcff39d14e8e82c9383a9c910dd9",
    "one_line_name": "One Line Garcia Pablo.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/rzv8i7b17134488dd4b7e894585a98313ef9a",
+   "hic_name": "Garcia, Pablo HIC BATT (Cash).pdf",
    "outside": false
   },
   {
@@ -1363,6 +1485,8 @@
    "jobType": "PV + ESS + Undersink RO + z. Other (Include in Notes)",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": true
   },
   {
@@ -1385,6 +1509,8 @@
    "jobType": "ESS",
    "one_line_url": "https://workdrive.zoho.com/file/c8m7r1d4c8a2d112f43dda460353c7d6c398e",
    "one_line_name": "One Line Diaz Chris 14577.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/aofp7bcba72e5c58a42b29e847617df8eb6ab",
+   "hic_name": "Diaz, Chris HIC BATT (Nusenda).pdf",
    "outside": false
   },
   {
@@ -1407,6 +1533,8 @@
    "jobType": "MPU + PV",
    "one_line_url": "https://workdrive.zoho.com/file/7xc3r0529a362be4f4ef6b6f15943af7844a3",
    "one_line_name": "Ismael One line & Site Map.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/jx5di19e87761a0c94532b2454eae3958a2c7",
+   "hic_name": "Rodriguez, Ismael HIC 14960 (ConcertPropel).pdf",
    "outside": false
   },
   {
@@ -1429,6 +1557,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/h34lo5575267994634064bc596542dcec5413",
    "one_line_name": "One Line Gerard Montrose 2026-08-14.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1451,6 +1581,8 @@
    "jobType": "MPU + HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1473,6 +1605,8 @@
    "jobType": "z. Other (Include in Notes)",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1495,6 +1629,8 @@
    "jobType": "Electrical Work",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1517,6 +1653,8 @@
    "jobType": "PV",
    "one_line_url": "https://workdrive.zoho.com/file/b9qzj7add67b1ea1142dfbe26c783547426c6",
    "one_line_name": "One Line Laltrelli.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1539,6 +1677,8 @@
    "jobType": "EV + Electrical Work",
    "one_line_url": "https://workdrive.zoho.com/file/rw0b1ec941ba18f1241dcb86fdfcd239cbc94",
    "one_line_name": "One Line EV CP6000 Young Park (1).pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1561,6 +1701,8 @@
    "jobType": "EV",
    "one_line_url": "https://workdrive.zoho.com/file/rw0b1e8fa4bbdd4234d788c2f315184c043c5",
    "one_line_name": "One Line EV CP6000 Natatorium (1).pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1583,6 +1725,8 @@
    "jobType": "EV + Electrical Work",
    "one_line_url": "https://workdrive.zoho.com/file/uc0e6fb8c8b18715d4345a6e2eab3bef69184",
    "one_line_name": "One Line EV CP6000 Hadley Park.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1605,6 +1749,8 @@
    "jobType": "ESS",
    "one_line_url": "https://workdrive.zoho.com/file/3m7luc4f3688aa0634a70979a492d5f9695b5",
    "one_line_name": "Oneline & Sitemap Branfield Katherine.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1627,6 +1773,8 @@
    "jobType": "PV",
    "one_line_url": "https://workdrive.zoho.com/file/b9qzjcce221d2ed97448f8ef78e878c29fd84",
    "one_line_name": "One Line Rico Sergio Expansion.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1649,6 +1797,8 @@
    "jobType": "MPU + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/7a6q91220cb49d7a542faa3c1a9e4c0033fa6",
    "one_line_name": "One Line Wurm Charles - Battery Addition EPE.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1671,6 +1821,8 @@
    "jobType": "MPU + HVAC",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/fzb9y03f6b5f3629b4bf5b2c46972b7bbb1d7",
+   "hic_name": "Fernandez, Pablo HIC HVAC (Soarion).pdf",
    "outside": false
   },
   {
@@ -1693,6 +1845,8 @@
    "jobType": "EV",
    "one_line_url": null,
    "one_line_name": null,
+   "hic_url": null,
+   "hic_name": null,
    "outside": true
   },
   {
@@ -1715,6 +1869,8 @@
    "jobType": "EV + PV + ESS + HVAC + z. Other (Include in Notes)",
    "one_line_url": "https://workdrive.zoho.com/file/oshtd63acb2725dec49a390bc8442fa4e86aa",
    "one_line_name": "One Line Winton Parade.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1737,6 +1893,8 @@
    "jobType": "PV + HVAC",
    "one_line_url": "https://workdrive.zoho.com/file/86wzi13e45ebc8b2943099519fca03005b577",
    "one_line_name": "One Line Norris Cecillia.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/8uwd5b5cdb7580a654d929026bc22c88d4a82",
+   "hic_name": "Norris, Cecelia HIC 5530 (Cash).pdf",
    "outside": false
   },
   {
@@ -1759,6 +1917,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/rgxiy0553a35106144ad3b5ebbf5a7164c819",
    "one_line_name": "One Line Burson V16 + Expansion - Stamped.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/b9qzjb5eb5c9fa8f7427dacdc5a328f3db6f9",
+   "hic_name": "Burson, Lloyd HIC 2430 (Cash).pdf",
    "outside": false
   },
   {
@@ -1781,6 +1941,8 @@
    "jobType": "MPU + PV",
    "one_line_url": "https://workdrive.zoho.com/file/wfbx193a2465da532409eb9a16f6b425efb39",
    "one_line_name": "20260818A-One Line Page Davis Stephen.pdf",
+   "hic_url": "https://workdrive.zoho.com/file/wfbx1b6d868576fae4e60ae7053a6542fe5d5",
+   "hic_name": "Davis, Stephen HIC 9720 (Nusenda).pdf",
    "outside": false
   },
   {
@@ -1803,6 +1965,8 @@
    "jobType": "PV",
    "one_line_url": "https://workdrive.zoho.com/file/lh3a89130b005112244b190a852f6b95ad23d",
    "one_line_name": "Stamped One Line & Site Map Plans.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1825,6 +1989,8 @@
    "jobType": "PV + z. Other (Include in Notes)",
    "one_line_url": "https://workdrive.zoho.com/file/ve7qmcbfc82032cf9414497fcf400a073c50d",
    "one_line_name": "One Line Lowitzer Michael.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1847,6 +2013,8 @@
    "jobType": "MPU + PV",
    "one_line_url": "https://workdrive.zoho.com/file/fmclxd89aee94032a491c8d9f8b8e9a5d479e",
    "one_line_name": "One Line Jeddery Jose.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1869,6 +2037,8 @@
    "jobType": "MPU + ESS + HVAC",
    "one_line_url": "https://workdrive.zoho.com/file/8uwd5052c9ea8902b44fba86eb8109cfe9185",
    "one_line_name": "One Line Shepard Del 18-09-2026 23:26:27:896.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1891,6 +2061,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/rpq7380d452c8d1dc4989821ca52f107fedc4",
    "one_line_name": "One Line Telles David Addition 18-09-2026 23:41:40:371.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1913,6 +2085,8 @@
    "jobType": "PV",
    "one_line_url": "https://workdrive.zoho.com/file/hrnfi988336e384394704a2c46d3691ba0458",
    "one_line_name": "One Line Mireles Gerardo Stamped.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1935,6 +2109,8 @@
    "jobType": "ESS + Water Filter",
    "one_line_url": "https://workdrive.zoho.com/file/jpdqi176d4f635c514222b3d71abb6a488b12",
    "one_line_name": "One Line Verlander John 16-09-2026 11:56:16:112.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   }
  ]

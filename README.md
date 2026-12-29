@@ -12,6 +12,26 @@ Project popups show a purple **One Line** button (bottom row, right edge, opposi
 - Pick rule when a folder has several one-line files: stamped first, then newer; PDF over `.url` / `.vsd`; same modified time -> larger file.
 - `build_data.py` merges `one_line_url` and `one_line_name` (the filename, shown as the button tooltip) into each project. If `workdrive_onelines.json` is missing, it keeps the values already in `projects.json`.
 
+## HIC links (Zoho WorkDrive)
+Project popups show a teal **HIC** button directly under the purple **One Line** button, on the same row as **FSM WO**, only when the project has `hic_url` in `projects.json` **and** its Zoho status is `09. WO In Progress` or an earlier numbered stage (`00`–`09`). Later stages keep the link in the data but do not show the button, so a project that moves back into scope shows it again. There is no HIC marker badge, list pill, legend entry, or filter.
+- `workdrive_hics.json` maps each PRJ key to its chosen HIC file: `{url, filename, file_id, updated_at, folder, candidates}`, plus `ambiguous` and `missing` lists. It is built by `build_hics.py` from the **same** WorkDrive folder scan used for One Line links.
+- `python3 build_hics.py <scan.json>` rewrites the file. Add `--merge` to update only the PRJ keys in the scan and keep the rest.
+- A candidate is a PDF in the project's own WorkDrive folder (subfolders included) whose name contains `HIC` as a word, e.g. `Garcia, Pablo HIC BATT (Cash).pdf`. Files marked OLD / do not use, completion certificates, and report cards are ignored.
+- One candidate is chosen. Several candidates are left unlinked and listed under `ambiguous` unless `workdrive_hic_overrides.json` names the reviewed file. An override can also `skip` a project whose folder copy is superseded.
+- Links are always the ordinary file URL `https://workdrive.zoho.com/file/<id>`, which requires a Zoho sign-in. Never use an external/public share link, and never commit contract PDFs.
+- `build_data.py` merges `hic_url` and `hic_name` (the filename, shown as the button tooltip) into each project. If `workdrive_hics.json` is missing, it keeps the values already in `projects.json`.
+
+### Keeping HIC links current (same run as the One Line refresh)
+The regular data refresh already scans the WorkDrive project folders into `scan.json` and runs `build_onelines.py` on it. That One Line step does **not** write HIC links. After the scan is saved, also run:
+
+```bash
+cd /workspace/ssl-map
+python3 build_hics.py --merge <scan.json>
+python3 build_data.py <zoho_list_dump>
+```
+
+Use `--merge` so projects that are not open (and therefore not in the scan) keep their stored link. Review any `ambiguous` lines the script prints. Do not link a file that is not in that project's own folder.
+
 ## BASE Service layer (Base Power BOS tickets)
 Separate from the Zoho Projects data so a `build_data.py` refresh never touches it.
 - `base_tickets_input.json` — the open BOS tickets. Replace it from the BOS *Created* and *Scheduled* lists + 2026 Job Numbers BASE Service tab. `customer` must be first and last name; prefer the FSM work-order contact if the sheet is abbreviated or disagrees (e.g. sheet "DevMoor" vs FSM "Roger De Moor"). Optional `companycam` is an `https://app.companycam.com/projects/<id>` URL; keep it when refreshing the list, and only add or change it on a confident CompanyCam match of customer name **and** street address (skip if unsure).
