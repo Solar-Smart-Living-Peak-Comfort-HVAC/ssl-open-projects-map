@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:04:23-0700",
+ "generated": "2026-12-29T07:27:21-0700",
  "as_of": "2026-12-29",
  "tickets": [
   {
@@ -71,21 +71,21 @@
    "scheduled_for": "2026-12-29",
    "schedule_sync": "Scheduled 12/22 Luke Perea + Brian Valenzuela 1\u20133 PM",
    "svc_job": "26001289SVC",
-   "wo": "26WO-2843",
+   "wo": "26WO-2869",
    "lat": 31.851566552771,
    "lng": -106.572094315818,
    "geocode": "census",
    "matched_address": "7780 WATERHOUSE DR, EL PASO, TX, 79912",
-   "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004425013",
+   "appointment": "AP-3337 \u00b7 (Brian Valenzuela \u00b7 Tue 12/29 08:00 AM MST \u2013 10:00 AM MST (Dispatched)",
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004454185",
    "schedule": {
     "scheduled": true,
     "date": "2026-12-29",
     "date_label": "Tue 12/29",
-    "tech": null,
-    "window": null,
-    "label": "Scheduled Tue 12/29",
-    "source": "bos"
+    "tech": "(Brian Valenzuela",
+    "window": "8:00 AM \u2013 10:00 AM MST",
+    "label": "Scheduled Tue 12/29 \u00b7 (Brian Valenzuela \u00b7 8:00 AM \u2013 10:00 AM MST",
+    "source": "fsm"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-ntz",
    "companycam": null
