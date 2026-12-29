@@ -172,5 +172,23 @@
   -106.5458843,
   "nominatim",
   "6841, Canyon View Lane, West Side, El Paso, El Paso County, Texas, 79912, United States"
+ ],
+ "504 Queretaro Dr, El Paso, TX": [
+  31.847070958917,
+  -106.549722830709,
+  "census",
+  "504 QUERETARO DR, EL PASO, TX, 79912"
+ ],
+ "6613 Tarascas Dr, El Paso, TX": [
+  31.849489653418,
+  -106.538837963656,
+  "census",
+  "6613 TARASCAS DR, EL PASO, TX, 79912"
+ ],
+ "7224 Orizaba Ave, El Paso, TX": [
+  31.845793818241,
+  -106.55592251044,
+  "census",
+  "7224 ORIZABA AVE, EL PASO, TX, 79912"
  ]
 }

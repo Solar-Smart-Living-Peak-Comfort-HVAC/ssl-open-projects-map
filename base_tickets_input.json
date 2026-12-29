@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "tickets": [
     {
       "key": "deps-gpk",
@@ -24,7 +24,8 @@
       "state": "Created",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001224SVC",
-      "wo": "26WO-2777"
+      "wo": "26WO-2777",
+      "companycam": "https://app.companycam.com/projects/120305526"
     },
     {
       "key": "deps-ntz",
@@ -81,7 +82,9 @@
       "title": "Gateway or Telemetry Offline, Previous Ticket Failure - Other",
       "priority": "High",
       "due": "2027-01-11",
-      "state": "Created"
+      "state": "Created",
+      "svc_job": "26001363SVC",
+      "wo": "26WO-2917"
     },
     {
       "key": "deps-pdq",
@@ -98,7 +101,7 @@
       "key": "deps-pe8",
       "customer": "Carl Trominski",
       "address": "701 Dulce Tierra Dr, El Paso, TX",
-      "title": "BM Temperature Sensor Failure (no faults/warnings, BM standby, Protect 507, BM Warn 1016/1040, Fault 700.0)",
+      "title": "BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
       "priority": "Low",
       "due": "2027-01-21",
       "state": "Created",
@@ -110,12 +113,46 @@
       "key": "deps-pe9",
       "customer": "Juan P Cardenas",
       "address": "6841 Canyon View Ln, El Paso, TX",
-      "title": "BM Temperature Sensor Failure (no faults/warnings, BM standby, Protect 507, BM Warn 1016/1040, Fault 700.0)",
+      "title": "BM Temperature Sensor Failure - (No faults or warnings, BM standby, Protect 507, BM Warn 1016, BM Warn 1040, Fault 700.0)",
       "priority": "Low",
       "due": "2027-01-21",
       "state": "Created",
       "svc_job": "26001357SVC",
       "wo": "26WO-2909"
+    },
+    {
+      "key": "deps-phu",
+      "customer": "Vasilios Anaipakos",
+      "address": "504 Queretaro Dr, El Paso, TX",
+      "title": "BM Unable to Resolve Standby",
+      "priority": "High",
+      "due": "2027-01-12",
+      "state": "Created",
+      "svc_job": "26001364SVC",
+      "wo": "26WO-2918"
+    },
+    {
+      "key": "deps-pj1",
+      "customer": "Kushantha Withanage",
+      "address": "6613 Tarascas Dr, El Paso, TX",
+      "title": "BM Communication Failure - (BM Warn 500.0, Warn 500.1: CAN Parallel Failure, BM Error 411.5, BM Protect 500.3, PM Error 411.5, BM Protect 410.2, BM Protect 411.1)",
+      "priority": "High",
+      "due": "2027-01-12",
+      "state": "Created",
+      "svc_job": "26001365SVC",
+      "wo": "26WO-2919"
+    },
+    {
+      "key": "deps-pj6",
+      "customer": "Miguel Chrisman",
+      "address": "7224 Orizaba Ave, El Paso, TX",
+      "title": "Gateway or Telemetry Offline",
+      "priority": "High",
+      "due": "2027-01-12",
+      "state": "Created",
+      "svc_job": "26001366SVC",
+      "wo": "26WO-2920",
+      "companycam": "https://app.companycam.com/projects/117697702"
     }
   ]
 }
