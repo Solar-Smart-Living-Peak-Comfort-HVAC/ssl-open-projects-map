@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "tickets": [
     {
       "key": "deps-gpk",
@@ -26,19 +26,6 @@
       "svc_job": "26001224SVC",
       "wo": "26WO-2777",
       "companycam": "https://app.companycam.com/projects/120305526"
-    },
-    {
-      "key": "deps-ntz",
-      "customer": "Luz Candia",
-      "address": "7780 Waterhouse Dr, El Paso, TX",
-      "title": "PM Hardware Failure - Short Circuit (PM Error 506.2 AND/OR 506.3), Inverter Issues (Follow Inverter Standby)",
-      "priority": "High",
-      "due": "2026-12-29",
-      "state": "Scheduled",
-      "scheduled_for": "2026-12-29",
-      "schedule_sync": "Scheduled 12/22 Luke Perea + Brian Valenzuela 1\u20133 PM",
-      "svc_job": "26001289SVC",
-      "wo": "26WO-2869"
     },
     {
       "key": "deps-p9d",
@@ -153,6 +140,17 @@
       "svc_job": "26001366SVC",
       "wo": "26WO-2920",
       "companycam": "https://app.companycam.com/projects/117697702"
+    },
+    {
+      "key": "deps-pmr",
+      "customer": "Tom Wasiewicz",
+      "address": "1008 Calle Parque Dr, El Paso, TX",
+      "title": "Gateway or Telemetry Offline, BM Offline",
+      "priority": "High",
+      "due": "2027-01-13",
+      "state": "Created",
+      "svc_job": "26001370SVC",
+      "wo": "26WO-2927"
     }
   ]
 }

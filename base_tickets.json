@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T06:53:08-0700",
- "as_of": "2026-12-29",
+ "generated": "2026-12-30T06:59:38-0700",
+ "as_of": "2026-12-30",
  "tickets": [
   {
    "key": "deps-gpk",
@@ -59,36 +59,6 @@
     "source": null
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-ma6"
-  },
-  {
-   "key": "deps-ntz",
-   "customer": "Luz Candia",
-   "address": "7780 Waterhouse Dr, El Paso, TX",
-   "title": "PM Hardware Failure - Short Circuit (PM Error 506.2 AND/OR 506.3), Inverter Issues (Follow Inverter Standby)",
-   "priority": "High",
-   "due": "2026-12-29",
-   "state": "Scheduled",
-   "scheduled_for": "2026-12-29",
-   "schedule_sync": "Scheduled 12/22 Luke Perea + Brian Valenzuela 1\u20133 PM",
-   "svc_job": "26001289SVC",
-   "wo": "26WO-2869",
-   "lat": 31.851566552771,
-   "lng": -106.572094315818,
-   "geocode": "census",
-   "matched_address": "7780 WATERHOUSE DR, EL PASO, TX, 79912",
-   "appointment": null,
-   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004454185",
-   "schedule": {
-    "scheduled": true,
-    "date": "2026-12-29",
-    "date_label": "Tue 12/29",
-    "tech": null,
-    "window": null,
-    "label": "Scheduled Tue 12/29",
-    "source": "bos"
-   },
-   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-ntz",
-   "companycam": null
   },
   {
    "key": "deps-p9d",
@@ -369,6 +339,34 @@
     "source": null
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-pj6"
+  },
+  {
+   "key": "deps-pmr",
+   "customer": "Tom Wasiewicz",
+   "address": "1008 Calle Parque Dr, El Paso, TX",
+   "title": "Gateway or Telemetry Offline, BM Offline",
+   "priority": "High",
+   "due": "2027-01-13",
+   "state": "Created",
+   "svc_job": "26001370SVC",
+   "wo": "26WO-2927",
+   "lat": 31.862914656314,
+   "lng": -106.533134476345,
+   "geocode": "census",
+   "matched_address": "1008 CALLE PARQUE DR, EL PASO, TX, 79912",
+   "appointment": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004508214",
+   "schedule": {
+    "scheduled": false,
+    "date": null,
+    "date_label": null,
+    "tech": null,
+    "window": null,
+    "label": "Unscheduled",
+    "source": null
+   },
+   "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-pmr",
+   "companycam": null
   }
  ],
  "geocode_failures": []

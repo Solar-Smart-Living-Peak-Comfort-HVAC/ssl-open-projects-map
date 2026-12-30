@@ -190,5 +190,11 @@
   -106.55592251044,
   "census",
   "7224 ORIZABA AVE, EL PASO, TX, 79912"
+ ],
+ "1008 Calle Parque Dr, El Paso, TX": [
+  31.862914656314,
+  -106.533134476345,
+  "census",
+  "1008 CALLE PARQUE DR, EL PASO, TX, 79912"
  ]
 }
