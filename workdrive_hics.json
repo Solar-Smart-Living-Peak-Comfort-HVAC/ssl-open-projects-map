@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:53:55-07:00",
+ "generated": "2026-12-30T06:52:31-07:00",
  "source": "Zoho WorkDrive project folders (team folders + Zoho Projects workspace Attachments folders)",
  "pick_rule": "PDF with HIC in the name; ignore OLD / completion certificate / report card; one candidate -> chosen; several -> override or ambiguous",
  "projects": {
@@ -397,6 +397,14 @@
    "folder": "PRJ-133 Rodriguez, Ismael",
    "candidates": 1
   },
+  "PRJ-111": {
+   "url": "https://workdrive.zoho.com/file/pl8jxefd1338a5a174a6481a97ca5c0812c5e",
+   "filename": "Laltrelli, Alfred HIC 15410 (Cash).pdf",
+   "file_id": "pl8jxefd1338a5a174a6481a97ca5c0812c5e",
+   "updated_at": "Aug 5, 7:09 PM",
+   "folder": "PRJ-111 Laltrelli, Alfred",
+   "candidates": 1
+  },
   "PRJ-95": {
    "url": "https://workdrive.zoho.com/file/fzb9y03f6b5f3629b4bf5b2c46972b7bbb1d7",
    "filename": "Fernandez, Pablo HIC HVAC (Soarion).pdf",
@@ -467,6 +475,7 @@
   }
  },
  "missing": [
+  "PRJ-262",
   "PRJ-259",
   "PRJ-254",
   "PRJ-247",
@@ -483,7 +492,6 @@
   "PRJ-131",
   "PRJ-115",
   "PRJ-114",
-  "PRJ-111",
   "PRJ-110",
   "PRJ-109",
   "PRJ-108",
