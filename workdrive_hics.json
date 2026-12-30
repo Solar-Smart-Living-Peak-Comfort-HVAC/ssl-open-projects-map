@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-30T06:52:31-07:00",
+ "generated": "2026-12-30T14:58:46-07:00",
  "source": "Zoho WorkDrive project folders (team folders + Zoho Projects workspace Attachments folders)",
  "pick_rule": "PDF with HIC in the name; ignore OLD / completion certificate / report card; one candidate -> chosen; several -> override or ambiguous",
  "projects": {
+  "PRJ-264": {
+   "url": "https://workdrive.zoho.com/file/qm6vg037dc5d6993a4d08adf4073cd12ea8bf",
+   "filename": "Jarnagin, Randy HIC Soft Start PRJ-264.pdf",
+   "file_id": "qm6vg037dc5d6993a4d08adf4073cd12ea8bf",
+   "updated_at": "Dec 30, 12:45 PM",
+   "folder": "PRJ-264 Jarnagin, Randy - 7340 Wind Song Drive - 1",
+   "candidates": 1
+  },
+  "PRJ-263": {
+   "url": "https://workdrive.zoho.com/file/bkzrq7d6bd6047bcb4744b4c87e66c271c291",
+   "filename": "Jarnagin, Randy HIC Batt PRJ-263.pdf",
+   "file_id": "bkzrq7d6bd6047bcb4744b4c87e66c271c291",
+   "updated_at": "Dec 30, 12:25 PM",
+   "folder": "PRJ-263 Jarnagin, Randy - 7340 Wind Song Drive - 1",
+   "candidates": 1
+  },
   "PRJ-261": {
    "url": "https://workdrive.zoho.com/file/pq6mx00fe512c19e0458fbd36b9a1a3f6fd56",
    "filename": "Cooper, Jud HIC PV PRJ-261.pdf",
@@ -19,14 +35,6 @@
    "folder": "PRJ-260 Jarnagin, Randy - 7340 Wind Song Drive - 1",
    "candidates": 1
   },
-  "PRJ-258": {
-   "url": "https://workdrive.zoho.com/file/7auksc06374d746e047fb8744d0ed44c00a87",
-   "filename": "Steele, Thad HIC Batt PRJ-258.pdf",
-   "file_id": "7auksc06374d746e047fb8744d0ed44c00a87",
-   "updated_at": "Dec 23, 5:14 PM",
-   "folder": "PRJ-258 Steele, Thad - 1004 Star Ridge Place - 12/",
-   "candidates": 1
-  },
   "PRJ-257": {
    "url": "https://workdrive.zoho.com/file/6vee43b326ce9a8b64f8a8a4680620dcc7f5c",
    "filename": "Barret, Andrae HIC HVAC PRJ-257.pdf",
@@ -35,36 +43,12 @@
    "folder": "PRJ-257 Barret, Andrae - 12441 Nina Pearl Drive - ",
    "candidates": 1
   },
-  "PRJ-256": {
-   "url": "https://workdrive.zoho.com/file/lsgye9e375e2fd52e42839f889d317aeeec60",
-   "filename": "Bernal, Luis HIC PV PRJ-256.pdf",
-   "file_id": "lsgye9e375e2fd52e42839f889d317aeeec60",
-   "updated_at": "Dec 22, 9:22 AM",
-   "folder": "PRJ-256 Bernal, Luis - 695 Codford - 12/11/2026",
-   "candidates": 1
-  },
-  "PRJ-255": {
-   "url": "https://workdrive.zoho.com/file/lsgye63570a7d51e843a980db873f48deabf4",
-   "filename": "Clark, Garrett HIC EV PRJ-255.pdf",
-   "file_id": "lsgye63570a7d51e843a980db873f48deabf4",
-   "updated_at": "Dec 22, 9:22 AM",
-   "folder": "PRJ-255 Clark, Garrett - 396 Coleford Lane - 12/21",
-   "candidates": 1
-  },
   "PRJ-253": {
    "url": "https://workdrive.zoho.com/file/w8myt1607fae0f99e4f1d990294ff7ca98798",
    "filename": "Morales, Ricardo HIC HVAC PRJ-253.pdf",
    "file_id": "w8myt1607fae0f99e4f1d990294ff7ca98798",
    "updated_at": "Dec 21, 8:37 AM",
    "folder": "PRJ-253 Morales, Ricardo - 12720 Tierra Monje Lane",
-   "candidates": 1
-  },
-  "PRJ-252": {
-   "url": "https://workdrive.zoho.com/file/w8mytb7e317a9c5134e6fb29c411c724afbcf",
-   "filename": "Morales, Ricardo HIC PV PRJ-252.pdf",
-   "file_id": "w8mytb7e317a9c5134e6fb29c411c724afbcf",
-   "updated_at": "Dec 21, 8:07 AM",
-   "folder": "PRJ-252 Morales, Ricardo - 12720 Tierra Monje Lane",
    "candidates": 1
   },
   "PRJ-251": {
@@ -292,6 +276,14 @@
    "folder": "PRJ-187 Diaz, Steven",
    "candidates": 1
   },
+  "PRJ-185": {
+   "url": "https://workdrive.zoho.com/file/qm6vgdcf6be2e7be4472385e54d3929e90b15",
+   "filename": "PRJ-185__Holdridge, Richard HIC BATT (Cash).pdf",
+   "file_id": "qm6vgdcf6be2e7be4472385e54d3929e90b15",
+   "updated_at": "Dec 30, 11:52 AM",
+   "folder": "PRJ-185 Holdridge, Richard",
+   "candidates": 1
+  },
   "PRJ-183": {
    "url": "https://workdrive.zoho.com/file/wif789b5e96a9dc354726a3c4fd6b52331217",
    "filename": "Clement, Christopher HIC 5880 (Nusenda).pdf",
@@ -397,12 +389,60 @@
    "folder": "PRJ-133 Rodriguez, Ismael",
    "candidates": 1
   },
+  "PRJ-131": {
+   "url": "https://workdrive.zoho.com/file/qm6vgd4010a4369c44ac6a75acc0dee80b139",
+   "filename": "PRJ-131__Montrose, Gerard HIC 7980 (Cash).pdf",
+   "file_id": "qm6vgd4010a4369c44ac6a75acc0dee80b139",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-131 Montrose, Gerard",
+   "candidates": 1
+  },
   "PRJ-111": {
    "url": "https://workdrive.zoho.com/file/pl8jxefd1338a5a174a6481a97ca5c0812c5e",
    "filename": "Laltrelli, Alfred HIC 15410 (Cash).pdf",
    "file_id": "pl8jxefd1338a5a174a6481a97ca5c0812c5e",
    "updated_at": "Aug 5, 7:09 PM",
    "folder": "PRJ-111 Laltrelli, Alfred",
+   "candidates": 1
+  },
+  "PRJ-110": {
+   "url": "https://workdrive.zoho.com/file/qm6vg6d9ccb152f964fc4ab4b695d19d8e570",
+   "filename": "PRJ-110__EPE Young Park HIC COMM (EPE PO).pdf",
+   "file_id": "qm6vg6d9ccb152f964fc4ab4b695d19d8e570",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-110 Young Park EV Charger",
+   "candidates": 1
+  },
+  "PRJ-109": {
+   "url": "https://workdrive.zoho.com/file/qm6vga3599232634249c5ab8229ed53ff0c59",
+   "filename": "PRJ-109__EPE LC Natatorium HIC COMM (EPE PO).pdf",
+   "file_id": "qm6vga3599232634249c5ab8229ed53ff0c59",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-109 Las Cruces Natatorium",
+   "candidates": 1
+  },
+  "PRJ-108": {
+   "url": "https://workdrive.zoho.com/file/qm6vg71d2cec7d2244046bdc8cc8439c8bea0",
+   "filename": "PRJ-108__EPE Hadley Ball Park HIC COMM (EPE PO).pdf",
+   "file_id": "qm6vg71d2cec7d2244046bdc8cc8439c8bea0",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-108 EV Chargers Hadley Ball Park",
+   "candidates": 1
+  },
+  "PRJ-100": {
+   "url": "https://workdrive.zoho.com/file/qm6vgf03687405cb54ff68e379796fac1feb7",
+   "filename": "PRJ-100__Branfield, Katherine HIC BATT (Cash).pdf",
+   "file_id": "qm6vgf03687405cb54ff68e379796fac1feb7",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-100 Branfield, Katherine",
+   "candidates": 1
+  },
+  "PRJ-97": {
+   "url": "https://workdrive.zoho.com/file/qm6vg42017811f6dc4aadac3a8ada286c677b",
+   "filename": "PRJ-97__Rico, Sergio HIC 2460 (Cash).pdf",
+   "file_id": "qm6vg42017811f6dc4aadac3a8ada286c677b",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-97 Rico, Sergio",
    "candidates": 1
   },
   "PRJ-95": {
@@ -413,20 +453,20 @@
    "folder": "PRJ-95 Fernandez, Pablo",
    "candidates": 1
   },
+  "PRJ-90": {
+   "url": "https://workdrive.zoho.com/file/qm6vg5a46ecc0d1cc4d1487c7e7fe6aa0a46d",
+   "filename": "PRJ-90__Killough HIC EV (PO).pdf",
+   "file_id": "qm6vg5a46ecc0d1cc4d1487c7e7fe6aa0a46d",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-90 Tractor Supply Ruidoso",
+   "candidates": 1
+  },
   "PRJ-83": {
    "url": "https://workdrive.zoho.com/file/8uwd5b5cdb7580a654d929026bc22c88d4a82",
    "filename": "Norris, Cecelia HIC 5530 (Cash).pdf",
    "file_id": "8uwd5b5cdb7580a654d929026bc22c88d4a82",
    "updated_at": "Aug 18, 11:13 AM",
    "folder": "PRJ-83 Norris, Cecilia",
-   "candidates": 1
-  },
-  "PRJ-82": {
-   "url": "https://workdrive.zoho.com/file/b9qzjb5eb5c9fa8f7427dacdc5a328f3db6f9",
-   "filename": "Burson, Lloyd HIC 2430 (Cash).pdf",
-   "file_id": "b9qzjb5eb5c9fa8f7427dacdc5a328f3db6f9",
-   "updated_at": "Sep 11, 6:32 AM",
-   "folder": "PRJ-82 Burson, Lloyd",
    "candidates": 1
   },
   "PRJ-81": {
@@ -436,9 +476,69 @@
    "updated_at": "Sep 11, 8:26 PM",
    "folder": "PRJ-81 Davis, Stephen",
    "candidates": 1
+  },
+  "PRJ-79": {
+   "url": "https://workdrive.zoho.com/file/qm6vg2a67e5e7784e41268e0775ca03e73b68",
+   "filename": "PRJ-79__Williams, Rashaad HIC 7110 (Credit Human).pdf",
+   "file_id": "qm6vg2a67e5e7784e41268e0775ca03e73b68",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-79 Williams, Rashaad",
+   "candidates": 1
+  },
+  "PRJ-78": {
+   "url": "https://workdrive.zoho.com/file/qm6vga7468b5853ae4022a41bc3efef843e63",
+   "filename": "PRJ-78__Lowitzer, Michael HIC 12250 (Credit Human).pdf",
+   "file_id": "qm6vga7468b5853ae4022a41bc3efef843e63",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-78 Lowitzer, Michael",
+   "candidates": 1
+  },
+  "PRJ-75": {
+   "url": "https://workdrive.zoho.com/file/qm6vgf7452d7c94b64deab35e8106d65713af",
+   "filename": "PRJ-75__Jeddery, Jose HIC 8510 (Nusenda).pdf",
+   "file_id": "qm6vgf7452d7c94b64deab35e8106d65713af",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-75 Jeddery, Jose",
+   "candidates": 1
+  },
+  "PRJ-70": {
+   "url": "https://workdrive.zoho.com/file/qm6vgf3baa077b6d54794bfa10fc708c0b793",
+   "filename": "PRJ-70__Mirales, Gerardo HIC 8690 (Nusenda).pdf",
+   "file_id": "qm6vgf3baa077b6d54794bfa10fc708c0b793",
+   "updated_at": "Dec 30, 11:53 AM",
+   "folder": "PRJ-70 Mireles, Gerardo",
+   "candidates": 1
   }
  },
  "ambiguous": {
+  "PRJ-258": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "Steele, Thad HIC Batt PRJ-258.pdf",
+    "PRJ-258__Steele, Thad HIC Batt PRJ-258.pdf"
+   ]
+  },
+  "PRJ-256": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "Bernal, Luis HIC PV PRJ-256.pdf",
+    "PRJ-256__Bernal, Luis HIC PV PRJ-256.pdf"
+   ]
+  },
+  "PRJ-255": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "Clark, Garrett HIC EV PRJ-255.pdf",
+    "PRJ-255__Clark, Garrett HIC EV PRJ-255.pdf"
+   ]
+  },
+  "PRJ-252": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "Morales, Ricardo HIC PV PRJ-252.pdf",
+    "PRJ-252__Morales, Ricardo HIC PV PRJ-252.pdf"
+   ]
+  },
   "PRJ-176": {
    "reason": "several HIC files; none chosen",
    "candidates": [
@@ -466,9 +566,31 @@
     "Winton POH HIC 4200 (Cash).pdf"
    ]
   },
+  "PRJ-82": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "PRJ-82__Burson, Lloyd HIC BATT (Cash).pdf",
+    "Burson, Lloyd HIC 2430 (Cash).pdf"
+   ]
+  },
+  "PRJ-74": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "PRJ-74__Shepard, Del HIC Battery (Soarion).pdf",
+    "PRJ-74__Shepard, Del HIC HVAC (Cash).pdf"
+   ]
+  },
+  "PRJ-73": {
+   "reason": "several HIC files; none chosen",
+   "candidates": [
+    "PRJ-73__Telles, David HIC BATT (Credit Human).pdf",
+    "PRJ-73__Telles, David HIC 9840 (Nusenda).pdf"
+   ]
+  },
   "PRJ-65": {
    "reason": "several HIC files; none chosen",
    "candidates": [
+    "PRJ-65__Verlander, John HIC Water (Cash).pdf",
     "Verlander, John HIC BATT (Cash) 16-09-2026 11:56:16:112.pdf",
     "Verlander, John HIC BATT (Cash).pdf"
    ]
@@ -488,22 +610,8 @@
   "PRJ-204",
   "PRJ-202",
   "PRJ-201",
-  "PRJ-185",
-  "PRJ-131",
   "PRJ-115",
   "PRJ-114",
-  "PRJ-110",
-  "PRJ-109",
-  "PRJ-108",
-  "PRJ-100",
-  "PRJ-97",
-  "PRJ-96",
-  "PRJ-90",
-  "PRJ-79",
-  "PRJ-78",
-  "PRJ-75",
-  "PRJ-74",
-  "PRJ-73",
-  "PRJ-70"
+  "PRJ-96"
  ]
 }

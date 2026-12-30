@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-30T10:58:58-0700",
+ "generated": "2026-12-30T14:58:47-0700",
  "projects": [
+  {
+   "prj": "PRJ-264",
+   "id": "1521004000002004048",
+   "name": "Jarnagin, Randy - 7340 Wind Song Drive - 12/24/2026",
+   "stage": "08. Dispatched",
+   "color": "#d0a3f6",
+   "group": "HVAC Install",
+   "address": "7340 Wind Song Dr, El Paso, TX 79912",
+   "lat": 31.83888738926182,
+   "lng": -106.55659278854728,
+   "source": "companycam",
+   "phone": "(915) 525-8618",
+   "zoho": "https://projects.zoho.com/portal/sslproject1#project/1521004000002004048/dashboard",
+   "companycam": "https://app.companycam.com/projects/121121850",
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004514067?tab=Service_Appointments",
+   "fsm_wo": "26WO-2946",
+   "podium": null,
+   "jobType": "Soft Starts",
+   "one_line_url": null,
+   "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vg037dc5d6993a4d08adf4073cd12ea8bf",
+   "hic_name": "Jarnagin, Randy HIC Soft Start PRJ-264.pdf",
+   "outside": false
+  },
+  {
+   "prj": "PRJ-263",
+   "id": "1521004000002004013",
+   "name": "Jarnagin, Randy - 7340 Wind Song Drive - 12/29/2026",
+   "stage": "01. New",
+   "color": "#F5EE76",
+   "group": "EE Install",
+   "address": "7340 Wind Song Dr, El Paso, TX 79912",
+   "lat": 31.83888738926182,
+   "lng": -106.55659278854728,
+   "source": "companycam",
+   "phone": "(915) 525-8618",
+   "zoho": "https://projects.zoho.com/portal/sslproject1#project/1521004000002004013/dashboard",
+   "companycam": "https://app.companycam.com/projects/121121850",
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004512249?tab=Service_Appointments",
+   "fsm_wo": "26WO-2945",
+   "podium": null,
+   "jobType": "ESS",
+   "one_line_url": null,
+   "one_line_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/bkzrq7d6bd6047bcb4744b4c87e66c271c291",
+   "hic_name": "Jarnagin, Randy HIC Batt PRJ-263.pdf",
+   "outside": false
+  },
   {
    "prj": "PRJ-262",
    "id": "1521004000001984077",
@@ -53,8 +101,8 @@
    "prj": "PRJ-260",
    "id": "1521004000001984003",
    "name": "Jarnagin, Randy - 7340 Wind Song Drive - 12/24/2026",
-   "stage": "01. New",
-   "color": "#F5EE76",
+   "stage": "08. Dispatched",
+   "color": "#d0a3f6",
    "group": "HVAC Install",
    "address": "7340 Wind Song Dr, El Paso, TX 79912",
    "lat": 31.83888738926182,
@@ -117,8 +165,8 @@
    "jobType": "Electrical Work + ESS + S. I. Batt",
    "one_line_url": null,
    "one_line_name": null,
-   "hic_url": "https://workdrive.zoho.com/file/7auksc06374d746e047fb8744d0ed44c00a87",
-   "hic_name": "Steele, Thad HIC Batt PRJ-258.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -165,8 +213,8 @@
    "jobType": "EV + S. I. Solar + PV",
    "one_line_url": null,
    "one_line_name": null,
-   "hic_url": "https://workdrive.zoho.com/file/lsgye9e375e2fd52e42839f889d317aeeec60",
-   "hic_name": "Bernal, Luis HIC PV PRJ-256.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -189,8 +237,8 @@
    "jobType": "EV",
    "one_line_url": null,
    "one_line_name": null,
-   "hic_url": "https://workdrive.zoho.com/file/lsgye63570a7d51e843a980db873f48deabf4",
-   "hic_name": "Clark, Garrett HIC EV PRJ-255.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -207,8 +255,8 @@
    "phone": "(915) 630-6399",
    "zoho": "https://projects.zoho.com/portal/sslproject1#project/1521004000001911006/dashboard",
    "companycam": "https://app.companycam.com/projects/117750369",
-   "fsm": null,
-   "fsm_wo": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004514224?tab=Service_Appointments",
+   "fsm_wo": "26WO-2947",
    "podium": null,
    "jobType": "Electrical Work",
    "one_line_url": null,
@@ -261,8 +309,8 @@
    "jobType": "S. I. Solar + PV",
    "one_line_url": null,
    "one_line_name": null,
-   "hic_url": "https://workdrive.zoho.com/file/w8mytb7e317a9c5134e6fb29c411c724afbcf",
-   "hic_name": "Morales, Ricardo HIC PV PRJ-252.pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -485,8 +533,8 @@
    "prj": "PRJ-238",
    "id": "1521004000001695003",
    "name": "San Jose, Mayedel - 5725 Valley Laurel St - 11/29/2026",
-   "stage": "04. Ops Review",
-   "color": "#AB7D0C",
+   "stage": "05. Staged",
+   "color": "#98CA3C",
    "group": "EE Install",
    "address": "5725 Valley Laurel St, El Paso, TX 79932",
    "lat": 31.86329854034945,
@@ -1173,8 +1221,8 @@
    "jobType": "MPU",
    "one_line_url": "https://workdrive.zoho.com/file/lptnj4ec7ea29572540bc9e44f50efe5af0cc",
    "one_line_name": "One Line Holdridge Richard.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vgdcf6be2e7be4472385e54d3929e90b15",
+   "hic_name": "PRJ-185__Holdridge, Richard HIC BATT (Cash).pdf",
    "outside": true
   },
   {
@@ -1229,8 +1277,8 @@
    "prj": "PRJ-181",
    "id": "1521004000001017003",
    "name": "Pike , Andrew - 30 Peaceful Valley Road - 09/29/2026",
-   "stage": "03. Utility",
-   "color": "#F5D073",
+   "stage": "04. Ops Review",
+   "color": "#AB7D0C",
    "group": "EE Install",
    "address": "30 Peaceful Valley Rd, Alamogordo, NM 88310",
    "lat": 32.93877687884184,
@@ -1557,8 +1605,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/h34lo5575267994634064bc596542dcec5413",
    "one_line_name": "One Line Gerard Montrose 2026-08-14.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vgd4010a4369c44ac6a75acc0dee80b139",
+   "hic_name": "PRJ-131__Montrose, Gerard HIC 7980 (Cash).pdf",
    "outside": false
   },
   {
@@ -1671,14 +1719,14 @@
    "phone": null,
    "zoho": "https://projects.zoho.com/portal/sslproject1#project/1521004000000462266/dashboard",
    "companycam": "https://app.companycam.com/projects/115419487",
-   "fsm": null,
-   "fsm_wo": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004491063?tab=Service_Appointments",
+   "fsm_wo": "26WO-2905",
    "podium": null,
    "jobType": "EV + Electrical Work",
    "one_line_url": "https://workdrive.zoho.com/file/rw0b1ec941ba18f1241dcb86fdfcd239cbc94",
    "one_line_name": "One Line EV CP6000 Young Park (1).pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vg6d9ccb152f964fc4ab4b695d19d8e570",
+   "hic_name": "PRJ-110__EPE Young Park HIC COMM (EPE PO).pdf",
    "outside": false
   },
   {
@@ -1701,8 +1749,8 @@
    "jobType": "EV",
    "one_line_url": "https://workdrive.zoho.com/file/rw0b1e8fa4bbdd4234d788c2f315184c043c5",
    "one_line_name": "One Line EV CP6000 Natatorium (1).pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vga3599232634249c5ab8229ed53ff0c59",
+   "hic_name": "PRJ-109__EPE LC Natatorium HIC COMM (EPE PO).pdf",
    "outside": false
   },
   {
@@ -1725,8 +1773,8 @@
    "jobType": "EV + Electrical Work",
    "one_line_url": "https://workdrive.zoho.com/file/uc0e6fb8c8b18715d4345a6e2eab3bef69184",
    "one_line_name": "One Line EV CP6000 Hadley Park.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vg71d2cec7d2244046bdc8cc8439c8bea0",
+   "hic_name": "PRJ-108__EPE Hadley Ball Park HIC COMM (EPE PO).pdf",
    "outside": false
   },
   {
@@ -1749,8 +1797,8 @@
    "jobType": "ESS",
    "one_line_url": "https://workdrive.zoho.com/file/3m7luc4f3688aa0634a70979a492d5f9695b5",
    "one_line_name": "Oneline & Sitemap Branfield Katherine.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vgf03687405cb54ff68e379796fac1feb7",
+   "hic_name": "PRJ-100__Branfield, Katherine HIC BATT (Cash).pdf",
    "outside": false
   },
   {
@@ -1773,8 +1821,8 @@
    "jobType": "PV",
    "one_line_url": "https://workdrive.zoho.com/file/b9qzjcce221d2ed97448f8ef78e878c29fd84",
    "one_line_name": "One Line Rico Sergio Expansion.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vg42017811f6dc4aadac3a8ada286c677b",
+   "hic_name": "PRJ-97__Rico, Sergio HIC 2460 (Cash).pdf",
    "outside": false
   },
   {
@@ -1845,8 +1893,8 @@
    "jobType": "EV",
    "one_line_url": null,
    "one_line_name": null,
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vg5a46ecc0d1cc4d1487c7e7fe6aa0a46d",
+   "hic_name": "PRJ-90__Killough HIC EV (PO).pdf",
    "outside": true
   },
   {
@@ -1917,8 +1965,8 @@
    "jobType": "PV + ESS",
    "one_line_url": "https://workdrive.zoho.com/file/rgxiy0553a35106144ad3b5ebbf5a7164c819",
    "one_line_name": "One Line Burson V16 + Expansion - Stamped.pdf",
-   "hic_url": "https://workdrive.zoho.com/file/b9qzjb5eb5c9fa8f7427dacdc5a328f3db6f9",
-   "hic_name": "Burson, Lloyd HIC 2430 (Cash).pdf",
+   "hic_url": null,
+   "hic_name": null,
    "outside": false
   },
   {
@@ -1965,8 +2013,8 @@
    "jobType": "PV",
    "one_line_url": "https://workdrive.zoho.com/file/lh3a89130b005112244b190a852f6b95ad23d",
    "one_line_name": "Stamped One Line & Site Map Plans.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vg2a67e5e7784e41268e0775ca03e73b68",
+   "hic_name": "PRJ-79__Williams, Rashaad HIC 7110 (Credit Human).pdf",
    "outside": false
   },
   {
@@ -1989,8 +2037,8 @@
    "jobType": "PV + z. Other (Include in Notes)",
    "one_line_url": "https://workdrive.zoho.com/file/ve7qmcbfc82032cf9414497fcf400a073c50d",
    "one_line_name": "One Line Lowitzer Michael.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vga7468b5853ae4022a41bc3efef843e63",
+   "hic_name": "PRJ-78__Lowitzer, Michael HIC 12250 (Credit Human).pdf",
    "outside": false
   },
   {
@@ -2013,8 +2061,8 @@
    "jobType": "MPU + PV",
    "one_line_url": "https://workdrive.zoho.com/file/fmclxd89aee94032a491c8d9f8b8e9a5d479e",
    "one_line_name": "One Line Jeddery Jose.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vgf7452d7c94b64deab35e8106d65713af",
+   "hic_name": "PRJ-75__Jeddery, Jose HIC 8510 (Nusenda).pdf",
    "outside": false
   },
   {
@@ -2085,8 +2133,8 @@
    "jobType": "PV",
    "one_line_url": "https://workdrive.zoho.com/file/hrnfi988336e384394704a2c46d3691ba0458",
    "one_line_name": "One Line Mireles Gerardo Stamped.pdf",
-   "hic_url": null,
-   "hic_name": null,
+   "hic_url": "https://workdrive.zoho.com/file/qm6vgf3baa077b6d54794bfa10fc708c0b793",
+   "hic_name": "PRJ-70__Mirales, Gerardo HIC 8690 (Nusenda).pdf",
    "outside": false
   },
   {
