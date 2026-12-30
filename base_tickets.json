@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:59:38-0700",
+ "generated": "2026-12-30T10:59:44-0700",
  "as_of": "2026-12-30",
  "tickets": [
   {
@@ -47,16 +47,16 @@
    "lng": -106.549999085917,
    "geocode": "census",
    "matched_address": "655 EL PARQUE DR, EL PASO, TX, 79912",
-   "appointment": null,
+   "appointment": "AP-3395 \u00b7 *Hector Aguilar (lead), *Gabriel Trevizo \u00b7 Mon 01/04 08:00 AM MST \u2013 04:00 PM MST (Dispatched)",
    "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004225857",
    "schedule": {
-    "scheduled": false,
-    "date": null,
-    "date_label": null,
-    "tech": null,
-    "window": null,
-    "label": "Unscheduled",
-    "source": null
+    "scheduled": true,
+    "date": "2027-01-04",
+    "date_label": "Mon 1/4",
+    "tech": "Gabriel Trevizo (lead), Hector Aguilar (lead)",
+    "window": "8:00 AM \u2013 4:00 PM MST",
+    "label": "Scheduled Mon 1/4 \u00b7 Gabriel Trevizo (lead), Hector Aguilar (lead) \u00b7 8:00 AM \u2013 4:00 PM MST",
+    "source": "fsm"
    },
    "bos": "https://bos.basepowercompany.com/org/external/app/ssl/tickets/deps-ma6"
   },
