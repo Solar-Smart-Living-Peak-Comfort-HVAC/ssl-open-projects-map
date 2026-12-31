@@ -45,6 +45,7 @@ def hic(key):
   return (u, e.get('filename')) if u.startswith('https://workdrive.zoho.com/file/') else (None, None)
 out=[]
 for p in L:
+  if re.match(r'\s*(TEST|DEMO)\b',p.get('name') or '',re.I): continue  # skip test/demo projects
   grp=(p.get('project_group') or {}).get('name','')
   if 'internal' in grp.lower() or p['name'].startswith('X-'): continue
   d=txt(p.get('description')); lines=[x.strip() for x in d.split('\n') if x.strip()]
