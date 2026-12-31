@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "tickets": [
     {
       "key": "deps-gpk",
@@ -21,7 +21,8 @@
       "title": "Battery Removal - Deinstall",
       "priority": "Medium",
       "due": "2026-12-11",
-      "state": "Created",
+      "state": "Scheduled",
+      "scheduled_for": "2027-01-04",
       "schedule_sync": "Unscheduled",
       "svc_job": "26001224SVC",
       "wo": "26WO-2777",
@@ -46,9 +47,9 @@
       "title": "BM Unable to Resolve Standby",
       "priority": "High",
       "due": "2027-01-06",
+      "state": "Created",
       "svc_job": "26001348SVC",
-      "wo": "26WO-2899",
-      "state": "Created"
+      "wo": "26WO-2899"
     },
     {
       "key": "deps-pda",
@@ -151,6 +152,17 @@
       "state": "Created",
       "svc_job": "26001370SVC",
       "wo": "26WO-2927"
+    },
+    {
+      "key": "deps-ppy",
+      "customer": "Polly Vaughn",
+      "address": "620 Hempstead Dr, El Paso, TX",
+      "title": "Gateway or Telemetry Offline",
+      "priority": "High",
+      "due": "2027-01-14",
+      "state": "Created",
+      "svc_job": "26001372SVC",
+      "wo": "26WO-2949"
     }
   ]
 }

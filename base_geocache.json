@@ -196,5 +196,11 @@
   -106.533134476345,
   "census",
   "1008 CALLE PARQUE DR, EL PASO, TX, 79912"
+ ],
+ "620 Hempstead Dr, El Paso, TX": [
+  31.851267898184,
+  -106.560516511533,
+  "census",
+  "620 HEMPSTEAD DR, EL PASO, TX, 79912"
  ]
 }
