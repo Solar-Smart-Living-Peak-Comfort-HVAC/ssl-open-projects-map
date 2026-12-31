@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:58:47-0700",
+ "generated": "2026-12-31T07:03:40-0700",
  "projects": [
   {
    "prj": "PRJ-264",
@@ -135,8 +135,8 @@
    "phone": null,
    "zoho": "https://projects.zoho.com/portal/sslproject1#project/1521004000001977005/dashboard",
    "companycam": null,
-   "fsm": null,
-   "fsm_wo": null,
+   "fsm": "https://fsm.zoho.com/fsm/868429994#/tab/Work_Orders/17339000004513551?tab=Service_Appointments",
+   "fsm_wo": "26WO-2948",
    "podium": null,
    "jobType": "HVAC",
    "one_line_url": null,
@@ -1435,8 +1435,8 @@
    "fsm_wo": "26WO-2317",
    "podium": null,
    "jobType": "EV + ESS",
-   "one_line_url": "https://workdrive.zoho.com/file/ojth583fe3fae232342ed9e3a7df42bc24965",
-   "one_line_name": "One Line Ortiz Ramon.pdf",
+   "one_line_url": "https://workdrive.zoho.com/file/an0k156e0883116404c9a805987934302a01b",
+   "one_line_name": "PV one Line.pdf",
    "hic_url": "https://workdrive.zoho.com/file/su2r4dda5c26d66134d13a33b98079887d98e",
    "hic_name": "Ortiz, Ramon HIC BATT (Nusenda).pdf",
    "outside": false
